@@ -4123,6 +4123,11 @@
 .reveal.lecture-12 .fg .lb.cf-mid { font-size:.48em; color:#c01f1f; font-weight:700; }
 /* 26/11: nhãn hàng biểu đồ tập mờ có dòng ngôn ngữ nhỏ */
 .reveal.lecture-12 .fg .lb.cf-row small { display:block; font-size:.62em; font-weight:400; color:#6b6880; }
+/* 02/12: 1.4 blue/green tiếng Anh, nhãn “chuẩn nhất” dưới hai ô tiêu điểm, số mức thuộc trên cột, câu kết dưới hình */
+.reveal.lecture-12 .fg .lb.cf-fc { font-size:.44em; font-weight:700; } .reveal.lecture-12 .lb.cf-fc.b { color:#1f5fe0; } .reveal.lecture-12 .lb.cf-fc.g { color:#1a8a4c; }
+.reveal.lecture-12 .fg .lb.cf-v { font-size:.42em; font-weight:700; color:#4a4760; } .reveal.lecture-12 .fg .lb.cf-v.m { color:#c01f1f; }
+.reveal.lecture-12 .cfz { width:78%; margin-top:2px; }
+.reveal.lecture-12 p.cf-concl { margin:8px 0 0; font-size:.6em; text-align:center; color:#221D3D; }
 /* 26/11: lộ trình buổi học vẽ lại: con đường uốn qua sáu trạm, nhãn xen kẽ trên/dưới */
 .reveal.lecture-12 .fg.rmap { margin-top:6px; }
 .reveal.lecture-12 .rm-end { fill:none; stroke:#8f7cc0; stroke-width:3.5; stroke-linecap:round; stroke-linejoin:round; }
@@ -4336,6 +4341,8 @@
 .reveal.lecture-12 .dg-ey, .reveal.lecture-12 .dgs-ey, .reveal.lecture-12 .dgm-ey { fill:#2b1d12; }
 .reveal.lecture-12 .dg-ln, .reveal.lecture-12 .dgs-ln, .reveal.lecture-12 .dgm-ln, .reveal.lecture-12 .dgp-ln { fill:none; stroke:#2b1d12; stroke-width:1.4; stroke-linecap:round; }
 .reveal.lecture-12 .dg-to { fill:#e46a7a; stroke:#2b1d12; stroke-width:1.2; }
+/* 30/11: mõm sủa vẽ lại: khoang miệng tối, lưỡi hồng không viền */
+.reveal.lecture-12 .dg-mo { fill:#5b2128; } .reveal.lecture-12 .dg-tq { fill:#e46a7a; }
 .reveal.lecture-12 .dg-sh, .reveal.lecture-12 .dgs-sh, .reveal.lecture-12 .dgm-sh, .reveal.lecture-12 .dgp-sh { fill:#221D3D; opacity:.08; }
 .reveal.lecture-12 .dgm-tl { fill:none; stroke-width:7; stroke-linecap:round; }
 .reveal.lecture-12 .dc-m.a .dgm-tl, .reveal.lecture-12 .dc-gh.a .dgm-tl { stroke:#d9a441; } .reveal.lecture-12 .dc-m.b .dgm-tl, .reveal.lecture-12 .dc-gh.b .dgm-tl { stroke:#4a4a4a; } .reveal.lecture-12 .dc-m.c .dgm-tl, .reveal.lecture-12 .dc-gh.c .dgm-tl { stroke:#c9c2b6; }
