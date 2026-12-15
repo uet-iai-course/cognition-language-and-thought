@@ -50,6 +50,74 @@
     color: #6D4AA8;
 }
 
+/* Nút điều hướng nhỏ (14/12/2026): vòng tròn nền tím nhạt, mũi tên nét mảnh, ngắn.
+   Hình học mũi tên tính trong ô 3.6em của reveal.js 5: tâm (1.8em, 1.8em). */
+.reveal .controls { font-size: 7px; }
+.reveal .controls .controls-arrow {
+    border-radius: 50%;
+    background: rgba(109, 74, 168, .08);
+    transition: background-color .2s ease;
+}
+.reveal .controls button:hover .controls-arrow { background: rgba(109, 74, 168, .18); }
+.reveal .controls .controls-arrow:before,
+.reveal .controls .controls-arrow:after {
+    width: 1.6em;
+    height: .3em;
+    border-radius: .15em;
+    transform-origin: .15em 50%;
+}
+.reveal .controls .controls-arrow:before,
+.reveal .controls .controls-arrow:hover:before,
+.reveal .controls .controls-arrow:active:before { transform: translateX(1.05em) translateY(1.65em) rotate(45deg); }
+.reveal .controls .controls-arrow:after,
+.reveal .controls .controls-arrow:hover:after,
+.reveal .controls .controls-arrow:active:after { transform: translateX(1.05em) translateY(1.65em) rotate(-45deg); }
+.reveal .controls .enabled { opacity: .75; }
+.reveal .controls .enabled.fragmented { opacity: .45; }
+.reveal .controls .enabled:hover,
+.reveal .controls .enabled.fragmented:hover { opacity: 1; }
+
+/* Chế độ xem toàn cảnh (phím O/Esc), 15/12/2026: nền xám tím nhạt, mỗi slide là một thẻ trắng
+   bo góc có bóng; slide hiện tại viền tím. Đơn vị tính theo kích thước slide 960×700 (bị thu nhỏ ~0,27). */
+.reveal.overview { background: #EFEDF6; }
+.reveal.overview .slides section:not(.stack) {
+    background: #fff;
+    border-radius: 28px;
+    padding: 28px 40px;
+    box-shadow: 0 6px 22px rgba(34, 29, 61, .10);
+    outline: none;
+    transition: box-shadow .15s ease;
+}
+.reveal.overview .slides section:not(.stack):hover {
+    outline: 10px solid rgba(109, 74, 168, .35);
+    outline-offset: 0;
+}
+.reveal.overview .slides section.present:not(.stack),
+.reveal.overview .slides section.present:not(.stack):hover {
+    outline: 14px solid #6D4AA8;
+    outline-offset: 0;
+    box-shadow: 0 16px 48px rgba(109, 74, 168, .35);
+}
+.reveal.overview .slides section.stack { outline: none; background: transparent; box-shadow: none; }
+.reveal.overview .backgrounds .slide-background { outline: none; }   /* bỏ khung xám vuông quanh thẻ */
+
+/* Số trang: viên thuốc tím nhạt, chữ số đều nhau, thay ô xám chữ trắng mặc định. */
+.reveal .slide-number {
+    right: 14px;
+    bottom: 12px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: rgba(109, 74, 168, .08);
+    color: #553582;
+    font-family: "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: .02em;
+}
+.reveal .slide-number-delimiter { margin: 0 2px; color: rgba(85, 53, 130, .45); }
+.reveal.overview .slide-number { display: none !important; }
+
 .reveal .progress span {
     background: #6D4AA8;
 }
@@ -170,6 +238,75 @@
 .reveal .question-content {
     line-height: 1.4;
     color: #333;
+}
+
+/* Slide thảo luận (15/12/2026): bỏ khung, nền và bóng; nhãn nhỏ phía trên, mỗi câu một hàng
+   có số thứ tự lớn màu tím, ngăn bằng dòng kẻ mảnh. Áp cho .discussion-box (Buổi 4-15)
+   và hộp "Thảo luận" của Buổi 3. Độ đặc hiệu cao để thắng cỡ chữ và lề riêng của từng deck. */
+.reveal .slides section .question-box.discussion-box,
+.reveal.lecture-02 .slides section .question-box,
+.reveal.lecture-03 .slides section .question-box {
+    border: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 14px 0 0;
+}
+.reveal .slides section .discussion-box .question-title,
+.reveal.lecture-02 .slides section .question-box .question-title,
+.reveal.lecture-03 .slides section .question-box .question-title {
+    font-size: .62em;
+    font-weight: 700;
+    letter-spacing: .14em;
+    color: #2A7291;
+    margin: 0 0 .5em;
+}
+.reveal .slides section .discussion-box .question-content,
+.reveal.lecture-02 .slides section .question-box .question-content,
+.reveal.lecture-03 .slides section .question-box .question-content { color: #221D3D; line-height: 1.38; }
+.reveal .slides section .discussion-box ol,
+.reveal.lecture-02 .slides section .question-box ol,
+.reveal.lecture-03 .slides section .question-box ol {
+    display: block;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: dq;
+}
+.reveal .slides section .discussion-box ol > li,
+.reveal.lecture-02 .slides section .question-box ol > li,
+.reveal.lecture-03 .slides section .question-box ol > li {
+    counter-increment: dq;
+    display: grid;
+    grid-template-columns: 1.6em 1fr;
+    column-gap: .55em;
+    align-items: baseline;
+    margin: 0;
+    padding: .4em 0;
+    border-top: 1px solid #E3E0EC;
+}
+.reveal .slides section .discussion-box ol > li:last-child,
+.reveal.lecture-02 .slides section .question-box ol > li:last-child,
+.reveal.lecture-03 .slides section .question-box ol > li:last-child { border-bottom: 1px solid #E3E0EC; }
+.reveal .slides section .discussion-box ol > li::before,
+.reveal.lecture-02 .slides section .question-box ol > li::before,
+.reveal.lecture-03 .slides section .question-box ol > li::before {
+    content: counter(dq);
+    font-size: 1.45em;
+    font-weight: 600;
+    line-height: 1;
+    color: #6D4AA8;
+    font-variant-numeric: tabular-nums;
+}
+/* Câu có value riêng (C4, C5… ở nửa sau) giữ đúng số của nó. */
+.reveal .slides section .discussion-box ol > li[value]::before { content: attr(value); }
+.reveal.lecture-02 .slides section .question-box .question-content > p,
+.reveal.lecture-03 .slides section .question-box .question-content > p {
+    margin: 0;
+    padding: .55em 0;
+    border-top: 1px solid #E3E0EC;
+    border-bottom: 1px solid #E3E0EC;
 }
 
 /* Trích dẫn lịch sử: khối gọn, dễ đọc, không dùng bóng đổ mặc định của Reveal. */

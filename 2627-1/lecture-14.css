@@ -6324,6 +6324,9 @@
 /* hình trang trí của ba câu hỏi mở đầu */
 .reveal.lecture-14 .y-ic { fill:none; stroke:#6D4AA8; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; }
 .reveal.lecture-14 .y-ic.k { stroke:#2A7291; } .reveal.lecture-14 .y-ic.thin { stroke:#8a85a0; stroke-width:2; } .reveal.lecture-14 .y-icf { fill:#6D4AA8; }
+.reveal.lecture-14 .y-ick { fill:#2A7291; }
+.reveal.lecture-14 .y-hook .zo-c { grid-template-columns:72px 30px 1fr; }
+.reveal.lecture-14 .y-hook .zo-c svg { width:68px; height:68px; }
 .reveal.lecture-14 .y-hook .zo-c p i { font-style:italic; font-weight:600; color:#553582; }
 /* cây vĩ cầm */
 .reveal.lecture-14 .y-vb { fill:#b96a2c; stroke:#8a4a1c; stroke-width:1.5; } .reveal.lecture-14 .y-vdk { fill:#3a2a1e; }
@@ -6357,7 +6360,7 @@
 .reveal.lecture-14 .fg .lb.y-sg { font-size:.56em; font-weight:600; }
 .reveal.lecture-14 .y-cut { fill:none; stroke:#1f6e43; stroke-width:2.2; stroke-dasharray:5 5; }
 .reveal.lecture-14 .y-guide { fill:none; stroke:#d9d4e6; stroke-width:1.5; stroke-dasharray:3 6; }
-.reveal.lecture-14 .y-tn { fill:none; stroke:#6D4AA8; stroke-width:6; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1; stroke-dashoffset:0; }
+.reveal.lecture-14 .y-tn { fill:none; stroke:#6D4AA8; stroke-width:6; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1 2; stroke-dashoffset:0; }
 .reveal.lecture-14 .y-tstop { fill:#6D4AA8; }
 .reveal.lecture-14 section.present .fragment.visible .y-tn { animation:yDraw .5s ease-out var(--d) both; }
 .reveal.lecture-14 section.present .fragment.visible .y-tstop { animation:yShow .2s ease-out var(--d) both; }

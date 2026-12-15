@@ -328,3 +328,42 @@
 .reveal.lecture-06 .scenario-chart .question-box { font-size:.72em; line-height:1.3; padding:12px 18px; margin-top:14px; }
 .reveal.lecture-06 .evidence-chart .question-title,
 .reveal.lecture-06 .scenario-chart .question-title { margin-bottom:6px; }
+
+/* 15/12/2026: slide "Nội dung buổi học" và "Bốn mảnh ghép" vẽ lại theo chuẩn Buổi 14: con đường nét đứt tự vẽ, trạm tròn có icon, nhãn xen kẽ trên/dưới */
+.reveal.lecture-06 .fg { position:relative; width:100%; margin:4px auto 0; font-size:1.25em; }
+.reveal.lecture-06 .fg > svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.reveal.lecture-06 .fg .lb { position:absolute; white-space:nowrap; line-height:1.15; font-size:.52em; color:#221D3D; transform:translate(-50%,-50%); text-align:center; }
+.reveal.lecture-06 .fg .lb.ab { transform:translate(-50%,-100%); }
+.reveal.lecture-06 .fg .lb.at { transform:translate(-50%,0); }
+.reveal.lecture-06 .fg.rmap { margin-top:6px; }
+.reveal.lecture-06 .ri { fill:none; stroke:#fff; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
+.reveal.lecture-06 .ri.thin { stroke-width:1.8; }
+.reveal.lecture-06 .rif { fill:#fff; stroke:none; }
+.reveal.lecture-06 .rm-end { fill:none; stroke:#8f7cc0; stroke-width:3.5; stroke-linecap:round; stroke-linejoin:round; }
+.reveal.lecture-06 .rm-c0 { fill:#6D4AA8; stroke:#fff; stroke-width:4; }
+.reveal.lecture-06 .rm-c1 { fill:#2A7291; stroke:#fff; stroke-width:4; }
+.reveal.lecture-06 .fg .lb.rm-l { white-space:normal; width:28.4%; font-size:.5em; line-height:1.3; }
+.reveal.lecture-06 .fg .lb.rm-l b { display:block; font-size:1.12em; line-height:1.2; color:#221D3D; margin-bottom:4px; text-wrap:balance; }
+.reveal.lecture-06 .fg .lb.rm-l em { font-style:normal; color:#6D4AA8; margin-right:.35em; }
+.reveal.lecture-06 .fg .lb.rm-l.dn em { color:#2A7291; }
+.reveal.lecture-06 .fg .lb.rm-l span { display:block; color:#5a5670; text-wrap:balance; }
+.reveal.lecture-06 .rans .lb.rm-l span { color:#553582; font-weight:600; font-size:1.06em; }
+.reveal.lecture-06 .rm-road { fill:none; stroke:#ece6f6; stroke-width:22; stroke-linecap:round; stroke-dasharray:1 2; stroke-dashoffset:0; }
+.reveal.lecture-06 .rm-dash { fill:none; stroke:#a996d6; stroke-width:2.6; stroke-linecap:round; }
+.reveal.lecture-06 .rm-st { transform-box:fill-box; transform-origin:50% 50%; }
+.reveal.lecture-06 .rm-in { display:block; }
+.reveal.lecture-06 section.present .rm-road { animation:rmDraw 2.6s linear .25s both; }
+.reveal.lecture-06 section.present .rm-dash, .reveal.lecture-06 section.present .rm-end { animation:rmFade .25s ease-out var(--d) both; }
+.reveal.lecture-06 section.present .rm-st { animation:rmPop .55s cubic-bezier(.3,1.55,.5,1) var(--d) both; }
+.reveal.lecture-06 section.present .rm-l.up .rm-in { animation:rmUp .6s ease-out var(--d) both; }
+.reveal.lecture-06 section.present .rm-l.dn .rm-in { animation:rmDn .6s ease-out var(--d) both; }
+@keyframes rmDraw { from { stroke-dashoffset:1.02; } to { stroke-dashoffset:0; } }
+@keyframes rmFade { from { opacity:0; } to { opacity:1; } }
+@keyframes rmPop { 0% { opacity:0; transform:scale(.2); } 60% { opacity:1; } 100% { opacity:1; transform:scale(1); } }
+@keyframes rmUp { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
+@keyframes rmDn { from { opacity:0; transform:translateY(-14px); } to { opacity:1; transform:none; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal.lecture-06 section.present .rm-road, .reveal.lecture-06 section.present .rm-dash, .reveal.lecture-06 section.present .rm-end,
+  .reveal.lecture-06 section.present .rm-st, .reveal.lecture-06 section.present .rm-in { animation:none; }
+}
+.reveal.lecture-06 .fg.rmap .lb.rm-l { width:30.4%; }

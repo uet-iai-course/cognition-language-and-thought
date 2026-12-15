@@ -546,3 +546,49 @@
 .reveal.lecture-08 .my-row b { color:#245d76; }
 .reveal.lecture-08 .my-arrow { color:#6D4AA8; font-weight:700; text-align:center; }
 .reveal.lecture-08 .brain-split img { max-height:225px; }
+
+/* 15/12: lộ trình buổi học và tổng kết vẽ theo chuẩn Buổi 12-14: con đường tự vẽ, trạm tròn có icon */
+.reveal.lecture-08 .fg { position:relative; width:100%; margin:4px auto 0; font-size:1.25em; }
+.reveal.lecture-08 .fg > svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.reveal.lecture-08 .fg .lb { position:absolute; white-space:nowrap; line-height:1.15; font-size:.52em; color:#221D3D; transform:translate(-50%,-50%); }
+.reveal.lecture-08 .fg .lb.al { transform:translate(0,-50%); text-align:left; }
+.reveal.lecture-08 .fg .lb.ar { transform:translate(-100%,-50%); text-align:right; }
+.reveal.lecture-08 .fg .lb span { display:block; font-size:.86em; color:#5d5a72; }
+.reveal.lecture-08 .fg .lb.at { transform:translate(-50%,0); text-align:center; }
+.reveal.lecture-08 .fg.rmap { margin-top:6px; }
+.reveal.lecture-08 .rm-end { fill:none; stroke:#8f7cc0; stroke-width:3.5; stroke-linecap:round; stroke-linejoin:round; }
+.reveal.lecture-08 .rm-c0 { fill:#6D4AA8; stroke:#fff; stroke-width:4; }
+.reveal.lecture-08 .rm-c1 { fill:#2A7291; stroke:#fff; stroke-width:4; }
+.reveal.lecture-08 .fg .lb.ab { transform:translate(-50%,-100%); text-align:center; }
+.reveal.lecture-08 .fg .lb.rm-l { white-space:normal; width:28.4%; text-align:center; font-size:.5em; line-height:1.3; }
+.reveal.lecture-08 .fg .lb.rm-l b { display:block; font-size:1.12em; line-height:1.2; color:#221D3D; margin-bottom:4px; text-wrap:balance; }
+.reveal.lecture-08 .fg .lb.rm-l em { font-style:normal; color:#6D4AA8; margin-right:.35em; }
+.reveal.lecture-08 .fg .lb.rm-l.dn em { color:#2A7291; }
+.reveal.lecture-08 .fg .lb.rm-l span { display:block; color:#5a5670; text-wrap:balance; }
+.reveal.lecture-08 .ri.thin { stroke-width:1.8; } .reveal.lecture-08 .ri.thick { stroke-width:3.2; }
+.reveal.lecture-08 .rif { fill:#fff; stroke:none; } .reveal.lecture-08 .rif.soft { fill-opacity:.45; }
+/* 26/11: lộ trình chuyển động kiểu 3Blue1Brown. Trạng thái tĩnh là hình đầy đủ (overview, bản in);
+   khi slide là slide hiện tại thì con đường tự vẽ, vạch giữa, trạm và nhãn hiện theo nhịp --d tính sẵn trong builder. */
+.reveal.lecture-08 .rm-road { fill:none; stroke:#ece6f6; stroke-width:22; stroke-linecap:round; stroke-dasharray:1 2; stroke-dashoffset:0; }
+.reveal.lecture-08 .rm-dash { fill:none; stroke:#a996d6; stroke-width:2.6; stroke-linecap:round; }
+.reveal.lecture-08 .rm-st { transform-box:fill-box; transform-origin:50% 50%; }
+.reveal.lecture-08 .rm-in { display:block; }
+.reveal.lecture-08 section.present .rm-road { animation:rmDraw 2.6s linear .25s both; }
+.reveal.lecture-08 section.present .rm-dash, .reveal.lecture-08 section.present .rm-end { animation:rmFade .25s ease-out var(--d) both; }
+.reveal.lecture-08 section.present .rm-st { animation:rmPop .55s cubic-bezier(.3,1.55,.5,1) var(--d) both; }
+.reveal.lecture-08 section.present .rm-l.up .rm-in { animation:rmUp .6s ease-out var(--d) both; }
+.reveal.lecture-08 section.present .rm-l.dn .rm-in { animation:rmDn .6s ease-out var(--d) both; }
+@keyframes rmDraw { from { stroke-dashoffset:1.02; } to { stroke-dashoffset:0; } }
+@keyframes rmFade { from { opacity:0; } to { opacity:1; } }
+@keyframes rmPop { 0% { opacity:0; transform:scale(.2); } 60% { opacity:1; } 100% { opacity:1; transform:scale(1); } }
+@keyframes rmUp { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
+@keyframes rmDn { from { opacity:0; transform:translateY(-14px); } to { opacity:1; transform:none; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal.lecture-08 section.present .rm-road, .reveal.lecture-08 section.present .rm-dash, .reveal.lecture-08 section.present .rm-end,
+  .reveal.lecture-08 section.present .rm-st, .reveal.lecture-08 section.present .rm-in { animation:none; }
+}
+.reveal.lecture-08 .rans .lb.rm-l span { color:#553582; font-weight:600; font-size:1.06em; }
+.reveal.lecture-08 .ri { fill:none; stroke:#fff; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
+/* bốn trạm: nhãn rộng hơn để câu trả lời gọn trong ba dòng */
+.reveal.lecture-08 .fg.r4 .lb.rm-l { width:34%; }
+.reveal.lecture-08 .fg.r4.rans { margin-top:26px; }
