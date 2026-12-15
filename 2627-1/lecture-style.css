@@ -1,3 +1,4 @@
+@import url("fonts/be-vietnam-pro/font.css");
 /* ============================================================
    LTXLDL 2627-1 — CSS chung cho slide Reveal.js
    Nền tảng kế thừa từ 2526-1, bổ sung các pattern chuẩn hoá
@@ -109,7 +110,7 @@
     border-radius: 999px;
     background: rgba(109, 74, 168, .08);
     color: #553582;
-    font-family: "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
+    font-family: "Be Vietnam Pro", "Source Sans Pro", system-ui, sans-serif;
     font-size: 15px;
     font-weight: 600;
     font-variant-numeric: tabular-nums;
@@ -185,6 +186,23 @@
     text-align: left;
     font-size: 1rem;
     color: #888;
+}
+
+/* Footer gọn kiểu nhãn: chữ in hoa nhỏ, giãn chữ (15/12/2026).
+   Giới hạn bề rộng để footer dài (Buổi 1-4) không chạm nút điều hướng ở giữa. */
+.reveal .footer {
+    bottom: 4px;
+    max-width: 400px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: #8C87A6;
+    font-variant-numeric: tabular-nums;
 }
 
 /* Hide footer when the first slide is showing */
@@ -929,3 +947,41 @@
 .reveal .caption {
     margin-top: 0.3em;
 }
+
+/* Layout v2 (15/12/2026), áp cho cả 15 deck. Ba nguyên tắc: bớt chi tiết khung, tiêu đề chữ thường đậm, một điểm nhấn duy nhất là dải màu mép trái. */
+
+/* Điểm nhấn kiêm thanh tiến độ: dải dọc mép trái, phần đã qua tô tím chuyển xanh từ trên xuống.
+   Xoay thanh progress của reveal 90 độ thay vì để nằm ngang dưới đáy. */
+.reveal .progress { display: block !important; top: 0; bottom: auto; left: 0; width: 100vh; height: 7px;
+  transform-origin: 0 0; transform: translateX(7px) rotate(90deg); background: #EEEAF6; z-index: 40; }
+.reveal .progress span { background: linear-gradient(90deg, #6D4AA8 0%, #6D4AA8 45%, #2A7291 100%); }
+.reveal.overview .progress { display: none !important; }
+
+/* Tiêu đề: chữ thường, đậm, khít — thay cho chữ in hoa */
+.reveal .slides section h2 { text-transform: none; font-weight: 700; letter-spacing: -.018em; line-height: 1.12;
+  color: #1B1636; font-size: 1.5em; margin-bottom: .42em; }
+.reveal .slides section h1 { text-transform: none; font-weight: 700; letter-spacing: -.02em; line-height: 1.05; color: #1B1636; }
+.reveal .slides section h1 .text-light { display: block; font-size: .5em; font-weight: 600; letter-spacing: .02em;
+  color: #6D4AA8 !important; margin-bottom: .25em; }
+.reveal .slides section h1 .text-light + br { display: none; }
+
+/* Khung dưới: footer và số trang chỉ là chữ nhỏ */
+.reveal .footer { text-transform: none !important; letter-spacing: .01em !important; font-weight: 500 !important;
+  font-size: 13px !important; color: #9A95B0 !important; }
+.reveal .slide-number { background: none !important; padding: 0 !important; right: 26px !important; bottom: 16px !important;
+  font-size: 13px !important; font-weight: 600 !important; color: #9A95B0 !important; letter-spacing: .04em; }
+.reveal .slide-number-a { color: #6D4AA8; }
+.reveal .slide-number-delimiter { color: #C8C2DA !important; margin: 0 4px !important; }
+
+/* Nút điều hướng: mờ, chỉ rõ khi rê chuột */
+.reveal .controls { opacity: .35; transition: opacity .2s; }
+.reveal .controls:hover { opacity: 1; }
+
+/* Chuyển trang (15/12/2026): hòa dần, slide cũ mờ đi cùng lúc slide mới hiện lên (reveal transition "fade",
+   tốc độ "slow"; đặt trong lecture-motion.js). Không trượt, không có nhịp trắng giữa hai slide.
+   Slide có khối giống slide trước (lớp nt-cont do lecture-motion.js gắn): slide mới hiện ngay, đè khít lên
+   khối giống hệt của slide cũ nên phần chung đứng yên; chỉ khối khác hòa dần. */
+.reveal .slides section.present.nt-cont { transition-duration: 0s !important; }
+
+/* Font (15/12/2026, thử): Be Vietnam Pro, đóng gói trong fonts/be-vietnam-pro/ (SIL OFL). Bản CSS cũ: chuan-bi/loi-giang/luu-tru/2026-12-15-truoc-font-be-vietnam-pro/ */
+:root { --r-main-font: "Be Vietnam Pro", "Source Sans Pro", Helvetica, sans-serif; --r-heading-font: "Be Vietnam Pro", "Source Sans Pro", Helvetica, sans-serif; }

@@ -260,7 +260,7 @@
 .reveal.lecture-12 .pc-panel.vi .pc-lang { color:#553582; }
 .reveal.lecture-12 .pc-node { display:inline-flex; flex-direction:column; align-items:center; background:#fff; border:2px solid #2A7291; border-radius:8px; padding:4px 18px; font-family:"Noto Sans","DejaVu Sans","Lucida Grande","Segoe UI",Arial,sans-serif; font-size:1.15em; }
 .reveal.lecture-12 .pc-panel.vi .pc-node { border-color:#6D4AA8; }
-.reveal.lecture-12 .pc-node small, .reveal.lecture-12 .pc-leaf span { font-family:"Source Sans Pro", Arial, sans-serif; font-size:.62em; color:#555; }
+.reveal.lecture-12 .pc-node small, .reveal.lecture-12 .pc-leaf span { font-family:"Be Vietnam Pro","Source Sans Pro", Arial, sans-serif; font-size:.62em; color:#555; }
 .reveal.lecture-12 .pc-kids { display:grid; grid-template-columns:130px 130px; justify-content:center; gap:40px; margin-top:22px; position:relative; }
 .reveal.lecture-12 .pc-kids::before { content:""; position:absolute; top:-12px; left:calc(50% - 85px); right:calc(50% - 85px); border-top:2px solid #2A7291; }
 .reveal.lecture-12 .pc-kids::after { content:""; position:absolute; top:-22px; left:50%; height:10px; border-left:2px solid #2A7291; }
@@ -939,7 +939,7 @@
 .reveal.lecture-12 .mehr-claim .pct::after { content:""; position:absolute; left:6%; right:6%; top:45%; height:5px; background:#E62727; transform:rotate(-8deg); border-radius:3px; }
 .reveal.lecture-12 .mehr-flow { display:flex; align-items:center; justify-content:center; gap:14px; }
 .reveal.lecture-12 .mf { display:flex; flex-direction:column; align-items:center; font-size:2em; line-height:1; font-family:"Apple Color Emoji","Noto Color Emoji","Segoe UI Emoji",sans-serif; }
-.reveal.lecture-12 .mf small { font-family:"Source Sans Pro",sans-serif; font-size:.28em; color:#444; margin-top:6px; max-width:110px; text-align:center; line-height:1.2; }
+.reveal.lecture-12 .mf small { font-family:"Be Vietnam Pro","Source Sans Pro",sans-serif; font-size:.28em; color:#444; margin-top:6px; max-width:110px; text-align:center; line-height:1.2; }
 .reveal.lecture-12 .mf-arrow { font-size:1.2em; color:#2E8B57; font-weight:700; }
 .reveal.lecture-12 .mehr-claim .pct::after { content:none; }
 .reveal.lecture-12 .mehr-claim { position:relative; }
@@ -3335,7 +3335,7 @@
 .reveal.lecture-12 .fs-r { display:flex; align-items:center; margin-left:calc(var(--d) * 34px); padding:8px 14px; border-left:4px solid #2A7291; background:#f3f8fa; border-radius:0 6px 6px 0; width:max-content; transition:opacity .3s, transform .35s ease-out, background .3s; }
 .reveal.lecture-12 .fs-r.fragment { transform:translateY(-16px); } .reveal.lecture-12 .fs-r.fragment.visible { transform:none; }
 .reveal.lecture-12 .fs-r.k1 { border-left-color:#E8890C; background:#fdf3e3; font-weight:700; }
-.reveal.lecture-12 .fs-tag { font-family:"Source Sans Pro", sans-serif; font-size:.85em; font-weight:400; color:#9a5b06; margin-left:14px; }
+.reveal.lecture-12 .fs-tag { font-family:"Be Vietnam Pro","Source Sans Pro", sans-serif; font-size:.85em; font-weight:400; color:#9a5b06; margin-left:14px; }
 .reveal.lecture-12 .fs-slot { display:inline-grid; }
 .reveal.lecture-12 .fs-slot > * { grid-area:1 / 1; }
 .reveal.lecture-12 .fs-call { transition:opacity .25s; }
