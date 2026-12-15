@@ -3321,7 +3321,7 @@
 .reveal.lecture-11 .m4 b { font-size:1.1em; color:#553582; margin-bottom:6px; }
 .reveal.lecture-11 .m4 i { color:#4a4760; }
 .reveal.lecture-11 .eu3-l.ks b { color:#245d76; } .reveal.lecture-11 .eu3-l.km i { font-family:inherit; font-style:italic; font-size:.9em; }
-.reveal.lecture-11 .bbl.sim4b { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; margin-top:26px; }
+.reveal.lecture-11 .bbl.sim4b { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-top:26px; width:100%; box-sizing:border-box; }
 .reveal.lecture-11 .mt4x { margin-top:48px; } .reveal.lecture-11 .m4 { font-size:.64em; }
 .reveal.lecture-11 .eu3-fig > span.eu3-l { white-space:nowrap; width:max-content; text-align:center; align-items:center; }
 .reveal.lecture-11 .bbl.sim4b { font-size:.6em; } .reveal.lecture-11 .bbl.sim4b .bb-c > b { white-space:nowrap; }
