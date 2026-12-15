@@ -206,7 +206,9 @@
 }
 
 /* Hide footer when the first slide is showing */
-.reveal section:first-of-type.present~.footer {
+/* Ẩn footer chỉ ở slide đầu tiên (tiêu đề môn). Trước 15/12/2026 quy tắc viết theo cột nên ẩn cả cột 0. */
+.reveal .slides > section:first-of-type:not(.stack).present ~ .footer,
+.reveal .slides > section.stack:first-of-type:has(> section:first-of-type.present) ~ .footer {
     display: none;
 }
 
