@@ -16,29 +16,8 @@
 .reveal.lecture-06 .compact-table tr.hl td { background:#f5f1fa; font-weight:600; }
 
 /* Cards */
-.reveal.lecture-06 .concept-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:18px 0; font-size:.8em; }
-.reveal.lecture-06 .concept-grid>div { background:#f2f7f9; border-top:4px solid #2A7291; padding:14px 18px; line-height:1.36; }
-.reveal.lecture-06 .concept-grid strong { color:#2A7291; }
-.reveal.lecture-06 .concept-grid p { margin:8px 0 0; }
-.reveal.lecture-06 .concept-grid.stack { grid-template-columns:1fr; gap:12px; margin:0; }
-.reveal.lecture-06 .concept-grid.three { grid-template-columns:repeat(3,1fr); }
-.reveal.lecture-06 .concept-grid.four { grid-template-columns:repeat(4,1fr); gap:12px; font-size:.7em; }
-.reveal.lecture-06 .concept-grid.four>div { padding:12px 12px; }
-.reveal.lecture-06 .concept-grid.five { grid-template-columns:repeat(5,1fr); gap:10px; font-size:.66em; }
-.reveal.lecture-06 .concept-grid.five>div { padding:12px 10px; }
-.reveal.lecture-06 .concept-grid .alt { background:#f5f1fa; border-color:#6D4AA8; }
-.reveal.lecture-06 .concept-grid .alt strong { color:#553582; }
-.reveal.lecture-06 .concept-grid .warn { background:#FBEAEA; border-color:#E62727; }
-.reveal.lecture-06 .concept-grid .warn strong { color:#B71C1C; }
 
 /* Media */
-.reveal.lecture-06 .wisdom-comparison { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:14px 0; font-size:26px; line-height:1.28; }
-.reveal.lecture-06 .wisdom-comparison>div { padding:16px 18px; background:#f2f7f9; border-top:4px solid #2A7291; }
-.reveal.lecture-06 .wisdom-comparison>div:last-child { background:#f5f1fa; border-color:#6D4AA8; }
-.reveal.lecture-06 .wisdom-comparison h3 { font-size:28px; text-transform:none; margin:0; color:#2A7291; }
-.reveal.lecture-06 .wisdom-comparison>div:last-child h3 { color:#553582; }
-.reveal.lecture-06 .wisdom-comparison .wisdom-term { font-size:22px; color:#555; margin:4px 0 10px; }
-.reveal.lecture-06 .wisdom-comparison p { margin:0; }
 .reveal.lecture-06 .wisdom-example { border-top:1px solid #ccd5dc; margin-top:12px; padding-top:10px; }
 .reveal.lecture-06 .wisdom-example strong { display:block; margin-bottom:8px; }
 .reveal.lecture-06 .wallas-cycle { position:relative; width:100%; aspect-ratio:600/420; }
@@ -49,23 +28,11 @@
 .reveal.lecture-06 .wallas-stage[data-stage="4"] { top:61.9048%; }
 .reveal.lecture-06 .wallas-stage h3 { margin:0 0 7px; font-size:27px; text-transform:none; color:#2A7291; }
 .reveal.lecture-06 .wallas-stage[data-stage="2"] h3 { color:#553582; }
-.reveal.lecture-06 .wallas-stage[data-stage="3"] h3 { color:#b8650a; margin-bottom:0; }
+.reveal.lecture-06 .wallas-stage[data-stage="3"] h3 { color:#6D4AA8; margin-bottom:0; }
 .reveal.lecture-06 .wallas-stage[data-stage="4"] h3 { color:#2E8B57; }
 .reveal.lecture-06 .wallas-stage p { margin:0; font-size:22px; line-height:1.25; }
-.reveal.lecture-06 .wallas-stage span { font-size:20px; color:#b8650a; margin:0 0 5px; }
-.reveal.lecture-06 .intelligence-intro { display:grid; grid-template-columns:1fr 1.15fr; gap:24px; margin:18px 0; font-size:.8em; line-height:1.3; }
-.reveal.lecture-06 .intelligence-intro>div { padding:20px 24px; border-top:4px solid #2A7291; background:#f2f7f9; }
-.reveal.lecture-06 .intelligence-intro h3 { margin:0 0 18px; font-size:1em; line-height:1.25; color:#2A7291; text-transform:none; }
-.reveal.lecture-06 .intelligence-intro ul { display:block; margin:0 0 0 1em; }
-.reveal.lecture-06 .intelligence-intro li { margin:0 0 8px; }
-.reveal.lecture-06 .intelligence-intro li:last-child { margin-bottom:0; }
-.reveal.lecture-06 .intelligence-intro .case-panel { border-color:#6D4AA8; background:#f5f1fa; }
+.reveal.lecture-06 .wallas-stage span { font-size:20px; color:#6D4AA8; margin:0 0 5px; }
 .reveal.lecture-06 .case-panel h3 { color:#553582; }
-.reveal.lecture-06 .case-step { margin-top:20px; padding:12px 16px; border-left:4px solid #2A7291; background:#fff; }
-.reveal.lecture-06 .case-step strong { display:block; font-size:.78em; color:#2A7291; }
-.reveal.lecture-06 .case-step p { margin:6px 0 0; }
-.reveal.lecture-06 .case-step.new-context { border-color:#6D4AA8; }
-.reveal.lecture-06 .case-step.new-context strong { color:#553582; }
 .reveal.lecture-06 figure { margin:0; text-align:center; }
 .reveal.lecture-06 figure img { display:block; margin:0 auto; max-width:100%; border:0; box-shadow:none; object-fit:contain; }
 .reveal.lecture-06 .large-figure img { width:100%; height:420px; max-height:420px; }
@@ -85,8 +52,6 @@
 .reveal.lecture-06 .theory-comparison { align-items:start; }
 .reveal.lecture-06 .theory-comparison .theory-heading { margin:0 0 12px; font-size:30px; color:#2A7291; text-transform:none; }
 .reveal.lecture-06 .intelligence-types .visual-split { grid-template-columns:1fr 1.15fr; gap:26px; }
-.reveal.lecture-06 .intelligence-types .concept-grid { font-size:26px; }
-.reveal.lecture-06 .intelligence-types .concept-grid>div { padding:12px 18px; line-height:1.28; }
 .reveal.lecture-06 .intelligence-types .term-en { display:inline; font-size:22px; font-weight:400; margin-left:8px; }
 .reveal.lecture-06 .intelligence-types .type-example { display:block; margin-top:10px; }
 .reveal.lecture-06 .intelligence-types .question-box { font-size:.74em; padding:14px 20px; margin-top:10px; }
@@ -106,7 +71,6 @@
 .reveal.lecture-06 .pfit-table th:nth-child(2) { width:43%; }
 .reveal.lecture-06 .pfit-table th:last-child { width:28%; }
 .reveal.lecture-06 .pfit-table td:first-child { color:#2A7291; font-weight:600; }
-.reveal.lecture-06 .pfit-table td:last-child { background:#f2f7f9; }
 .reveal.lecture-06 .measurement-layout { display:grid; grid-template-columns:1.5fr 1fr; gap:26px; margin:22px 0 0; }
 .reveal.lecture-06 .measurement-layout h3,
 .reveal.lecture-06 .collective-layout h3 { margin:0 0 14px; font-size:28px; line-height:1.3; text-transform:none; color:#2A7291; }
@@ -151,15 +115,10 @@
 .reveal.lecture-06 .discussion-box { font-size:.78em; }
 .reveal.lecture-06 .discussion-box li { margin-bottom:4px; }
 .reveal.lecture-06 .key-box { font-size:.8em; }
-.reveal.lecture-06 .ai-box { border-color:#7A4CB0; background:#F1EAFA; font-size:.76em; padding:.35em .75em; }
-.reveal.lecture-06 .ai-box .box-title { color:#553582; margin-bottom:.15em; }
 .reveal.lecture-06 .warn-box { font-size:.76em; }
 .reveal.lecture-06 .term-note { font-size:.64em; color:#555; margin:10px 0 0; line-height:1.35; }
 
 /* Facts strip used for the reading recap */
-.reveal.lecture-06 .fact-row { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:16px 0; font-size:.76em; }
-.reveal.lecture-06 .fact-row>div { border-top:4px solid #6D4AA8; background:#f5f1fa; padding:12px 14px; line-height:1.35; }
-.reveal.lecture-06 .fact-row strong { display:block; color:#553582; font-size:1.25em; margin-bottom:6px; }
 
 /* Theory order chains */
 .reveal.lecture-06 .chain-table { width:100%; font-size:.7em; border-collapse:collapse; }
@@ -174,12 +133,12 @@
 /* Maslow pyramid */
 .reveal.lecture-06 .pyramid { display:flex; flex-direction:column; align-items:center; gap:4px; margin:10px 0; font-size:.68em; }
 .reveal.lecture-06 .pyramid div { text-align:center; padding:7px 10px; color:#221D3D; border-radius:4px; line-height:1.25; }
-.reveal.lecture-06 .pyramid .l6 { width:36%; background:#e9e1f5; border:2px dashed #6D4AA8; }
-.reveal.lecture-06 .pyramid .l5 { width:48%; background:#ece4f7; }
-.reveal.lecture-06 .pyramid .l4 { width:60%; background:#e2eef3; }
-.reveal.lecture-06 .pyramid .l3 { width:72%; background:#d8e9f0; }
-.reveal.lecture-06 .pyramid .l2 { width:84%; background:#cfe3ec; }
-.reveal.lecture-06 .pyramid .l1 { width:96%; background:#c3dce7; }
+.reveal.lecture-06 .pyramid .l6 { width:36%; border:1px dashed #6D4AA8; }
+.reveal.lecture-06 .pyramid .l5 { width:48%; border:1px solid #cdbfe6; }
+.reveal.lecture-06 .pyramid .l4 { width:60%; border:1px solid #cdbfe6; }
+.reveal.lecture-06 .pyramid .l3 { width:72%; border:1px solid #cdbfe6; }
+.reveal.lecture-06 .pyramid .l2 { width:84%; border:1px solid #cdbfe6; }
+.reveal.lecture-06 .pyramid .l1 { width:96%; border:1px solid #cdbfe6; }
 
 /* SVG diagrams: one class, sized by modifier */
 .reveal.lecture-06 .diagram { display:block; width:100%; height:auto; margin:6px auto; }
@@ -194,10 +153,6 @@
 .reveal.lecture-06 .term-en { display:block; margin-top:4px; font-size:.8em; font-weight:400; line-height:1.2; }
 
 /* Pipeline boxes */
-.reveal.lecture-06 .flow { display:grid; grid-auto-flow:column; grid-auto-columns:1fr; gap:30px; margin:18px 0; font-size:.74em; }
-.reveal.lecture-06 .flow>div { border:2px solid #2A7291; border-radius:10px; background:#f2f7f9; padding:14px 10px; text-align:center; position:relative; line-height:1.3; }
-.reveal.lecture-06 .flow>div:not(:last-child)::after { content:"→"; position:absolute; right:-26px; top:38%; color:#2A7291; }
-.reveal.lecture-06 .flow strong { display:block; color:#2A7291; margin-bottom:6px; }
 
 /* Timeline */
 .reveal.lecture-06 .timeline { display:grid; grid-auto-flow:column; grid-auto-columns:1fr; gap:10px; margin:18px 0; font-size:.64em; }
@@ -329,41 +284,62 @@
 .reveal.lecture-06 .evidence-chart .question-title,
 .reveal.lecture-06 .scenario-chart .question-title { margin-bottom:6px; }
 
-/* 15/12/2026: slide "Nội dung buổi học" và "Bốn mảnh ghép" vẽ lại theo chuẩn Buổi 14: con đường nét đứt tự vẽ, trạm tròn có icon, nhãn xen kẽ trên/dưới */
-.reveal.lecture-06 .fg { position:relative; width:100%; margin:4px auto 0; font-size:1.25em; }
-.reveal.lecture-06 .fg > svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
-.reveal.lecture-06 .fg .lb { position:absolute; white-space:nowrap; line-height:1.15; font-size:.52em; color:#221D3D; transform:translate(-50%,-50%); text-align:center; }
-.reveal.lecture-06 .fg .lb.ab { transform:translate(-50%,-100%); }
-.reveal.lecture-06 .fg .lb.at { transform:translate(-50%,0); }
-.reveal.lecture-06 .fg.rmap { margin-top:6px; }
-.reveal.lecture-06 .ri { fill:none; stroke:#fff; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
-.reveal.lecture-06 .ri.thin { stroke-width:1.8; }
-.reveal.lecture-06 .rif { fill:#fff; stroke:none; }
-.reveal.lecture-06 .rm-end { fill:none; stroke:#8f7cc0; stroke-width:3.5; stroke-linecap:round; stroke-linejoin:round; }
-.reveal.lecture-06 .rm-c0 { fill:#6D4AA8; stroke:#fff; stroke-width:4; }
-.reveal.lecture-06 .rm-c1 { fill:#2A7291; stroke:#fff; stroke-width:4; }
-.reveal.lecture-06 .fg .lb.rm-l { white-space:normal; width:28.4%; font-size:.5em; line-height:1.3; }
-.reveal.lecture-06 .fg .lb.rm-l b { display:block; font-size:1.12em; line-height:1.2; color:#221D3D; margin-bottom:4px; text-wrap:balance; }
-.reveal.lecture-06 .fg .lb.rm-l em { font-style:normal; color:#6D4AA8; margin-right:.35em; }
-.reveal.lecture-06 .fg .lb.rm-l.dn em { color:#2A7291; }
-.reveal.lecture-06 .fg .lb.rm-l span { display:block; color:#5a5670; text-wrap:balance; }
-.reveal.lecture-06 .rans .lb.rm-l span { color:#553582; font-weight:600; font-size:1.06em; }
-.reveal.lecture-06 .rm-road { fill:none; stroke:#ece6f6; stroke-width:22; stroke-linecap:round; stroke-dasharray:1 2; stroke-dashoffset:0; }
-.reveal.lecture-06 .rm-dash { fill:none; stroke:#a996d6; stroke-width:2.6; stroke-linecap:round; }
-.reveal.lecture-06 .rm-st { transform-box:fill-box; transform-origin:50% 50%; }
-.reveal.lecture-06 .rm-in { display:block; }
-.reveal.lecture-06 section.present .rm-road { animation:rmDraw 2.6s linear .25s both; }
-.reveal.lecture-06 section.present .rm-dash, .reveal.lecture-06 section.present .rm-end { animation:rmFade .25s ease-out var(--d) both; }
-.reveal.lecture-06 section.present .rm-st { animation:rmPop .55s cubic-bezier(.3,1.55,.5,1) var(--d) both; }
-.reveal.lecture-06 section.present .rm-l.up .rm-in { animation:rmUp .6s ease-out var(--d) both; }
-.reveal.lecture-06 section.present .rm-l.dn .rm-in { animation:rmDn .6s ease-out var(--d) both; }
-@keyframes rmDraw { from { stroke-dashoffset:1.02; } to { stroke-dashoffset:0; } }
-@keyframes rmFade { from { opacity:0; } to { opacity:1; } }
-@keyframes rmPop { 0% { opacity:0; transform:scale(.2); } 60% { opacity:1; } 100% { opacity:1; transform:scale(1); } }
-@keyframes rmUp { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
-@keyframes rmDn { from { opacity:0; transform:translateY(-14px); } to { opacity:1; transform:none; } }
-@media (prefers-reduced-motion: reduce) {
-  .reveal.lecture-06 section.present .rm-road, .reveal.lecture-06 section.present .rm-dash, .reveal.lecture-06 section.present .rm-end,
-  .reveal.lecture-06 section.present .rm-st, .reveal.lecture-06 section.present .rm-in { animation:none; }
-}
-.reveal.lecture-06 .fg.rmap .lb.rm-l { width:30.4%; }
+/* 17/12/2026: chuyển kiểu mới (.kieu-moi). Bỏ nền nhạt, hộp có viền, chip; dùng chữ trơn và đường mảnh.
+   Lộ trình đầu buổi và tổng kết dùng rule .rmap trong lecture-kieu-moi.css. */
+.reveal.lecture-06 .two-col.cols-3 { font-size:.86em; }
+.reveal.lecture-06 .two-col.cols-4 { font-size:.8em; }
+.reveal.lecture-06 .visual-split h4, .reveal.lecture-06 .types-text h4, .reveal.lecture-06 .collective-columns > div > h4,
+.reveal.lecture-06 .wallas-story h4 { margin:0 0 .3em; color:#6D4AA8; font-size:1em; font-weight:700; letter-spacing:0; line-height:1.25; text-transform:none; }
+.reveal.lecture-06 .types-text p { margin:0 0 .3em; }
+.reveal.lecture-06 .types-text p.text-light { margin-bottom:.9em; font-size:.9em; }
+.reveal.lecture-06 .theory-comparison .small-list { font-size:.92em; }
+.reveal.lecture-06 .disc .ask { margin:.25em 0; font-size:.78em; }
+.reveal.lecture-06 .disc .ask .ask-line { display:none; }
+/* Chuỗi thứ tự trong bảng bốn lý thuyết: chữ trơn, màu thay cho khung. */
+.reveal.lecture-06 .chain span { padding:0; border:0; border-radius:0; background:none; }
+.reveal.lecture-06 .chain span.feel { background:none; color:#6D4AA8; font-weight:700; }
+.reveal.lecture-06 .chain span.think { background:none; color:#2A7291; font-weight:600; }
+.reveal.lecture-06 .chain i { color:#8a85a0; }
+/* Tám loại trí tuệ của Gardner: lưới bốn cột, hai hàng, hiện từng cặp. */
+.reveal.lecture-06 .mi-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); grid-template-rows:auto auto; grid-auto-flow:column;
+  gap:.9em 1.2em; margin:.8em 0 .4em; font-size:.72em; }
+.reveal.lecture-06 .mi-grid > div { border-top:1px solid #ddd5ec; padding-top:.4em; }
+.reveal.lecture-06 .mi-grid h4 { margin:0 0 .15em; color:#221D3D; font-size:1em; text-transform:none; letter-spacing:0; }
+.reveal.lecture-06 .mi-grid p { margin:0; color:#7a7192; font-size:.8em; }
+.reveal.lecture-06 table.four-c td:first-child { white-space:nowrap; font-weight:600; color:#6D4AA8; }
+/* Holmes-Rahe: bảng dài, giảm khoảng dòng. */
+.reveal.lecture-06 .holmes .compact-table td { padding:.2em .5em; }
+.reveal.lecture-06 .holmes > div:not(.split-media) { font-size:.9em; }
+/* Ví dụ IQ 115, công cụ đo, nhóm làm ứng dụng, Wallas, sáu nguồn lực, bản đồ AI: bỏ nền màu, giữ đường mảnh. */
+.reveal.lecture-06 .iq-example { padding:0 0 0 1em; background:none; border:0; border-left:1px solid #ddd5ec; }
+.reveal.lecture-06 .iq-example h3 { color:#6D4AA8; }
+.reveal.lecture-06 .measurement-row { background:none; border-bottom:1px solid #e4dff0; border-radius:0; }
+.reveal.lecture-06 .measurement-case { background:none; border:0; border-left:1px solid #ddd5ec; padding:0 0 0 22px; }
+.reveal.lecture-06 .measurement-case h3 { color:#6D4AA8; }
+.reveal.lecture-06 .team-member { background:#fff; }
+.reveal.lecture-06 .team-decision { background:#fff; }
+.reveal.lecture-06 .collective-research { padding:0 0 0 18px; background:none; border:0; border-left:1px solid #ddd5ec; }
+.reveal.lecture-06 .collective-research p { font-size:24px; color:#221D3D; }
+.reveal.lecture-06 .wallas-story { padding:0 0 0 20px; background:none; border:0; border-left:1px solid #ddd5ec; }
+.reveal.lecture-06 .resource-column > div, .reveal.lecture-06 .resource-column .resource-bottleneck { background:none; border-color:#cfc6e2; }
+.reveal.lecture-06 .resource-bottleneck span { color:#E62727; }
+.reveal.lecture-06 .resource-product { background:none; }
+.reveal.lecture-06 .rat-list td.cue span { background:none; border-radius:0; padding:5px 0; }
+.reveal.lecture-06 .ai-scope-map h4 { margin:0; padding:10px; font-size:26px; text-align:center; text-transform:none; letter-spacing:0; color:#2A7291; }
+.reveal.lecture-06 .scope-cell { background:#fff; }
+.reveal.lecture-06 .scope-cell.super-cell, .reveal.lecture-06 .scope-cell.general-cell { background:#fff; }
+/* Hình bài đọc Mervis và Rosch: chim sẻ và chim cánh cụt. */
+.reveal.kieu-moi .rd6 .rd6-brown { fill:#d9b48c; stroke:#5a4632; stroke-width:2; stroke-linejoin:round; }
+.reveal.kieu-moi .rd6 .rd6-wing { fill:#b48a5e; stroke:#5a4632; stroke-width:1.6; }
+.reveal.kieu-moi .rd6 .rd6-eye { fill:#221D3D; }
+.reveal.kieu-moi .rd6 .rd6-beak { fill:#E8A33C; stroke:#8a5a12; stroke-width:1.4; stroke-linejoin:round; }
+.reveal.kieu-moi .rd6 .rd6-dark { fill:#3b3550; stroke:#221D3D; stroke-width:2; }
+.reveal.kieu-moi .rd6 .rd6-flip { fill:none; stroke:#3b3550; stroke-width:9; stroke-linecap:round; }
+.reveal.kieu-moi .rd6 .rd6-eye-w { fill:#fff; }
+
+.reveal.lecture-06.kieu-moi section.present .pipeline .stage:nth-child(9)::after { animation-delay:2s; }
+/* Bảng trong hai cột (2.7, 2.23): không nhỏ hơn khoảng 0,7em. */
+.reveal.lecture-06 .visual-split .compact-table.small { font-size:.88em; }
+/* Chú thích thang điểm dưới biểu đồ AI, thẳng mép trái lưới sáu ô. */
+.reveal.lecture-06 .redrawn-source.chart-scale { padding-left:5.5%; }
+.reveal.lecture-06 .holmes .compact-table.small { font-size:.66em; }

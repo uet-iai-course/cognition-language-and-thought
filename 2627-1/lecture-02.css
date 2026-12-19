@@ -82,45 +82,39 @@
     object-fit: contain;
 }
 
-/* Lộ trình buổi học và tổng kết: con đường uốn qua các trạm (cùng chuẩn Buổi 12-14); chỉ dùng ở hai slide này */
-.reveal.lecture-02 .fg { position:relative; width:100%; margin:4px auto 0; font-size:1.25em; }
-.reveal.lecture-02 .fg > svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
-.reveal.lecture-02 .fg .lb { position:absolute; white-space:nowrap; line-height:1.15; font-size:.52em; color:#221D3D; transform:translate(-50%,-50%); }
-.reveal.lecture-02 .fg .lb.at { transform:translate(-50%,0); text-align:center; }
-.reveal.lecture-02 .fg .lb.ab { transform:translate(-50%,-100%); text-align:center; }
-.reveal.lecture-02 .fg .lb span { display:block; font-size:.86em; color:#5d5a72; }
-.reveal.lecture-02 .ri { fill:none; stroke:#fff; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
-.reveal.lecture-02 .fg.rmap { margin-top:6px; }
-.reveal.lecture-02 .rm-end { fill:none; stroke:#8f7cc0; stroke-width:3.5; stroke-linecap:round; stroke-linejoin:round; }
-.reveal.lecture-02 .rm-c0 { fill:#6D4AA8; stroke:#fff; stroke-width:4; }
-.reveal.lecture-02 .rm-c1 { fill:#2A7291; stroke:#fff; stroke-width:4; }
-.reveal.lecture-02 .fg .lb.rm-l { white-space:normal; width:28.4%; text-align:center; font-size:.5em; line-height:1.3; }
-.reveal.lecture-02 .fg .lb.rm-l b { display:block; font-size:1.12em; line-height:1.2; color:#221D3D; margin-bottom:4px; text-wrap:balance; }
-.reveal.lecture-02 .fg .lb.rm-l em { font-style:normal; color:#6D4AA8; margin-right:.35em; }
-.reveal.lecture-02 .fg .lb.rm-l.dn em { color:#2A7291; }
-.reveal.lecture-02 .fg .lb.rm-l span { display:block; color:#5a5670; text-wrap:balance; }
-.reveal.lecture-02 .fg.r5 .lb.rm-l { width:29%; }
-.reveal.lecture-02 .fg.r7 .lb.rm-l { width:23.3%; }
-.reveal.lecture-02 .fg.r8 .lb.rm-l { width:21%; }
-.reveal.lecture-02 .fg.r7 .lb.rm-l, .reveal.lecture-02 .fg.r8 .lb.rm-l { font-size:.44em; }
-.reveal.lecture-02 .ri.thin { stroke-width:1.8; } .reveal.lecture-02 .ri.thick { stroke-width:3.2; }
-.reveal.lecture-02 .rif { fill:#fff; stroke:none; }
-.reveal.lecture-02 .rm-road { fill:none; stroke:#ece6f6; stroke-width:22; stroke-linecap:round; stroke-dasharray:1 2; stroke-dashoffset:0; }
-.reveal.lecture-02 .rm-dash { fill:none; stroke:#a996d6; stroke-width:2.6; stroke-linecap:round; }
-.reveal.lecture-02 .rm-st { transform-box:fill-box; transform-origin:50% 50%; }
-.reveal.lecture-02 .rm-in { display:block; }
-.reveal.lecture-02 section.present .rm-road { animation:rmDraw 2.6s linear .25s both; }
-.reveal.lecture-02 section.present .rm-dash, .reveal.lecture-02 section.present .rm-end { animation:rmFade .25s ease-out var(--d) both; }
-.reveal.lecture-02 section.present .rm-st { animation:rmPop .55s cubic-bezier(.3,1.55,.5,1) var(--d) both; }
-.reveal.lecture-02 section.present .rm-l.up .rm-in { animation:rmUp .6s ease-out var(--d) both; }
-.reveal.lecture-02 section.present .rm-l.dn .rm-in { animation:rmDn .6s ease-out var(--d) both; }
-@keyframes rmDraw { from { stroke-dashoffset:1.02; } to { stroke-dashoffset:0; } }
-@keyframes rmFade { from { opacity:0; } to { opacity:1; } }
-@keyframes rmPop { 0% { opacity:0; transform:scale(.2); } 60% { opacity:1; } 100% { opacity:1; transform:scale(1); } }
-@keyframes rmUp { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
-@keyframes rmDn { from { opacity:0; transform:translateY(-14px); } to { opacity:1; transform:none; } }
-@media (prefers-reduced-motion: reduce) {
-  .reveal.lecture-02 section.present .rm-road, .reveal.lecture-02 section.present .rm-dash, .reveal.lecture-02 section.present .rm-end,
-  .reveal.lecture-02 section.present .rm-st, .reveal.lecture-02 section.present .rm-in { animation:none; }
-}
-.reveal.lecture-02 .rans .lb.rm-l span { color:#553582; font-weight:600; font-size:1.06em; }
+/* ===== Kiểu mới (17/12/2026): phần dùng chung nằm ở lecture-kieu-moi.css (lớp .kieu-moi). Ở đây chỉ còn chỉnh riêng Buổi 2. ===== */
+.reveal.lecture-02 section[data-source-question-ids] .ask { font-size:.92em; }
+.reveal.lecture-02 [data-origin-slide="einstein-case"] .ask { font-size:.78em; margin-top:.3em; }
+.reveal.lecture-02 [data-origin-slide="10.3"] .ask { font-size:.86em; margin:.25em 0 0; }
+.reveal.lecture-02 [data-origin-slide="10.3"] .ask .ask-line { margin-bottom:.2em; }
+.reveal.lecture-02 .pipeline.path { grid-template-columns:repeat(6,minmax(0,1fr)); grid-auto-flow:row; grid-auto-columns:unset; margin:.2em 0 .5em; font-size:.66em; }
+.reveal.lecture-02 .pipeline.path .stage:first-child { grid-column:2; }
+.reveal.lecture-02 .pipeline.path.from-1 .stage:first-child { grid-column:1; }
+.reveal.lecture-02 .path-label { margin:.55em 0 0; color:#7a7192; font-size:.5em; font-weight:600; letter-spacing:.07em; text-transform:uppercase; }
+.reveal.lecture-02 table.compact-table tbody th { padding:.5em .7em .5em 0; border-bottom:1px solid #e7e2f0; color:#221D3D; font-size:1em; letter-spacing:0; text-transform:none; vertical-align:top; white-space:nowrap; }
+.reveal.lecture-02 table.compact-table tbody tr:last-child th { border-bottom:0; }
+
+/* ===== Sửa theo rà soát độc lập (17/12/2026) ===== */
+/* 3.8: phóng to vùng trán phải của sơ đồ R bằng chính ảnh gốc (không sửa ảnh); khung mảnh đánh dấu vùng được phóng. */
+.reveal.lecture-02 .einstein-zoom { display:flex; justify-content:center; align-items:flex-end; gap:30px; margin:6px 0 4px; }
+.reveal.lecture-02 .einstein-zoom .ez-main { position:relative; line-height:0; }
+.reveal.lecture-02 .einstein-zoom .ez-main img { display:block; height:300px; width:auto; max-width:none; margin:0; }
+.reveal.lecture-02 .einstein-zoom .ez-mark { position:absolute; left:294.9px; top:209.7px; width:69.1px; height:62.2px; border:2px solid #6D4AA8; box-sizing:border-box; }
+.reveal.lecture-02 .einstein-zoom .ez-side { text-align:left; }
+.reveal.lecture-02 .einstein-zoom .ez-crop { width:300px; height:270px; border:2px solid #6D4AA8; box-sizing:border-box;
+  background:url(img/lec02/einstein-falk-fig2.png) no-repeat; background-size:1764px 1302px; background-position:-1280px -910px; }
+.reveal.lecture-02 .einstein-zoom .fig-label { margin:.5em 0 0; }
+/* Bảng ít hàng mà nửa dưới slide trống: chữ lớn hơn. */
+.reveal.lecture-02 :is([data-slide-id="1.4"], [data-slide-id="2.5"], [data-slide-id="4.3"], [data-slide-id="5.4"], [data-slide-id="6.2"], [data-slide-id="6.9"], [data-slide-id="7.5"], [data-slide-id="8.3"]) table.compact-table { font-size:.8em; }
+/* 7.3: hai ảnh lớn hơn một chút để nhãn trong ảnh dễ đọc. */
+.reveal.lecture-02 [data-slide-id="7.3"] img { height:260px !important; }
+/* 4.2: dành nhiều chỗ hơn cho hình hệ viền. */
+.reveal.lecture-02 [data-slide-id="4.2"] .two-col { grid-template-columns:1.2fr 1fr; gap:24px; align-items:center; }
+.reveal.lecture-02 [data-slide-id="4.2"] .fig img { width:100%; height:auto; max-height:470px; margin:0; }
+.reveal.lecture-02 [data-slide-id="4.2"] ul { font-size:.9em; }
+/* 10.4 Bài đọc trước Buổi 3: bàn phím của Kanzi (hinh_ban_phim). Nét riêng của hình này; nét chung ở lecture-kieu-moi.css. */
+.reveal.lecture-02 .dw-panel { fill:#2f2a3a; }
+.reveal.lecture-02 .dw-key { fill:#4a4560; } .reveal.lecture-02 .dw-lit { fill:#ffd43b; }
+.reveal.lecture-02 .dw-sym { fill:none; stroke:#fff; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; }
+.reveal.lecture-02 .dw-symf { fill:#fff; }
+.reveal.lecture-02 .dw-sym.dk { stroke:#221D3D; } .reveal.lecture-02 .dw-symf.dk { fill:#221D3D; }

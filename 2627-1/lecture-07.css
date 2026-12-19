@@ -1,130 +1,108 @@
-/* Scoped layouts for Lecture 7. Core rules follow the reviewed Lecture 5-6 components;
-   earlier decks keep their own stylesheets. */
+/* Chỉnh riêng của Buổi 7. Kiểu dùng chung (câu hỏi .ask, bảng kiểu sách, hai và ba cột chữ, lộ trình, slide kết,
+   nét vẽ hình bài đọc, tô sáng) nằm trong lecture-kieu-moi.css; deck bật lớp kieu-moi (17/12/2026).
+   Bản trước lượt viết lại: chuan-bi/loi-giang/luu-tru/2026-12-17-buoi-07-van-phong/lecture-07.css. */
+
 .reveal.lecture-07 h1.lesson-title { font-size:1.5em; }
-.reveal.lecture-07 .lead { font-size:.86em; line-height:1.4; }
-.reveal.lecture-07 .small-note { font-size:.68em; color:#555; margin:12px 0 0; line-height:1.35; }
+.reveal.lecture-07 .lead { font-size:.86em; line-height:1.4; margin:.5em 0; }
+.reveal.lecture-07 .lead.soft { font-size:.78em; color:#3d3756; }
+.reveal.lecture-07 .lead.quote-line { font-size:.84em; margin:.3em 0 .1em; }
+.reveal.lecture-07 .small-note { font-size:.6em; color:#5b5670; margin:.4em 0 0; line-height:1.35; }
+.reveal.lecture-07 .unit-note { font-size:.56em; color:#5b5670; margin:0 0 -.4em; text-align:right; }
 .reveal.lecture-07 .keep { white-space:nowrap; }
 .reveal.lecture-07 .mandarin { white-space:nowrap; }
 .reveal.lecture-07 .mandarin [lang="zh-Hans"] { font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif; }
 .reveal.lecture-07 .mandarin .pinyin { font-family:inherit; font-size:.9em; font-weight:400; }
-.reveal.lecture-07 .teacher-reference { font-size:.8em; }
-.reveal.lecture-07 .term-en { display:block; font-weight:400; font-size:.82em; color:#6b6b6b; }
 @media print { .reveal.lecture-07 aside.notes { display:none!important; } }
 
-/* Tables */
+/* Câu hỏi và hai, ba cột chữ: cỡ chữ của Buổi 7 */
+.reveal.lecture-07 .ask { font-size:.84em; }
+.reveal.lecture-07 .two-col { gap:1.1em; margin:.6em 0 .4em; font-size:.76em; line-height:1.38; }
+.reveal.lecture-07 .two-col p { margin:.25em 0 0; }
+.reveal.lecture-07 .two-col.feat { font-size:.7em; }
+.reveal.lecture-07 .two-col.feat p { margin:.35em 0 0; }
+.reveal.lecture-07 .two-col.mr-cols { font-size:.7em; }
+.reveal.lecture-07 .fig-label { margin-top:.5em; }
+/* Câu thảo luận: bốn câu đánh số trên một slide, chữ nhỏ hơn và dòng chấm ngắn hơn. */
+.reveal.lecture-07 .disc { margin-top:.3em; }
+.reveal.lecture-07 .disc .ask { font-size:.72em; margin:.2em 0 0; }
+.reveal.lecture-07 .disc .ask .ask-line { height:.6em; margin-bottom:.4em; }
+.reveal.lecture-07 .disc.animal-q .ask { font-size:.86em; margin:.6em 0 .4em; }
+.reveal.lecture-07 .disc.animal-q .ask .ask-line { height:1.2em; margin-bottom:.8em; }
+
+/* Bảng kiểu sách (đệm ô theo lecture-kieu-moi.css, chỉ chỉnh cỡ chữ và độ rộng cột) */
 .reveal.lecture-07 .compact-table { width:100%; font-size:.74em; line-height:1.3; }
-.reveal.lecture-07 .compact-table th,
-.reveal.lecture-07 .compact-table td { padding:.34em .5em; vertical-align:top; }
-.reveal.lecture-07 .compact-table.small { font-size:.66em; }
+.reveal.lecture-07 .compact-table.small { font-size:.64em; }
 .reveal.lecture-07 .compact-table .en { color:#6b6b6b; font-style:italic; }
-.reveal.lecture-07 .compact-table td.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
-.reveal.lecture-07 .compact-table tr.hl td { background:#f5f1fa; font-weight:600; }
-.reveal.lecture-07 .animal-language-comparison { font-size:22px; line-height:1.32; table-layout:fixed; margin:10px 0 0; }
-.reveal.lecture-07 .animal-language-comparison th:first-child { width:19%; }
-.reveal.lecture-07 .animal-language-comparison th:not(:first-child) { width:40.5%; }
-.reveal.lecture-07 .animal-language-comparison th,
-.reveal.lecture-07 .animal-language-comparison td { padding:8px 12px; }
-.reveal.lecture-07 .animal-language-comparison td:first-child { font-weight:600; color:#245d76; }
-.reveal.lecture-07 .animal-language-comparison td:nth-child(2) { background:#f2f7f9; }
-.reveal.lecture-07 .animal-language-comparison td:nth-child(3) { background:#f5f1fa; }
+.reveal.lecture-07.kieu-moi table.compact-table.small td { padding:.38em .6em; }
+.reveal.lecture-07.kieu-moi table.compact-table.small td:first-child { padding-left:0; }
+.reveal.lecture-07 .world-table { font-size:.82em; }
+.reveal.lecture-07 .world-table td:first-child { font-weight:400; }
+.reveal.lecture-07 .web-table { font-size:.76em; }
+.reveal.lecture-07 .ug-table td:first-child { width:26%; white-space:nowrap; }
+.reveal.lecture-07 .map-table td:first-child { width:24%; }
+.reveal.lecture-07 .inter-table td:first-child { width:24%; }
+.reveal.lecture-07 .austin-table td:first-child { width:24%; }
+.reveal.lecture-07 .cl-table td:first-child { width:42%; }
+.reveal.lecture-07 .origin-table td:first-child { width:28%; white-space:nowrap; }
+.reveal.lecture-07 .theory-table td:first-child { width:32%; white-space:nowrap; }
+.reveal.lecture-07 .animal-table { font-size:.7em; }
+.reveal.lecture-07 .animal-table td:first-child { width:25%; }
+.reveal.lecture-07 .duality-table { font-size:.8em; }
+.reveal.lecture-07 .cognate-table { font-size:.8em; }
+.reveal.lecture-07 .cognate-table td:not(:first-child) { font-style:italic; }
+.reveal.lecture-07 .foxp2-table { font-size:.68em; }
+.reveal.lecture-07 .foxp2-table td:first-child { width:17%; }
+.reveal.lecture-07 .script-table { font-size:.76em; }
+.reveal.lecture-07 .animal-language-comparison { font-size:.65em; line-height:1.3; table-layout:fixed; margin:.3em 0 0; }
+.reveal.lecture-07 .animal-language-comparison th:first-child { width:21%; }
+.reveal.lecture-07 .animal-language-comparison th:not(:first-child) { width:39.5%; }
+.reveal.lecture-07.kieu-moi table.animal-language-comparison td { padding:.26em .6em; }
+.reveal.lecture-07.kieu-moi table.animal-language-comparison td:first-child { padding-left:0; }
 
-/* Cards */
-.reveal.lecture-07 .concept-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:18px 0; font-size:.8em; }
-.reveal.lecture-07 .concept-grid>div { background:#f2f7f9; border-top:4px solid #2A7291; padding:14px 18px; line-height:1.36; }
-.reveal.lecture-07 .concept-grid strong { color:#2A7291; }
-.reveal.lecture-07 .concept-grid p { margin:8px 0 0; }
-.reveal.lecture-07 .concept-grid.three { grid-template-columns:repeat(3,1fr); }
-.reveal.lecture-07 .concept-grid.four { grid-template-columns:repeat(4,1fr); gap:12px; font-size:.7em; }
-.reveal.lecture-07 .concept-grid.four>div { padding:12px 12px; }
-.reveal.lecture-07 .concept-grid.five { grid-template-columns:repeat(5,1fr); gap:10px; font-size:.64em; }
-.reveal.lecture-07 .concept-grid.five>div { padding:10px 10px; }
-.reveal.lecture-07 .concept-grid.tight { margin:10px 0; }
-.reveal.lecture-07 .concept-grid .alt { background:#f5f1fa; border-color:#6D4AA8; }
-.reveal.lecture-07 .concept-grid .alt strong { color:#553582; }
+/* Hai hoạt động gán nhãn: câu ví dụ hiện sẵn, nhãn hiện lần lượt; kẻ dòng mảnh như bảng kiểu sách. */
+.reveal.lecture-07 .cue-list { width:100%; font-size:.76em; border-collapse:collapse; margin:.3em 0; }
+.reveal.lecture-07 .cue-list td { padding:.34em .6em .34em 0; border-bottom:1px solid #e7e2f0; vertical-align:top; background:none; }
+.reveal.lecture-07 .cue-list tr:last-child td { border-bottom:0; }
+.reveal.lecture-07 .cue-list td.answer { color:#553582; font-weight:600; width:32%; }
 
-/* Media */
+/* Ảnh và bố cục chữ một bên, ảnh một bên */
 .reveal.lecture-07 figure { margin:0; text-align:center; }
 .reveal.lecture-07 figure img { display:block; margin:0 auto; max-width:100%; border:0; box-shadow:none; object-fit:contain; }
-.reveal.lecture-07 .large-figure img { width:100%; height:420px; max-height:420px; }
-.reveal.lecture-07 .side-figure img { width:100%; height:380px; max-height:380px; }
-.reveal.lecture-07 .mid-figure img { width:100%; height:330px; max-height:330px; }
+.reveal.lecture-07 .side-figure img { width:100%; height:360px; max-height:360px; }
 .reveal.lecture-07 figcaption { font-size:.6em; color:#555; margin-top:6px; line-height:1.3; }
-.reveal.lecture-07 .visual-split { display:grid; grid-template-columns:1.1fr 1fr; gap:26px; align-items:center; margin:16px 0; }
-.reveal.lecture-07 .visual-split>div { font-size:.8em; line-height:1.4; }
-.reveal.lecture-07 .visual-split>div.split-media { font-size:1em; }
-.reveal.lecture-07 .visual-split p { margin:0 0 14px; }
-.reveal.lecture-07 .visual-split p:last-child { margin-bottom:0; }
 .reveal.lecture-07 .visual-split.wide-left { grid-template-columns:1.45fr 1fr; gap:22px; }
-.reveal.lecture-07 .visual-split.wide-right { grid-template-columns:1fr 1.35fr; gap:22px; }
+.reveal.lecture-07 .visual-split .ask { font-size:1em; }
 
-/* Boxes */
-.reveal.lecture-07 .question-box { font-size:.78em; margin:14px auto 0; padding:12px 20px; line-height:1.35; }
-.reveal.lecture-07 .question-box .question-title { margin-bottom:6px; }
-.reveal.lecture-07 .question-box p { margin:0; }
-.reveal.lecture-07 .discussion-box { font-size:.74em; }
-.reveal.lecture-07 .discussion-box li { margin-bottom:4px; }
-.reveal.lecture-07 .key-box { font-size:.8em; }
-.reveal.lecture-07 .warn-box { font-size:.76em; }
-.reveal.lecture-07 .term-note { font-size:.64em; color:#555; margin:10px 0 0; line-height:1.35; }
-.reveal.lecture-07 blockquote.lead { width:auto; margin:12px 0; padding:10px 18px; border-left:6px solid #6D4AA8; background:#f5f1fa; box-shadow:none; font-style:normal; text-align:left; }
+/* Sơ đồ giao tiếp (2.4): cây đường mảnh, nhãn chữ không khung. */
+.reveal.lecture-07 .cm-ln { fill:none; stroke:#b4a6d8; stroke-width:1.6; }
+.reveal.lecture-07 .fg.comm-fig .lb.cm-n { text-align:center; font-size:.56em; }
+.reveal.lecture-07 .fg.comm-fig .lb.cm-n b { display:block; font-size:1.12em; color:#221D3D; }
+.reveal.lecture-07 .fg.comm-fig .lb.cm-n span { display:block; color:#5b5670; font-size:.88em; }
+.reveal.lecture-07 .fg.comm-fig .lb.cm-n.top b { color:#553582; }
+.reveal.lecture-07 .fg.comm-fig .lb.cm-n.lang b { color:#2A7291; }
 
-/* Fact strip */
-.reveal.lecture-07 .fact-row { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:16px 0; font-size:.74em; }
-.reveal.lecture-07 .fact-row.four { grid-template-columns:repeat(4,1fr); }
-.reveal.lecture-07 .fact-row>div { border-top:4px solid #6D4AA8; background:#f5f1fa; padding:12px 14px; line-height:1.35; }
-.reveal.lecture-07 .fact-row strong { display:block; color:#553582; font-size:1.25em; margin-bottom:6px; }
+/* Sơ đồ Jakobson (4.4): người nói, thông điệp, người nghe trên một hàng; điều nói đến ở trên; kênh và mã ở dưới. */
+.reveal.lecture-07 .jk-ln { fill:none; stroke:#b4a6d8; stroke-width:1.8; }
+.reveal.lecture-07 .jk-ln.thin { stroke-width:1.2; stroke-dasharray:4 4; }
+.reveal.lecture-07 .fg.jk-fig .lb.jk-n { text-align:center; font-size:.58em; line-height:1.3; }
+.reveal.lecture-07 .fg.jk-fig .lb.jk-n b { color:#221D3D; font-size:1.1em; }
+.reveal.lecture-07 .fg.jk-fig .lb.jk-n i { font-style:normal; color:#553582; font-weight:600; }
+.reveal.lecture-07 .fg.jk-fig .lb.jk-n span { display:block; color:#5b5670; }
 
-/* Cue list with answers revealed one by one (functions, speech acts) */
-.reveal.lecture-07 .cue-list { width:100%; font-size:.8em; border-collapse:collapse; margin:10px 0; }
-.reveal.lecture-07 .cue-list td { padding:.3em .5em; border-bottom:1px solid #ddd; vertical-align:top; }
-.reveal.lecture-07 .cue-list td.answer { color:#6D4AA8; font-weight:700; width:34%; }
+/* Hình bài đọc Dąbrowska: lời người lớn đi vào đầu trẻ, kính lúp soi tìm ngữ pháp. */
+.reveal.lecture-07 .db-flow { stroke:#6D4AA8; stroke-dasharray:1 2; }
+.reveal.lecture-07 .db-lens { fill:#fbfaff; stroke:#221D3D; stroke-width:2.6; }
+.reveal.lecture-07 .db-handle { stroke-width:5; }
+.reveal.lecture-07 .fg .lb.dw-l .db-q { font-size:2.4em; line-height:1; }
 
-/* Twelve computational linguistics tasks */
-.reveal.lecture-07 .task-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin:12px 0; font-size:.62em; }
-.reveal.lecture-07 .task-grid>div { background:#f2f7f9; border-left:4px solid #2A7291; padding:8px 10px; line-height:1.3; }
-.reveal.lecture-07 .task-grid strong { display:block; color:#245d76; }
-.reveal.lecture-07 .task-grid span { color:#555; }
-
-/* Numbered steps (Poliva) */
-.reveal.lecture-07 .step-list { counter-reset:step; list-style:none; margin:10px 0; padding:0; font-size:.72em; display:grid; grid-template-columns:1fr 1fr; gap:8px 22px; }
-.reveal.lecture-07 .step-list li { counter-increment:step; position:relative; padding:6px 10px 6px 44px; background:#f2f7f9; border-radius:6px; line-height:1.3; }
-.reveal.lecture-07 .step-list li::before { content:counter(step); position:absolute; left:10px; top:6px; width:24px; height:24px; border-radius:50%; background:#2A7291; color:#fff; font-weight:700; font-size:.9em; text-align:center; line-height:24px; }
-.reveal.lecture-07 .step-list li.wide { grid-column:1 / -1; }
-
-/* SVG diagrams */
-.reveal.lecture-07 .diagram { display:block; width:100%; height:auto; margin:6px auto; }
-.reveal.lecture-07 .diagram.h300 { height:300px; }
-.reveal.lecture-07 .diagram.h340 { height:340px; }
-.reveal.lecture-07 .diagram.h380 { height:380px; }
-.reveal.lecture-07 .diagram.h420 { height:420px; }
-
-/* Native text stays crisp and follows the slide's font metrics. */
-.reveal.lecture-07 .communication-map { margin:18px 0; font-size:.8em; line-height:1.35; }
-.reveal.lecture-07 .map-heading { background:#6D4AA8; color:#fff; padding:12px 18px; font-weight:700; border-radius:10px 10px 0 0; }
-.reveal.lecture-07 .communication-branches { display:grid; grid-template-columns:1.65fr 1fr; gap:18px; border:2px solid #d4c8e4; border-top:0; padding:18px; border-radius:0 0 10px 10px; }
-.reveal.lecture-07 .communication-branches>div { background:#f2f7f9; padding:14px 18px; }
-.reveal.lecture-07 .communication-branches strong { color:#245d76; }
-.reveal.lecture-07 .communication-branches p { margin:8px 0 14px; }
-.reveal.lecture-07 .modality-row { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
-.reveal.lecture-07 .modality-row span { display:block; background:#fff; border-top:3px solid #2A7291; padding:8px; text-align:center; }
-.reveal.lecture-07 .concept-grid.function-cards { grid-template-columns:repeat(3,1fr); font-size:.75em; gap:14px; }
-.reveal.lecture-07 .social-comparison { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:18px 0; font-size:.82em; }
-.reveal.lecture-07 .social-comparison>div { border-top:4px solid #2A7291; background:#f2f7f9; padding:14px 20px; text-align:center; }
-.reveal.lecture-07 .social-comparison>div:last-child { border-color:#6D4AA8; background:#f5f1fa; }
-.reveal.lecture-07 .social-comparison strong { color:#245d76; }
-.reveal.lecture-07 .social-comparison p { margin:8px 0 0; }
-.reveal.lecture-07 .relationship { display:flex; justify-content:center; align-items:center; gap:22px; margin:20px 0; }
-.reveal.lecture-07 .relationship span { border:2px solid #2A7291; border-radius:12px; padding:10px 20px; background:white; }
-.reveal.lecture-07 .relationship b { font-weight:400; color:#6D4AA8; font-size:1.4em; }
-
-/* Dunbar: observed genus means and a visibly separate human extrapolation. */
-.reveal.lecture-07 .dunbar-layout { display:grid; grid-template-columns:1.8fr 1fr; gap:24px; align-items:center; margin:18px 0 8px; }
+/* Dunbar: trung bình quan sát theo chi, phần ngoại suy cho người tách riêng bằng nét đứt. */
+.reveal.lecture-07 .dunbar-layout { display:grid; grid-template-columns:1.8fr 1fr; gap:24px; align-items:center; margin:12px 0 4px; }
 .reveal.lecture-07 .dunbar-figure { text-align:left; }
 .reveal.lecture-07 .plot-y-title { font-size:20px; font-weight:600; line-height:1.4; }
 .reveal.lecture-07 .plot-y-title span { display:block; font-size:18px; font-weight:400; color:#555; }
-.reveal.lecture-07 .dunbar-plot { position:relative; height:214px; margin-top:8px; }
+.reveal.lecture-07 .dunbar-plot { position:relative; height:200px; margin-top:8px; }
 .reveal.lecture-07 .dunbar-plot svg { display:block; width:100%; height:100%; margin:0; overflow:visible; }
-.reveal.lecture-07 .dunbar-grid { stroke:#dce3e7; stroke-width:1; fill:none; }
+.reveal.lecture-07 .dunbar-grid { stroke:#e7e2f0; stroke-width:1; fill:none; }
 .reveal.lecture-07 .dunbar-axes { stroke:#69727a; stroke-width:1.6; fill:none; }
 .reveal.lecture-07 .dunbar-fit { stroke:#2A7291; stroke-width:2.4; fill:none; opacity:.65; }
 .reveal.lecture-07 .dunbar-fit.extrapolation { stroke:#6D4AA8; stroke-dasharray:7 6; opacity:1; }
@@ -137,81 +115,29 @@
 .reveal.lecture-07 .point-key { color:#2A7291; }
 .reveal.lecture-07 .human-label { position:absolute; left:66%; top:0; font-size:20px; font-weight:600; color:#6D4AA8; line-height:1.25; }
 .reveal.lecture-07 .human-label small { font-size:18px; font-weight:400; }
-.reveal.lecture-07 .dunbar-explanation { font-size:23px; line-height:1.4; }
-.reveal.lecture-07 .dunbar-explanation strong { color:#245d76; }
-.reveal.lecture-07 .dunbar-explanation p { font-size:21px; margin:8px 0 0; }
-.reveal.lecture-07 .dunbar-finding { border-left:4px solid #2A7291; padding-left:15px; }
-.reveal.lecture-07 .dunbar-language { background:#f5f1fa; padding:12px 16px; margin-top:16px; border-radius:8px; }
-.reveal.lecture-07 .dunbar-language strong { color:#553582; }
+.reveal.lecture-07 .dunbar-explanation { font-size:21px; line-height:1.4; }
+.reveal.lecture-07 .dunbar-explanation h4 { margin:0; font-size:22px; color:#221D3D; text-transform:none; letter-spacing:0; }
+.reveal.lecture-07 .dunbar-explanation p { margin:6px 0 0; }
+.reveal.lecture-07 .dunbar-language { margin-top:18px; padding-top:14px; border-top:1px solid #e7e2f0; }
 
-/* Saussure: two inseparable faces of a sign, not a picture of a physical tree. */
-.reveal.lecture-07 .saussure-layout { display:grid; grid-template-columns:1.15fr 1fr; gap:32px; align-items:center; margin:8px 0; }
+/* Saussure: hai mặt không tách rời của một ký hiệu, kẻ đường mảnh, không nền. */
+.reveal.lecture-07 .saussure-layout { display:grid; grid-template-columns:1.15fr 1fr; gap:32px; align-items:center; margin:4px 0; }
 .reveal.lecture-07 .saussure-sign { text-align:left; }
-.reveal.lecture-07 .sign-pair { border:2px solid #c6b8dc; border-radius:14px; overflow:hidden; }
-.reveal.lecture-07 .sign-half { padding:8px 18px; }
-.reveal.lecture-07 .sign-concept { background:#edf6f1; }
-.reveal.lecture-07 .sign-sound { background:#f5f1fa; }
-.reveal.lecture-07 .sign-label { font-size:25px; font-weight:700; line-height:1.3; color:#245d76; }
-.reveal.lecture-07 .sign-label span { font-size:22px; font-weight:400; }
+.reveal.lecture-07 .sign-pair { border-top:1.5px solid #221D3D; border-bottom:1.5px solid #221D3D; }
+.reveal.lecture-07 .sign-half { padding:6px 0; }
+.reveal.lecture-07 .sign-label { font-size:25px; font-weight:600; line-height:1.3; color:#2A7291; }
+.reveal.lecture-07 .sign-label span { font-size:22px; font-weight:400; color:#5b5670; }
 .reveal.lecture-07 .sign-sound .sign-label { color:#553582; }
-.reveal.lecture-07 .sign-example { display:flex; align-items:center; gap:20px; margin-top:6px; min-height:54px; }
-.reveal.lecture-07 .sign-example svg { width:54px; height:54px; flex:0 0 54px; margin:0; }
-.reveal.lecture-07 .sign-example strong { color:#221D3D; font-size:32px; font-weight:600; line-height:1.2; }
-.reveal.lecture-07 .sign-binding { display:flex; justify-content:center; align-items:center; gap:12px; background:white; color:#553582; font-size:23px; line-height:1.2; padding:4px 14px; border-top:1px solid #d9d1e5; border-bottom:1px solid #d9d1e5; }
-.reveal.lecture-07 .sign-binding span { font-size:30px; line-height:1; }
-.reveal.lecture-07 .sign-languages { display:grid; grid-template-columns:repeat(3,1fr); margin-top:12px; font-size:22px; line-height:1.2; text-align:center; color:#555; }
-.reveal.lecture-07 .sign-languages>span+span { border-left:1px solid #d4d9dd; }
+.reveal.lecture-07 .sign-example { display:flex; align-items:center; gap:20px; margin-top:4px; min-height:50px; }
+.reveal.lecture-07 .sign-example svg { width:50px; height:50px; flex:0 0 50px; margin:0; }
+.reveal.lecture-07 .sign-example strong { color:#221D3D; font-size:31px; font-weight:600; line-height:1.2; }
+.reveal.lecture-07 .sign-binding { display:flex; align-items:center; gap:12px; color:#553582; font-size:22px; line-height:1.2; padding:4px 0; border-top:1px dotted #b4a6d8; border-bottom:1px dotted #b4a6d8; }
+.reveal.lecture-07 .sign-binding span { font-size:26px; line-height:1; }
+.reveal.lecture-07 .sign-languages { display:grid; grid-template-columns:repeat(3,1fr); margin-top:10px; font-size:22px; line-height:1.2; text-align:center; color:#555; }
+.reveal.lecture-07 .sign-languages>span+span { border-left:1px solid #e7e2f0; }
 .reveal.lecture-07 .sign-languages strong { display:block; font-size:28px; font-weight:600; color:#553582; margin-top:3px; }
-.reveal.lecture-07 .saussure-sign figcaption { text-align:center; font-size:21px; margin-top:9px; }
-.reveal.lecture-07 .saussure-summary { display:grid; gap:18px; font-size:29px; line-height:1.3; }
-.reveal.lecture-07 .saussure-summary>div { padding-left:18px; border-left:4px solid #d4c8e4; }
-.reveal.lecture-07 .saussure-summary strong { font-size:29px; color:#245d76; }
-.reveal.lecture-07 .saussure-summary p { margin:6px 0 0; }
-
-/* 15/12: lộ trình buổi học và tổng kết theo chuẩn Buổi 14 (con đường tự vẽ, trạm tròn có icon) */
-.reveal.lecture-07 .fg { position:relative; width:100%; margin:4px auto 0; font-size:1.25em; }
-.reveal.lecture-07 .visual-split .fg { font-size:1.5em; }
-.reveal.lecture-07 .fg > svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
-.reveal.lecture-07 .fg .lb { position:absolute; white-space:nowrap; line-height:1.15; font-size:.52em; color:#221D3D; transform:translate(-50%,-50%); }
-.reveal.lecture-07 .fg .lb.al { transform:translate(0,-50%); text-align:left; }
-.reveal.lecture-07 .fg .lb.ar { transform:translate(-100%,-50%); text-align:right; }
-.reveal.lecture-07 .fg .lb span { display:block; font-size:.86em; color:#5d5a72; }
-.reveal.lecture-07 .fg .fragment, .reveal.lecture-07 .fg svg .fragment { transition:opacity .3s ease; }
-.reveal.lecture-07 .fg svg .fragment:not(.visible) { opacity:0; }
-.reveal.lecture-07 .ri { fill:none; stroke:#fff; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
-.reveal.lecture-07 .fg.rmap { margin-top:6px; }
-.reveal.lecture-07 .rm-end { fill:none; stroke:#8f7cc0; stroke-width:3.5; stroke-linecap:round; stroke-linejoin:round; }
-.reveal.lecture-07 .rm-c0 { fill:#6D4AA8; stroke:#fff; stroke-width:4; }
-.reveal.lecture-07 .rm-c1 { fill:#2A7291; stroke:#fff; stroke-width:4; }
-.reveal.lecture-07 .fg .lb.ab { transform:translate(-50%,-100%); text-align:center; }
-.reveal.lecture-07 .fg .lb.rm-l { white-space:normal; width:28.4%; text-align:center; font-size:.5em; line-height:1.3; }
-.reveal.lecture-07 .fg .lb.rm-l b { display:block; font-size:1.12em; line-height:1.2; color:#221D3D; margin-bottom:4px; text-wrap:balance; }
-.reveal.lecture-07 .fg .lb.rm-l em { font-style:normal; color:#6D4AA8; margin-right:.35em; }
-.reveal.lecture-07 .fg .lb.rm-l.dn em { color:#2A7291; }
-.reveal.lecture-07 .fg .lb.rm-l span { display:block; color:#5a5670; text-wrap:balance; }
-.reveal.lecture-07 .ri.thin { stroke-width:1.8; } .reveal.lecture-07 .ri.thick { stroke-width:3.2; }
-.reveal.lecture-07 .rif { fill:#fff; stroke:none; } .reveal.lecture-07 .rif.soft { fill-opacity:.45; }
-/* 26/11: lộ trình chuyển động kiểu 3Blue1Brown. Trạng thái tĩnh là hình đầy đủ (overview, bản in);
-   khi slide là slide hiện tại thì con đường tự vẽ, vạch giữa, trạm và nhãn hiện theo nhịp --d tính sẵn trong builder. */
-.reveal.lecture-07 .rm-road { fill:none; stroke:#ece6f6; stroke-width:22; stroke-linecap:round; stroke-dasharray:1 2; stroke-dashoffset:0; }
-.reveal.lecture-07 .rm-dash { fill:none; stroke:#a996d6; stroke-width:2.6; stroke-linecap:round; }
-.reveal.lecture-07 .rm-st { transform-box:fill-box; transform-origin:50% 50%; }
-.reveal.lecture-07 .rm-in { display:block; }
-.reveal.lecture-07 section.present .rm-road { animation:rmDraw 2.6s linear .25s both; }
-.reveal.lecture-07 section.present .rm-dash, .reveal.lecture-07 section.present .rm-end { animation:rmFade .25s ease-out var(--d) both; }
-.reveal.lecture-07 section.present .rm-st { animation:rmPop .55s cubic-bezier(.3,1.55,.5,1) var(--d) both; }
-.reveal.lecture-07 section.present .rm-l.up .rm-in { animation:rmUp .6s ease-out var(--d) both; }
-.reveal.lecture-07 section.present .rm-l.dn .rm-in { animation:rmDn .6s ease-out var(--d) both; }
-@keyframes rmDraw { from { stroke-dashoffset:1.02; } to { stroke-dashoffset:0; } }
-@keyframes rmFade { from { opacity:0; } to { opacity:1; } }
-@keyframes rmPop { 0% { opacity:0; transform:scale(.2); } 60% { opacity:1; } 100% { opacity:1; transform:scale(1); } }
-@keyframes rmUp { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
-@keyframes rmDn { from { opacity:0; transform:translateY(-14px); } to { opacity:1; transform:none; } }
-@media (prefers-reduced-motion: reduce) {
-  .reveal.lecture-07 section.present .rm-road, .reveal.lecture-07 section.present .rm-dash, .reveal.lecture-07 section.present .rm-end,
-  .reveal.lecture-07 section.present .rm-st, .reveal.lecture-07 section.present .rm-in { animation:none; }
-}
-.reveal.lecture-07 .rans .lb.rm-l span { color:#553582; font-weight:600; font-size:1.06em; }
-.reveal.lecture-07 .fg .lb.at { transform:translate(-50%,0); text-align:center; }
-.reveal.lecture-07 .fg.rmap .lb.rm-l { width:30%; }
-.reveal.lecture-07 .rans .lb.rm-l span { font-size:.98em; }
+.reveal.lecture-07 .saussure-sign figcaption { text-align:center; font-size:19px; margin-top:8px; }
+.reveal.lecture-07 .saussure-summary { display:grid; gap:14px; font-size:26px; line-height:1.3; }
+.reveal.lecture-07 .saussure-summary>div+div { padding-top:12px; border-top:1px solid #e7e2f0; }
+.reveal.lecture-07 .saussure-summary h4 { margin:0; font-size:27px; color:#2A7291; text-transform:none; letter-spacing:0; }
+.reveal.lecture-07 .saussure-summary p { margin:4px 0 0; }

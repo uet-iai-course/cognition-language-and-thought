@@ -9,31 +9,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="../index-pages.css">
   <style>
-    .sched { font-size: 0.9rem; }
-    .sched th, .sched td { padding: 8px 12px; }
-    .sched td { vertical-align: top; }
-    .sched td.wk { text-align: center; font-weight: 800; font-size: 1.1rem;
-      color: var(--accent-dark); white-space: nowrap; width: 3.5rem; }
-    .sched td.lec { width: 34%; }
-    .sched td.lec a { display: block; font-weight: 600; }
-    .sched td.rd { font-size: 0.84rem; line-height: 1.5; }
-    .sched .nb-row { margin-top: 6px; }
-    .notebook-tag { font-size: 0.76rem; padding: 2px 7px; white-space: nowrap; }
-    .tag-soon { background: transparent; border: 1px dashed var(--line, #d8d2c8);
-      color: var(--muted); font-weight: 500; }
     .section-title .ic { margin-right: 0.45rem; font-size: 1.05em; vertical-align: -0.05em; }
-    .info-grid h3 { display: flex; align-items: center; gap: 0.5rem; font-size: 1.05rem; }
-    .info-grid { margin-top: 34px; gap: 24px; }
     .roadmap { padding: 12px 22px 10px; }
     .roadmap-hint { margin: 0 0 2px; text-align: right; font-size: 0.8rem; color: var(--muted); }
     .roadmap-wrap { overflow-x: auto; }
     .roadmap-svg { display: block; width: 100%; min-width: 760px; height: auto; }
-    .info-grid .plain-list li + li { margin-top: 8px; }
-    .info-grid .plain-list b { color: var(--accent-dark); }
-    .info-grid .book-list { gap: 8px; }
-    .info-grid .book-item { padding: 9px 13px; border-radius: 12px; }
-    .info-grid .book-title { font-style: normal; font-weight: 600; font-size: 0.95rem; }
-    .info-grid .book-author { margin-top: 2px; font-size: 0.84rem; }
+
+    .sched { min-width: 680px; }
+    .sched td.no { width: 4.2rem; white-space: nowrap; }
+    .sched td.no b { display: block; font-size: 1.15rem; font-weight: 800; color: var(--accent-dark); line-height: 1.2; }
+    .sched td.no span { display: block; font-size: 0.78rem; color: var(--muted); }
+    .sched td.lec { width: 38%; }
+    .sched td.lec > a { font-weight: 650; text-decoration: none; }
+    .sched td.lec > a:hover { text-decoration: underline; }
+    .sched .milestone { display: block; margin-top: 6px; font-size: 0.82rem; color: var(--muted); }
+    .sched .milestone b { color: var(--text); font-weight: 650; }
+    .sched td.rd { font-size: 0.86rem; color: var(--text); }
+    .sched td.rd span { display: block; }
+    .sched td.rd span + span { margin-top: 4px; }
+    .table-note { margin: 14px 0 0; font-size: 0.88rem; color: var(--muted); }
+    .grade td { vertical-align: baseline; }
+    .grade td.pct { width: 4.2rem; font-size: 1.15rem; font-weight: 800; color: var(--accent-dark); white-space: nowrap; }
+    .grade td.part { width: 30%; font-weight: 650; }
+    .books { list-style: none; margin: 0; padding: 0; }
+    .books li { padding: 10px 2px; border-bottom: 1px solid var(--line); line-height: 1.5; }
+    .books li:last-child { border-bottom: 0; }
+    /* Màn hình hẹp: mỗi dòng xếp thành hai cột (số buổi | nội dung), bài đọc nằm dưới tên bài */
+    @media (max-width: 640px) {
+      .sched { min-width: 0; }
+      .sched thead { display: none; }
+      .sched tr, .grade tr { display: grid; grid-template-columns: 3.4rem 1fr; border-bottom: 1px solid var(--line); }
+      .sched tbody tr:last-child, .grade tbody tr:last-child { border-bottom: 0; }
+      .sched td, .grade td { border-bottom: 0; padding: 12px 6px 4px; }
+      .sched td.lec, .grade td.part { width: auto; }
+      .sched td.rd, .grade td:last-child { grid-column: 2; padding-top: 2px; padding-bottom: 14px; }
+    }
   </style>
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 </head>
@@ -41,19 +51,21 @@
 <body>
   <main class="page-shell">
     <section class="hero">
+      <a class="back-link" href="../"><span aria-hidden="true">←</span> Quay lại trang tổng</a>
       <p class="eyebrow">IAI · UET · VNU</p>
       <h1>Nhận thức, Ngôn ngữ và Tư duy</h1>
       <p class="hero-subtitle">Học kì 1 · Năm học 2026-2027 · AIT3018 · 3 tín chỉ</p>
       <div class="hero-text">
         <p>
-          Khoa học thần kinh, tâm lý học nhận thức, ngôn ngữ học và triết học tâm trí —
-          nhìn từ phía Trí tuệ nhân tạo. Không lập trình.
+          Môn học tìm hiểu cách con người nhận thức thế giới, dùng ngôn ngữ và tư duy, qua các nghiên cứu của khoa học
+          thần kinh, tâm lý học, ngôn ngữ học và triết học. Mỗi phần đều liên hệ với trí tuệ nhân tạo. Môn học không có
+          bài tập lập trình.
         </p>
       </div>
       <div class="hero-actions">
-        <a class="secondary-link" href="../">
-          <span aria-hidden="true">←</span>
-          <span>Quay lại trang tổng</span>
+        <a class="primary-link" href="thi-cuoi-ky.html">
+          <span>Hướng dẫn thi cuối kỳ</span>
+          <span aria-hidden="true">→</span>
         </a>
       </div>
     </section>
@@ -151,126 +163,132 @@
       <h2 class="section-title"><span class="ic" aria-hidden="true">📅</span>Lịch giảng dạy</h2>
       <div class="panel">
         <div class="table-wrap">
-          <table class="schedule-table sched">
+          <table class="ruled sched">
             <thead>
               <tr>
-                <th>Tuần</th>
+                <th>Buổi</th>
                 <th>Bài giảng</th>
-                <th>Bài đọc</th>
+                <th>Bài đọc giao cuối buổi</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td class="wk">1</td>
-                <td class="lec"><a href="bai-01-nhap-mon-khoa-hoc-ve-nao-bo.html">Bài 1: Nhập môn Khoa học về Não bộ</a></td>
-                <td class="rd">Searle, J. R. (1980). <em>Minds, Brains and Programs</em>. Behavioral and Brain Sciences 3(3).</td>
+                <td class="no"><b>1</b><span>09/09</span></td>
+                <td class="lec"><a href="bai-01-nhap-mon-khoa-hoc-ve-nao-bo.html">Nhập môn khoa học về não bộ</a></td>
+                <td class="rd"><span>Searle, J. R. (1980). <em>Minds, brains, and programs</em>.</span></td>
               </tr>
               <tr>
-                <td class="wk">2</td>
-                <td class="lec"><a href="bai-02-giai-phau-than-kinh-chuc-nang.html">Bài 2: Giải phẫu thần kinh chức năng</a></td>
-                <td class="rd">Savage-Rumbaugh, E. S. et al. (1986). <em>Spontaneous symbol acquisition and communicative use by pygmy chimpanzees</em>.</td>
+                <td class="no"><b>2</b><span>16/09</span></td>
+                <td class="lec"><a href="bai-02-giai-phau-than-kinh-chuc-nang.html">Giải phẫu thần kinh chức năng</a></td>
+                <td class="rd"><span>Savage-Rumbaugh, E. S. và cs. (1986). <em>Spontaneous symbol acquisition and communicative use by pygmy chimpanzees</em>.</span></td>
               </tr>
               <tr>
-                <td class="wk">3</td>
-                <td class="lec"><a href="bai-03-triet-hoc-tam-tri.html">Bài 3: Triết học Tâm trí</a></td>
-                <td class="rd">Dennett, D. (1988). <em>Quining Qualia</em>.<br>Nagel, T. (1974). <em>What Is It Like to Be a Bat?</em><br>Wilson, M. (2002). <em>Six Views of Embodied Cognition</em>.</td>
+                <td class="no"><b>3</b><span>23/09</span></td>
+                <td class="lec"><a href="bai-03-triet-hoc-tam-tri.html">Triết học tâm trí</a></td>
+                <td class="rd"><span>Dennett, D. C. (1988). <em>Quining qualia</em>.</span><span>Nagel, T. (1974). <em>What is it like to be a bat?</em></span><span>Wilson, M. (2002). <em>Six views of embodied cognition</em>.</span></td>
               </tr>
               <tr>
-                <td class="wk">4</td>
-                <td class="lec"><a href="bai-04-nhan-thuc-cam-giac-tri-giac-chu-y-tri-nho.html">Bài 4: Nhận thức: Cảm giác, Tri giác, Chú ý, Trí nhớ</a></td>
-                <td class="rd">Miller, G. A. (1956). <em>The Magical Number Seven, Plus or Minus Two</em>.<br>Wason, P. C. (1968). <em>Reasoning about a rule</em>. QJEP 20(3).</td>
+                <td class="no"><b>4</b><span>07/10</span></td>
+                <td class="lec"><a href="bai-04-nhan-thuc-cam-giac-tri-giac-chu-y-tri-nho.html">Nhận thức: cảm giác, tri giác, chú ý, trí nhớ</a></td>
+                <td class="rd"><span>Miller, G. A. (1956). <em>The magical number seven, plus or minus two</em>.</span><span>Wason, P. C. (1968). <em>Reasoning about a rule</em>.</span></td>
               </tr>
               <tr>
-                <td class="wk">5</td>
-                <td class="lec"><a href="bai-05-hinh-anh-tam-tri-giai-quyet-van-de-suy-luan-ra-quyet-dinh.html">Bài 5: Hình ảnh tâm trí, Giải quyết vấn đề, Suy luận, Ra quyết định</a></td>
-                <td class="rd">Newell, A., Shaw, J. C. &amp; Simon, H. A. (1958). <em>Elements of a theory of human problem solving</em>.</td>
+                <td class="no"><b>5</b><span>14/10</span></td>
+                <td class="lec"><a href="bai-05-hinh-anh-tam-tri-giai-quyet-van-de-suy-luan-ra-quyet-dinh.html">Hình ảnh tâm trí, giải quyết vấn đề, suy luận và ra quyết định</a></td>
+                <td class="rd"><span>Newell, A., Shaw, J. C. và Simon, H. A. (1958). <em>Elements of a theory of human problem solving</em>.</span></td>
               </tr>
               <tr>
-                <td class="wk">6</td>
-                <td class="lec"><a href="bai-06-cam-xuc-tri-thong-minh-sang-tao.html">Bài 6: Cảm xúc, Trí thông minh và Sáng tạo</a></td>
-                <td class="rd">Mervis, C. B. &amp; Rosch, E. (1981). <em>Categorization of natural objects</em>.</td>
+                <td class="no"><b>6</b><span>21/10</span></td>
+                <td class="lec"><a href="bai-06-cam-xuc-tri-thong-minh-sang-tao.html">Cảm xúc, trí thông minh và sáng tạo</a></td>
+                <td class="rd"><span>Mervis, C. B. và Rosch, E. (1981). <em>Categorization of natural objects</em>.</span></td>
               </tr>
               <tr>
-                <td class="wk">7</td>
-                <td class="lec"><a href="bai-07-khai-niem-ban-chat-nguon-goc-ngon-ngu.html">Bài 7: Khái niệm, Bản chất và Nguồn gốc Ngôn ngữ</a></td>
-                <td class="rd"><em>What exactly is Universal Grammar?</em><br>Cole, T. C. H. &amp; Siebert-Cole, E. (2024). <em>Trees of Languages</em> (poster).</td>
+                <td class="no"><b>7</b><span>28/10</span></td>
+                <td class="lec"><a href="bai-07-khai-niem-ban-chat-nguon-goc-ngon-ngu.html">Khái niệm, bản chất và nguồn gốc ngôn ngữ</a></td>
+                <td class="rd"><span>Dąbrowska, E. (2015). <em>What exactly is Universal Grammar, and has anyone seen it?</em></span><span>Cole, T. C. H. và Siebert-Cole, E. (2024). <em>Trees of languages</em> (poster).</span></td>
               </tr>
               <tr>
-                <td class="wk">8</td>
-                <td class="lec"><a href="bai-08-cau-truc-cua-ngon-ngu.html">Bài 8: Cấu trúc của Ngôn ngữ</a></td>
-                <td class="rd">Lakoff, G. &amp; Johnson, M. (1980). <em>Metaphors We Live By</em>.</td>
+                <td class="no"><b>8</b><span>04/11</span></td>
+                <td class="lec"><a href="bai-08-cau-truc-cua-ngon-ngu.html">Cấu trúc của ngôn ngữ</a></td>
+                <td class="rd"><span>Lakoff, G. và Johnson, M. (1980). <em>Conceptual metaphor in everyday language</em>.</span></td>
               </tr>
               <tr>
-                <td class="wk">9</td>
-                <td class="lec"><a href="bai-09-thu-dac-san-sinh-ngon-ngu-va-cong-nghe.html">Bài 9: Thụ đắc, Sản sinh và Công nghệ Ngôn ngữ</a><div class="nb-row"><span class="notebook-tag">📝 Nộp tiểu luận: 23:59 Chủ nhật, 15/11/2026</span></div></td>
-                <td class="rd">Henrich, J., Heine, S. J. &amp; Norenzayan, A. (2010). <em>The Weirdest People in the World?</em></td>
+                <td class="no"><b>9</b><span>11/11</span></td>
+                <td class="lec"><a href="bai-09-thu-dac-san-sinh-ngon-ngu-va-cong-nghe.html">Thụ đắc, sản sinh và công nghệ ngôn ngữ</a><span class="milestone"><b>Tiểu luận giữa kỳ:</b> hạn nộp 23:59 Chủ nhật, 15/11/2026</span></td>
+                <td class="rd"><span>Henrich, J., Heine, S. J. và Norenzayan, A. (2010). <em>The weirdest people in the world?</em></span></td>
               </tr>
               <tr>
-                <td class="wk">10</td>
-                <td class="lec"><a href="bai-10-tu-duy-lich-su-don-vi-qua-trinh.html">Bài 10: Tư duy: Lịch sử, Đơn vị, Quá trình</a></td>
-                <td class="rd">Lucy, J. A. (1997). <em>Linguistic Relativity</em>.<br>Whorf, B. L. <em>The relation of habitual thought and behavior to language</em>.</td>
+                <td class="no"><b>10</b><span>18/11</span></td>
+                <td class="lec"><a href="bai-10-tu-duy-lich-su-don-vi-qua-trinh.html">Tư duy: lịch sử, đơn vị và quá trình</a></td>
+                <td class="rd"><span>Lucy, J. A. (1997). <em>Linguistic relativity</em>.</span><span>Whorf, B. L. (1941). <em>The relation of habitual thought and behavior to language</em>.</span></td>
               </tr>
               <tr>
-                <td class="wk">11</td>
-                <td class="lec"><a href="bai-11-tu-duy-loai-hinh-binh-dien-de-quy.html">Bài 11: Tư duy: Loại hình, Bình diện, Công cụ và Tư duy Đệ quy</a></td>
-                <td class="rd">Kay, P. &amp; McDaniel, C. K. (1978). <em>The linguistic significance of the meanings of basic color terms</em>.</td>
+                <td class="no"><b>11</b><span>25/11</span></td>
+                <td class="lec"><a href="bai-11-tu-duy-loai-hinh-binh-dien-de-quy.html">Tư duy: loại hình, bình diện, công cụ và tư duy đệ quy</a></td>
+                <td class="rd"><span>Kay, P. và McDaniel, C. K. (1978). <em>The linguistic significance of the meanings of basic color terms</em>.</span></td>
               </tr>
               <tr>
-                <td class="wk">12</td>
-                <td class="lec"><a href="bai-12-moi-quan-he-nhan-thuc-ngon-ngu-tu-duy.html">Bài 12: Mối quan hệ Nhận thức – Ngôn ngữ – Tư duy</a></td>
-                <td class="rd">Boroditsky, L. <em>Time in the mind: using space to think about time</em>.<br>Boroditsky, L. <em>Does language shape thought? Mandarin and English speakers' conceptions of time</em>.<br>Boroditsky, L. <em>Metaphoric structuring: understanding time through spatial metaphors</em>.</td>
+                <td class="no"><b>12</b><span>02/12</span></td>
+                <td class="lec"><a href="bai-12-moi-quan-he-nhan-thuc-ngon-ngu-tu-duy.html">Mối quan hệ giữa nhận thức, ngôn ngữ và tư duy</a></td>
+                <td class="rd"><span>Casasanto, D. và Boroditsky, L. (2008). <em>Time in the mind: using space to think about time</em>.</span><span>Boroditsky, L. (2001). <em>Does language shape thought? Mandarin and English speakers’ conceptions of time</em>.</span><span>Boroditsky, L. (2000). <em>Metaphoric structuring: understanding time through spatial metaphors</em>.</span></td>
               </tr>
               <tr>
-                <td class="wk">13</td>
-                <td class="lec"><a href="bai-13-vi-du-ve-moi-quan-he-nhan-thuc-ngon-ngu-tu-duy.html">Bài 13: Ví dụ về mối quan hệ Nhận thức – Ngôn ngữ – Tư duy</a></td>
-                <td class="rd">Boroditsky, L., Schmidt, L. A. &amp; Phillips, W. <em>Sex, Syntax and Semantics</em>.</td>
+                <td class="no"><b>13</b><span>09/12</span></td>
+                <td class="lec"><a href="bai-13-vi-du-ve-moi-quan-he-nhan-thuc-ngon-ngu-tu-duy.html">Ví dụ về mối quan hệ nhận thức, ngôn ngữ và tư duy</a></td>
+                <td class="rd"><span>Boroditsky, L., Schmidt, L. A. và Phillips, W. (2003). <em>Sex, syntax, and semantics</em>.</span></td>
               </tr>
               <tr>
-                <td class="wk">14</td>
-                <td class="lec"><a href="bai-14-ngon-ngu-va-dac-trung-dan-toc-truong-hop-tieng-viet.html">Bài 14: Ngôn ngữ và đặc trưng dân tộc: trường hợp tiếng Việt</a></td>
-                <td class="rd">Spelke, E. S. &amp; Tsivkin, S. (2001). <em>Language and number: a bilingual training study</em>.<br>Dehaene, S. &amp; Cohen, L. (1995). <em>Towards an anatomical and functional model of number processing</em>.<br>Dehaene, S. (1992). <em>Varieties of numerical abilities</em>.</td>
+                <td class="no"><b>14</b><span>16/12</span></td>
+                <td class="lec"><a href="bai-14-ngon-ngu-va-dac-trung-dan-toc-truong-hop-tieng-viet.html">Ngôn ngữ và đặc trưng dân tộc: trường hợp tiếng Việt</a></td>
+                <td class="rd"><span>Spelke, E. S. và Tsivkin, S. (2001). <em>Language and number: a bilingual training study</em>.</span><span>Dehaene, S. và Cohen, L. (1995). <em>Towards an anatomical and functional model of number processing</em>.</span><span>Dehaene, S. (1992). <em>Varieties of numerical abilities</em>.</span></td>
               </tr>
               <tr>
-                <td class="wk">15</td>
-                <td class="lec"><a href="bai-15-tieng-viet-tiep-va-tong-ket-mon-hoc.html">Bài 15: Tiếng Việt (tiếp) + Tổng kết môn học</a><div class="nb-row"><span class="notebook-tag">🎓 Ôn thi vấn đáp</span></div></td>
-                <td class="rd">Alves, M. J. <em>Linguistic research on the origins of the Vietnamese language</em>.<br>Alves, M. J. <em>Đông Sơn và nguồn gốc tiếng Việt</em> (Ngô Bắc dịch).</td>
+                <td class="no"><b>15</b><span>23/12</span></td>
+                <td class="lec"><a href="bai-15-tieng-viet-tiep-va-tong-ket-mon-hoc.html">Tiếng Việt (tiếp) và tổng kết môn học</a><span class="milestone"><b>Sau buổi này:</b> thi vấn đáp, xem <a href="thi-cuoi-ky.html">hướng dẫn thi</a></span></td>
+                <td class="rd"><span>Alves, M. J. (2006). <em>Linguistic research on the origins of the Vietnamese language: an overview</em>.</span><span>Alves, M. J. (2020). <em>The Đông Sơn speech community: evidence for Vietic</em>, bản dịch tiếng Việt của Ngô Bắc.</span></td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p class="panel-copy muted-text">
-          Bài đọc giao cuối buổi, thảo luận đầu buổi sau; PDF phát trên Canvas. Slide đăng dần.
-        </p>
+        <p class="table-note">Lớp học thứ Tư, 09:50-12:30. Bài đọc giao cuối buổi được thảo luận đầu buổi sau; PDF bài đọc có trên Canvas.</p>
       </div>
     </section>
 
     <section>
-      <div class="info-grid">
-        <article class="panel">
-          <h3><span class="ic" aria-hidden="true">📊</span>Đánh giá</h3>
-          <ul class="plain-list">
-            <li><b>20%</b> Chuyên cần &amp; quiz — quiz cuối buổi và quiz bài đọc hằng tuần</li>
-            <li><b>20%</b> Giữa kỳ: tiểu luận phân tích phim. <a href="https://docs.google.com/spreadsheets/d/1ssQQzE2ggi4O6BBYHEzF6xJ2Tkpa1Dtv5RZfNkNmUgw/edit?usp=sharing" target="_blank" rel="noopener">Đăng ký phim</a> trước hoặc đúng <b>23:59 ngày 13/10/2026</b>; <a href="https://portal.uet.vnu.edu.vn/courses/6811/assignments/79966">nộp PDF trên Canvas</a> trước hoặc đúng <b>23:59 Chủ nhật, 15/11/2026</b> (giờ Việt Nam).</li>
-            <li><b>60%</b> Cuối kỳ: thi vấn đáp. Hướng dẫn thi sẽ được thông báo trên Canvas.</li>
-          </ul>
-        </article>
-        <article class="panel">
-          <h3><span class="ic" aria-hidden="true">📚</span>Tài liệu học tập</h3>
-          <ul class="book-list">
-            <li class="book-item">
-              <span class="book-title">Cognitive Neuroscience of Language</span>
-              <span class="book-author">David Kemmerer</span>
-            </li>
-            <li class="book-item">
-              <span class="book-title">Grounding Cognition</span>
-              <span class="book-author">Diane Pecher &amp; Rolf A. Zwaan</span>
-            </li>
-            <li class="book-item">
-              <span class="book-title">Cognition</span>
-              <span class="book-author">John G. Benjafield và cộng sự</span>
-            </li>
-          </ul>
-        </article>
+      <h2 class="section-title"><span class="ic" aria-hidden="true">📊</span>Đánh giá</h2>
+      <div class="panel">
+        <div class="table-wrap">
+          <table class="ruled grade">
+            <tbody>
+              <tr>
+                <td class="pct">20%</td>
+                <td class="part">Chuyên cần và quiz</td>
+                <td>Quiz cuối buổi và quiz bài đọc hằng tuần trên Canvas.</td>
+              </tr>
+              <tr>
+                <td class="pct">20%</td>
+                <td class="part">Tiểu luận giữa kỳ</td>
+                <td>Phân tích một bộ phim. <a href="https://portal.uet.vnu.edu.vn/courses/6811/assignments/79966">Nộp PDF trên Canvas</a>, hạn 23:59 Chủ nhật, 15/11/2026.</td>
+              </tr>
+              <tr>
+                <td class="pct">60%</td>
+                <td class="part">Thi vấn đáp cuối kỳ</td>
+                <td>Xem <a href="thi-cuoi-ky.html">hướng dẫn thi</a>. <a href="https://docs.google.com/spreadsheets/d/1bnlHlD8O_EYoHrc5wX6vtdUZKrZmm4bLXmnley1D6No/edit?usp=sharing" target="_blank" rel="noopener">Đăng ký hai bài đọc</a> (đăng nhập bằng tài khoản VNU), hạn 23:59 Chủ nhật, 03/01/2027.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title"><span class="ic" aria-hidden="true">📚</span>Tài liệu tham khảo</h2>
+      <div class="panel">
+        <ul class="books">
+          <li>Kemmerer, D. <em>Cognitive Neuroscience of Language</em>.</li>
+          <li>Pecher, D. và Zwaan, R. A. (chủ biên). <em>Grounding Cognition</em>.</li>
+          <li>Benjafield, J. G. và cs. <em>Cognition</em>.</li>
+        </ul>
       </div>
     </section>
 

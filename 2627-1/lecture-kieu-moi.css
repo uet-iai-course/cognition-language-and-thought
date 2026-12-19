@@ -1,0 +1,284 @@
+/* ==========================================================================
+   Kiểu mới dùng chung cho mọi deck (17/12/2026)
+   Bật cho một deck: thêm lớp "kieu-moi" vào <div class="reveal …"> và nạp tệp này
+   sau lecture-style.css. Mọi rule đều nằm dưới .reveal.kieu-moi, nên deck chưa bật
+   không đổi gì. Lý do từng rule: SLIDE_STYLE_GUIDE.md mục 8.11 và phần ghi chú trong tệp.
+   Gồm: câu hỏi .ask; bỏ hộp nhấn key-box; trích dẫn không khung; mốc thời gian chữ nhỏ;
+   dải đánh dấu "Tự học"; sơ đồ chuỗi bước .pipeline và dòng thời gian; bảng kiểu sách;
+   hai cột chữ đối chiếu.
+   ========================================================================== */
+
+/* Câu hỏi cho lớp (17/12/2026): không khung, không nhãn. Dấu hỏi (hoặc số thứ tự) treo lề trái; dưới câu là dòng chấm
+   để trả lời, kẻ ra một lần khi slide hiện. Bỏ con trỏ nhấp nháy (giảng viên thấy chuyển động quá tay). */
+.reveal.kieu-moi .ask { position:relative; margin:.5em 0 .3em; padding-left:1.45em; text-align:left; }
+.reveal.kieu-moi .ask::before { content:"?"; position:absolute; left:0; top:-.2em; font-size:2.3em; line-height:1; font-weight:700; color:#6D4AA8; }
+.reveal.kieu-moi .ask[data-n]::before { content:attr(data-n); font-size:1.7em; top:-.08em; }
+.reveal.kieu-moi .ask p { margin:0; font-size:1em; line-height:1.35; color:#221D3D; text-wrap:pretty; }
+.reveal.kieu-moi .ask .ask-line { position:relative; display:block; height:1.15em; margin:.05em 0 .55em; }
+.reveal.kieu-moi .ask .ask-line::after { content:""; position:absolute; left:0; right:0; bottom:.2em; border-bottom:2px dotted #b4a6d8; transform-origin:left center; }
+.reveal.kieu-moi section.present .ask:not(.fragment) .ask-line::after, .reveal.kieu-moi section.present .ask.fragment.visible .ask-line::after { animation:askLine .6s ease-out .2s both; }
+@keyframes askLine { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+
+/* Bỏ hộp nhấn (17/12/2026, giảng viên: hộp nền nhạt viền trái là văn máy). Ý chốt là một đoạn chữ thường,
+   chỗ cần nhấn dùng chữ đậm màu tím đậm như Buổi 12-15. */
+.reveal.kieu-moi .key-box { margin:.6em 0 .3em; padding:0; border:0; border-radius:0; background:none; box-shadow:none; color:#221D3D; }
+.reveal.kieu-moi .key-box strong, .reveal.kieu-moi .key-box b { color:#553582; }
+/* Trích dẫn: chỉ còn dấu ngoặc kép lớn treo lề, không nền, không viền. */
+.reveal.kieu-moi blockquote.historical-quote { padding:.2em 0 .2em 1.1em; border:0; background:none; }
+.reveal.kieu-moi blockquote.historical-quote::before { top:-.12em; left:-.05em; color:#6D4AA8; opacity:.55; }
+.reveal.kieu-moi blockquote.historical-quote.bilingual-quote { padding:.2em 0; }
+/* Mốc thời gian và “Tự học”: dòng chữ nhỏ in hoa trên đầu slide, không viên thuốc. */
+.reveal.kieu-moi .slide-badge-row { gap:0; }
+.reveal.kieu-moi .history-date, .reveal.kieu-moi .self-study-badge { padding:0; border:0; border-radius:0; background:none; font-size:.5em; font-weight:600; letter-spacing:.07em; text-transform:uppercase; }
+.reveal.kieu-moi .history-date { color:#6D4AA8; }
+.reveal.kieu-moi .self-study-badge { color:#2A7291; }
+.reveal.kieu-moi .slide-badge-row > * + *::before { content:"·"; margin:0 .6em; color:#b4a6d8; }
+
+/* Sơ đồ chuỗi bước (17/12/2026): bỏ thẻ có viền và bóng. Một đường mảnh nối các chấm; tên bước dưới chấm,
+   mô tả xám bên dưới. Đường kẻ dần từ trái sang phải theo thứ tự các bước; bước cần nhấn có chấm đặc. */
+.reveal.kieu-moi .pipeline { position:relative; display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); gap:0 var(--pg,2.2em); align-items:start; margin:1.1em 0 .9em; font-size:.8em; }
+/* Khoảng cách giữa các bước đặt bằng --pg (18/12/2026): đường nối dài đúng 100% + --pg, nên deck muốn thu khoảng cách thì đổi --pg, không đổi gap (trước đó Buổi 4 đặt gap .5em mà đường nối vẫn tính .8em, thò quá chấm cuối). */
+.reveal.kieu-moi .pipeline .arrow { display:none; }
+.reveal.kieu-moi .pipeline .stage, .reveal.kieu-moi .pipeline.pipeline-wide .stage, .reveal.kieu-moi .pipeline .stage.stage-highlight { position:relative; width:auto; padding:0 .1em; background:none; border:0; border-radius:0; box-shadow:none; text-align:center; }
+/* 18/12/2026: giảng viên chọn mũi tên mảnh giữa các bước (bỏ ba chấm nối nhau). Mũi tên nằm trong khe --pg, ngang dòng tên bước. */
+.reveal.kieu-moi .pipeline .stage:not(:last-child)::after { content:""; position:absolute; top:.32em; left:100%; width:var(--pg,2.2em); height:.6em; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 16'%3E%3Cpath d='M2 8H37M30 2L37 8L30 14' fill='none' stroke='%239a8fc0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/clamp(.8em, calc(100% - .4em), 1.3em) 100% no-repeat; transform-origin:left center; }
+.reveal.kieu-moi .pipeline .stage-title { margin-bottom:.25em; color:#221D3D; font-size:.95em; font-weight:700; }
+.reveal.kieu-moi .pipeline .stage.stage-highlight .stage-title { color:#6D4AA8; }
+.reveal.kieu-moi .pipeline .stage-desc { color:#5b5670; font-size:.74em; line-height:1.3; }
+.reveal.kieu-moi section.present .pipeline .stage:not(:last-child)::after { animation:askLine .45s ease-out both; }
+.reveal.kieu-moi section.present .pipeline .stage:nth-child(1)::after { animation-delay:.2s; }
+.reveal.kieu-moi section.present .pipeline .stage:nth-child(3)::after { animation-delay:.65s; }
+.reveal.kieu-moi section.present .pipeline .stage:nth-child(5)::after { animation-delay:1.1s; }
+/* Dòng thời gian: cùng ngôn ngữ với sơ đồ chuỗi bước, đường mảnh và chấm rỗng. */
+/* 18/12/2026: dòng thời gian theo kiểu mũi tên mảnh như .pipeline (bỏ đường nối và chấm tròn). Mũi tên nằm ở hàng chấm cũ, giữa hai cột. */
+.reveal.kieu-moi .history-timeline::before { display:none; }
+.reveal.kieu-moi .timeline-event:not(:last-child)::after { content:""; position:absolute; top:1.12em; left:calc(100% + .1em - .5em); width:1em; height:.45em; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 16'%3E%3Cpath d='M2 8H37M30 2L37 8L30 14' fill='none' stroke='%239a8fc0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat; transform-origin:left center; }
+.reveal.kieu-moi section.present .timeline-event:not(:last-child)::after { animation:askLine .45s ease-out .3s both; }
+/* Dòng thời gian .tline (Buổi 9, 10): cùng kiểu mũi tên; top là tâm chấm cũ (đo 18/12: 42px, .n5 48px). */
+.reveal.kieu-moi .tline::before { display:none; }
+.reveal.kieu-moi .tline .tl-dot { visibility:hidden; }
+.reveal.kieu-moi .tline .tl:not(:last-child)::after { content:""; position:absolute; top:42px; left:calc(100% + 4px - max(.55em, 15px)); width:max(1.1em, 30px); height:max(.5em, 14px); margin-top:max(-.25em, -7px); background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 16'%3E%3Cpath d='M2 8H37M30 2L37 8L30 14' fill='none' stroke='%239a8fc0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat; transform-origin:left center; }
+.reveal.kieu-moi .tline.n5 .tl:not(:last-child)::after { top:48px; }
+.reveal.kieu-moi section.present .tline .tl:not(:last-child)::after { animation:askLine .45s ease-out .3s both; }
+.reveal.kieu-moi .timeline-dot { visibility:hidden; background:none; border:0; box-shadow:none; width:.4em; height:.4em; }
+.reveal.kieu-moi .timeline-date { color:#6D4AA8; }
+.reveal.kieu-moi .timeline-name { color:#221D3D; }
+.reveal.kieu-moi .timeline-note { color:#5b5670; }
+.reveal.kieu-moi .history-timeline-summary { color:#553582; font-weight:600; }
+/* Hai cột chữ đối chiếu (17/12/2026): tên cột chữ thường màu tím, cỡ vừa, không in hoa; một vạch dọc mảnh
+   ngăn hai cột; dòng chú thích xám nhỏ hơn thân chữ. Chỉ áp cho cột chữ có tiêu đề, không đụng cột ảnh. */
+.reveal.kieu-moi .two-col > div:has(> h3, > h4) + div:has(> h3, > h4) { border-left:1px solid #ddd5ec; padding-left:1em; }
+.reveal.kieu-moi .two-col > div > h3, .reveal.kieu-moi .two-col > div > h4 { margin:0 0 .35em; color:#6D4AA8; font-size:.95em; font-weight:700; letter-spacing:0; line-height:1.25; text-transform:none; }
+.reveal.kieu-moi .two-col > div:has(> h3, > h4) > p { margin:0 0 .45em; }
+.reveal.kieu-moi .two-col > div > h4.text-blue { color:#6D4AA8 !important; }
+.reveal.kieu-moi .two-col > div:has(> h3, > h4) > p.text-light { font-size:.82em; }
+/* Slide tự học (17/12/2026): dải đánh dấu trang như dải lụa kẹp trong sách, treo ở góc phải phía trên,
+   chữ "Tự học" dọc theo dải. Dải rủ xuống một lần khi slide hiện: trang này đánh dấu để đọc lại ở nhà. */
+.reveal.kieu-moi .slide-badge-row:has(.self-study-badge) { position:static; }
+.reveal.kieu-moi .self-study-badge { position:absolute; top:-14px; right:6px; width:30px; height:104px; padding:12px 0 0; box-sizing:border-box; border:0; border-radius:0;
+  background:#6D4AA8; clip-path:polygon(0 0,100% 0,100% 100%,50% 86%,0 100%); font-size:0 !important; transform-origin:top center; }
+.reveal.kieu-moi .self-study-badge::after { content:"Tự học"; display:block; margin:0 auto; writing-mode:vertical-rl; color:#fff; font-size:13px; font-weight:600; letter-spacing:.14em; line-height:1; text-transform:uppercase; }
+.reveal.kieu-moi section.present .self-study-badge { animation:ribbonDrop .45s ease-out .15s both; }
+@keyframes ribbonDrop { from { transform:scaleY(0); } to { transform:scaleY(1); } }
+.reveal.kieu-moi .slide-badge-row:has(.self-study-badge) > .history-date + .self-study-badge::before { content:none; }
+/* Hàng tiêu đề của bảng không có thead: hàng chỉ gồm th. */
+.reveal.kieu-moi table.compact-table tr:not(:has(td)) > th { padding:0 .7em .45em; border-bottom:1.5px solid #221D3D; color:#7a7192; font-size:.7em; letter-spacing:.07em; text-transform:uppercase; vertical-align:bottom; }
+.reveal.kieu-moi table.compact-table tr:not(:has(td)) > th:first-child { padding-left:0; }
+/* Bảng (17/12/2026): kiểu bảng in trong sách, không tô màu tiêu đề. Nhãn cột nhỏ in hoa màu xám, một đường đậm
+   dưới nhãn, đường rất nhạt giữa các hàng, không viền ngoài; cột đầu là nhãn hàng, chữ đậm. */
+.reveal.kieu-moi table.compact-table { border-collapse:collapse; margin:.6em 0 .4em; }
+.reveal.kieu-moi table.compact-table th { padding:0 .7em .45em; border-bottom:1.5px solid #221D3D; color:#7a7192; font-size:.7em; font-weight:600; letter-spacing:.07em; text-transform:uppercase; text-align:left; vertical-align:bottom; }
+.reveal.kieu-moi table.compact-table td { padding:.5em .7em; border-bottom:1px solid #e7e2f0; color:#221D3D; vertical-align:top; }
+.reveal.kieu-moi table.compact-table tbody tr:last-child td { border-bottom:0; }
+.reveal.kieu-moi table.compact-table th:first-child, .reveal.kieu-moi table.compact-table td:first-child { padding-left:0; }
+.reveal.kieu-moi table.compact-table td:first-child { font-weight:600; }
+/* Bảng mà cột đầu là nội dung đối chiếu ngang hàng với cột sau, không phải nhãn hàng (thêm lớp no-label): cột đầu chữ thường. */
+.reveal.kieu-moi table.compact-table.no-label td:first-child { font-weight:400; }
+.reveal.kieu-moi table.compact-table td strong { color:#553582; }
+.reveal.kieu-moi table.compact-table tbody th { padding:.5em .7em .5em 0; border-bottom:1px solid #e7e2f0; color:#221D3D; font-size:1em; letter-spacing:0; text-transform:none; vertical-align:top; }
+.reveal.kieu-moi table.compact-table tbody tr:last-child th { border-bottom:0; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal.kieu-moi section.present .ask .ask-line::after, .reveal.kieu-moi section.present .pipeline .stage::after,
+  .reveal.kieu-moi section.present .history-timeline::before { animation:none; }
+}
+
+/* Bổ sung khi chuyển Buổi 2 sang dùng chung (17/12/2026). */
+.reveal.kieu-moi section.present .pipeline .stage:nth-child(7)::after { animation-delay:1.55s; }
+.reveal.kieu-moi table.compact-table th, .reveal.kieu-moi table.compact-table td { background:none; }
+.reveal.kieu-moi table.compact-table.num td:not(:first-child), .reveal.kieu-moi table.compact-table.num th:not(:first-child) { text-align:right; font-variant-numeric:tabular-nums; }
+/* Sơ đồ đường mảnh vẽ inline (<figure class="line-fig"><svg>…): chữ theo font của deck, không khung, không nền. */
+.reveal.kieu-moi .line-fig { margin:.6em 0 .2em; }
+.reveal.kieu-moi .line-fig svg { overflow:visible; }
+.reveal.kieu-moi .line-fig figcaption { margin-top:.4em; }
+/* Nhãn nhỏ cho hình: cùng kiểu với nhãn cột của bảng. */
+.reveal.kieu-moi .fig-label { margin:0 0 .35em; color:#7a7192; font-size:.5em; font-weight:600; letter-spacing:.07em; text-transform:uppercase; }
+
+/* Bổ sung khi chuyển Buổi 3 (17/12/2026). */
+/* Ba cột chữ: cùng kiểu hai cột chữ có tiêu đề, vạch dọc mảnh giữa các cột. */
+.reveal.kieu-moi .two-col.cols-3 { grid-template-columns:repeat(3,minmax(0,1fr)); }
+/* Bốn cột chữ (thêm khi chuyển Buổi 6, 17/12/2026). */
+.reveal.kieu-moi .two-col.cols-4 { grid-template-columns:repeat(4,minmax(0,1fr)); }
+/* Bậc thang (.stair > .sr, Buổi 9): cùng kiểu bậc thang sáu giai đoạn của Buổi 10 (.sup), giảng viên duyệt 19/12/2026:
+   vạch tím trên mặt bậc, nền tím nhạt mờ dần xuống trắng, số liệu chữ xám nhỏ, tên giai đoạn tím đậm. */
+.reveal.kieu-moi .stair .sr { background:linear-gradient(#f5f1fa, #fff 80%); border:0; border-top:4px solid #6D4AA8; border-radius:0; padding:10px 10px 8px; }
+.reveal.kieu-moi .stair .sr-n { font-size:.9em; font-weight:700; color:#6b6880; line-height:1.2; }
+.reveal.kieu-moi .stair .sr b { color:#553582; font-size:1.06em; line-height:1.2; }
+.reveal.kieu-moi .stair .sr-d { color:#221D3D; line-height:1.3; font-size:.92em; }
+.reveal.kieu-moi .stair .sr-t { font-size:.92em; }
+/* Nhãn dọc “từ dưới lên” (.comp-up, Buổi 9): chữ dọc xoay 180°, ký tự mũi tên cũng xoay theo, nên “→” mới hiện thành mũi tên chỉ lên. */
+.reveal.kieu-moi .comp .comp-up::after { content:" →"; }
+/* Hình đường mảnh: phần tử .seq hiện lần lượt một lần khi slide hiện, theo độ trễ --d
+   (ví dụ chiều mũi tên nhân quả, phần bị che của một vật). */
+.reveal.kieu-moi section.present .line-fig .seq { animation:seqIn .3s ease-out var(--d,.2s) both; }
+@keyframes seqIn { from { opacity:0; } to { opacity:1; } }
+@media (prefers-reduced-motion: reduce) { .reveal.kieu-moi section.present .line-fig .seq { animation:none; } }
+
+/* ==========================================================================
+   Ba slide kết dùng chung (17/12/2026), học theo Buổi 12-15. Hàm dựng: chuan-bi/loi-giang/deckkit/ket.py
+   (tong_ket, quiz_slide, reading_slide).
+   ========================================================================== */
+/* Hình SVG kèm nhãn HTML đặt theo tọa độ (fig() trong deckkit/shapes.py): nhãn dùng font của deck. */
+.reveal.kieu-moi .fg { position:relative; width:100%; margin:4px auto 0; font-size:1.25em; }
+.reveal.kieu-moi .fg > svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.reveal.kieu-moi .fg .lb { position:absolute; white-space:nowrap; line-height:1.15; font-size:.52em; color:#221D3D; transform:translate(-50%,-50%); }
+.reveal.kieu-moi .fg .lb.at { transform:translate(-50%,0); text-align:center; }
+.reveal.kieu-moi .fg .lb.ab { transform:translate(-50%,-100%); text-align:center; }
+.reveal.kieu-moi .fg .lb.al { transform:translate(0,-50%); text-align:left; }
+.reveal.kieu-moi .fg .lb.ar { transform:translate(-100%,-50%); text-align:right; }
+/* Chữ một bên, hình một bên (split() trong deckkit/shapes.py). */
+.reveal.kieu-moi .visual-split { display:grid; grid-template-columns:1.1fr 1fr; gap:26px; align-items:center; margin:16px 0; }
+.reveal.kieu-moi .visual-split > div { font-size:.8em; line-height:1.4; }
+.reveal.kieu-moi .visual-split > div.split-media { font-size:1em; }
+.reveal.kieu-moi .visual-split p { margin:0 0 14px; }
+.reveal.kieu-moi .visual-split p:last-child { margin-bottom:0; }
+.reveal.kieu-moi .visual-split .fg { font-size:1.5em; }
+/* Lộ trình buổi học và Tổng kết (lo_trinh, tong_ket trong deckkit/ket.py; chuyển từ CSS riêng của Buổi 1-3 ngày 17/12/2026,
+   cùng cách vẽ với Buổi 12-14): con đường tự vẽ từ trái sang phải, tới trạm nào trạm ấy bật lên. Lớp r5, r7, r8 đặt độ rộng
+   nhãn theo số trạm. Keyframes mang tiền tố km vì tên keyframes là toàn cục, còn Buổi 4-15 có rmPop, rmUp... của riêng mình. */
+.reveal.kieu-moi .fg.rmap { margin-top:6px; }
+.reveal.kieu-moi .fg.rmap .lb span { display:block; font-size:.86em; color:#5d5a72; }
+.reveal.kieu-moi .rmap .ri { fill:none; stroke:#fff; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
+.reveal.kieu-moi .rmap .ri.thin { stroke-width:1.8; } .reveal.kieu-moi .rmap .ri.thick { stroke-width:3.2; }
+.reveal.kieu-moi .rmap .rif { fill:#fff; stroke:none; }
+.reveal.kieu-moi .rm-road { fill:none; stroke:#ece6f6; stroke-width:22; stroke-linecap:round; stroke-dasharray:1 2; stroke-dashoffset:0; }
+.reveal.kieu-moi .rm-dash { fill:none; stroke:#a996d6; stroke-width:2.6; stroke-linecap:round; }
+.reveal.kieu-moi .rm-end { fill:none; stroke:#8f7cc0; stroke-width:3.5; stroke-linecap:round; stroke-linejoin:round; }
+.reveal.kieu-moi .rm-c0 { fill:#6D4AA8; stroke:#fff; stroke-width:4; }
+.reveal.kieu-moi .rm-c1 { fill:#2A7291; stroke:#fff; stroke-width:4; }
+.reveal.kieu-moi .rm-st { transform-box:fill-box; transform-origin:50% 50%; }
+.reveal.kieu-moi .fg .lb.rm-l { white-space:normal; width:28.4%; text-align:center; font-size:.5em; line-height:1.3; }
+.reveal.kieu-moi .fg .lb.rm-l b { display:block; font-size:1.12em; line-height:1.2; color:#221D3D; margin-bottom:4px; text-wrap:balance; }
+.reveal.kieu-moi .fg .lb.rm-l em { font-style:normal; color:#6D4AA8; margin-right:.35em; }
+.reveal.kieu-moi .fg .lb.rm-l.dn em { color:#2A7291; }
+.reveal.kieu-moi .fg .lb.rm-l span { display:block; color:#5a5670; text-wrap:balance; }
+.reveal.kieu-moi .fg.r5 .lb.rm-l { width:29%; }
+.reveal.kieu-moi .fg.r7 .lb.rm-l { width:23.3%; }
+.reveal.kieu-moi .fg.r8 .lb.rm-l { width:21%; }
+.reveal.kieu-moi .fg.r7 .lb.rm-l, .reveal.kieu-moi .fg.r8 .lb.rm-l { font-size:.44em; }
+.reveal.kieu-moi section.present .rm-road { animation:kmDraw 2.6s linear .25s both; }
+.reveal.kieu-moi section.present .rm-dash, .reveal.kieu-moi section.present .rm-end { animation:kmGlow .25s ease-out var(--d) both; }
+.reveal.kieu-moi section.present .rm-st { animation:kmRmPop .55s cubic-bezier(.3,1.55,.5,1) var(--d) both; }
+.reveal.kieu-moi section.present .rm-l.up .rm-in { animation:kmRmUp .6s ease-out var(--d) both; }
+.reveal.kieu-moi section.present .rm-l.dn .rm-in { animation:kmRmDn .6s ease-out var(--d) both; }
+@keyframes kmRmPop { 0% { opacity:0; transform:scale(.2); } 60% { opacity:1; } 100% { opacity:1; transform:scale(1); } }
+@keyframes kmRmUp { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
+@keyframes kmRmDn { from { opacity:0; transform:translateY(-14px); } to { opacity:1; transform:none; } }
+/* Tổng kết (lớp rans): lớp đã đi con đường này một lần, nên đường và các trạm hiện trong khoảng một giây (trễ thực = --d × 0,3).
+   Câu tóm tắt là chữ thường màu mực, cùng cỡ với nhãn; tên mục lớn hơn 1,12 lần. Cỡ và độ rộng nhãn theo số trạm. */
+.reveal.kieu-moi section.present .rans .rm-road { animation:kmDraw .8s linear 0s both; }
+.reveal.kieu-moi section.present .rans .rm-dash, .reveal.kieu-moi section.present .rans .rm-end { animation:kmGlow .2s ease-out calc(var(--d) * .3) both; }
+.reveal.kieu-moi section.present .rans .rm-st { animation:kmRmPop .3s ease-out calc(var(--d) * .3) both; }
+.reveal.kieu-moi section.present .rans .rm-l.up .rm-in { animation:kmRmUp .3s ease-out calc(var(--d) * .3) both; }
+.reveal.kieu-moi section.present .rans .rm-l.dn .rm-in { animation:kmRmDn .3s ease-out calc(var(--d) * .3) both; }
+.reveal.kieu-moi .fg.rans .lb.rm-l .rm-in { font-size:1em; }
+.reveal.kieu-moi .fg.rans .lb.rm-l .rm-in > span { color:#221D3D; font-weight:400; font-size:1em; line-height:1.28; }
+.reveal.kieu-moi .fg.r5.rans .lb.rm-l { font-size:.5em; }
+.reveal.kieu-moi .fg.r7.rans .lb.rm-l { font-size:.49em; }
+.reveal.kieu-moi .fg.r8.rans .lb.rm-l { width:21.6%; font-size:.52em; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal.kieu-moi section.present .rm-road, .reveal.kieu-moi section.present .rm-dash, .reveal.kieu-moi section.present .rm-end,
+  .reveal.kieu-moi section.present .rm-st, .reveal.kieu-moi section.present .rm-in { animation:none; }
+}
+/* Quiz cuối buổi: máy tính mở bài quiz; chấm tiến độ (đúng số câu) tô lần lượt, một lựa chọn bật lên, hoặc các đường
+   ghép đôi kẻ lần lượt. Chạy một lần khi slide hiện. */
+.reveal.kieu-moi .qz-s { align-items:center; grid-template-columns:1fr 1.25fr; }
+.reveal.kieu-moi .qz-tx p { font-size:.86em; margin:0 0 12px; }
+.reveal.kieu-moi .qzf { width:100%; }
+.reveal.kieu-moi .qz-sh { fill:#221D3D; opacity:.08; } .reveal.kieu-moi .qz-bz { fill:#2f2a3a; } .reveal.kieu-moi .qz-sc { fill:#fbfaff; } .reveal.kieu-moi .qz-cam { fill:#57506a; }
+.reveal.kieu-moi .qz-top { fill:#6D4AA8; } .reveal.kieu-moi .fg .lb.qz-t { font-size:.4em; color:#fff; font-weight:600; }
+.reveal.kieu-moi .qz-d { fill:#fff; stroke:#b9b1cc; stroke-width:1.6; }
+.reveal.kieu-moi section.present .qz-d { animation:kmQzDot .3s ease forwards; animation-delay:calc(.6s + var(--i) * .3s); }
+@keyframes kmQzDot { to { fill:#6D4AA8; stroke:#6D4AA8; } }
+.reveal.kieu-moi .qz-q { fill:#d9d4e5; } .reveal.kieu-moi .qz-o { fill:#ebe8f1; } .reveal.kieu-moi .qz-r { fill:#fff; stroke:#a29cb5; stroke-width:1.5; }
+.reveal.kieu-moi .qz-sel { fill:#6D4AA8; transform-box:fill-box; transform-origin:50% 50%; }
+.reveal.kieu-moi section.present .qz-sel { animation:kmQzSel .45s cubic-bezier(.3,1.6,.5,1) .3s both; }
+@keyframes kmQzSel { from { transform:scale(0); } to { transform:scale(1); } }
+.reveal.kieu-moi .qz-m { fill:none; stroke:#6D4AA8; stroke-width:2; stroke-linecap:round; stroke-dasharray:1 2; stroke-dashoffset:0; }
+.reveal.kieu-moi section.present .qz-m { animation:kmDraw .4s ease-out both; animation-delay:calc(.9s + var(--i) * .35s); }
+@keyframes kmDraw { from { stroke-dashoffset:1.02; } to { stroke-dashoffset:0; } }
+.reveal.kieu-moi .qz-base { fill:#d9d5e2; stroke:#bdb7cc; stroke-width:1; } .reveal.kieu-moi .qz-notch { fill:#c3bdd2; }
+/* Bài đọc trước buổi sau: danh sách bài đọc bên trái, hình bên phải; câu hỏi mang theo khi đọc ở dưới, nhãn nhỏ in hoa
+   và câu hỏi .ask như phần còn lại của deck. */
+.reveal.kieu-moi .rd-s { align-items:center; grid-template-columns:1fr 1.05fr; margin:10px 0 6px; }
+.reveal.kieu-moi .rd-l { margin:0 0 0 1em; font-size:.8em; } .reveal.kieu-moi .rd-l li { margin-bottom:10px; }
+.reveal.kieu-moi .rd-l li.text-light { font-size:.9em; }
+.reveal.kieu-moi .rd-q { margin-top:.2em; font-size:.8em; }
+.reveal.kieu-moi .rd-q .fig-label { font-size:.62em; margin-bottom:.4em; }
+.reveal.kieu-moi .rd-q .ask { margin:.2em 0 .1em; }
+.reveal.kieu-moi .rd-q .ask .ask-line { height:.8em; margin-bottom:.3em; }
+/* Nét vẽ dùng chung cho hình minh họa bài đọc: đường mảnh, ít màu, màu có nghĩa (tím: định danh, xanh: cấu trúc).
+   Nét chỉ một hình dùng (tay cầm tách cà phê, phím bàn phím, da và tóc người, gỗ) nằm ở CSS riêng của deck có hình ấy. */
+.reveal.kieu-moi .dw-ink { fill:none; stroke:#221D3D; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
+.reveal.kieu-moi .dw-thin { fill:none; stroke:#8a85a0; stroke-width:1.4; stroke-linecap:round; stroke-linejoin:round; }
+.reveal.kieu-moi .dw-wall { fill:#f5f2fa; } .reveal.kieu-moi .dw-shd { fill:#221D3D; opacity:.08; }
+.reveal.kieu-moi .dw-paper { fill:#fff; stroke:#b9b1cc; stroke-width:1.4; }
+.reveal.kieu-moi .dw-a { fill:#6D4AA8; } .reveal.kieu-moi .dw-a2 { fill:#553582; } .reveal.kieu-moi .dw-b { fill:#2A7291; } .reveal.kieu-moi .dw-c { fill:#D98A1C; }
+.reveal.kieu-moi .dw-white { fill:#fff; stroke:#221D3D; stroke-width:2.2; stroke-linejoin:round; }
+.reveal.kieu-moi .rdf { width:100%; }
+.reveal.kieu-moi .dw-spk { fill:#221D3D; } .reveal.kieu-moi .dw-wave { fill:none; stroke:#6D4AA8; stroke-width:2.6; stroke-linecap:round; }
+.reveal.kieu-moi .fg .lb.dw-l { font-size:.46em; color:#5b5670; line-height:1.3; text-align:center; }
+.reveal.kieu-moi .fg .lb.dw-l b { color:#221D3D; }
+.reveal.kieu-moi .fg .lb.dw-l > span { display:inline; font-size:1em; color:inherit; }
+.reveal.kieu-moi .fg .lb.dw-l.a b { color:#6D4AA8; } .reveal.kieu-moi .fg .lb.dw-l.b b { color:#2A7291; }
+/* Chuyển động ngắn, một lần: .dw-in trượt vào từ trái (độ lệch --dx), .dw-fade hiện dần, .dw-press nhấn phím, .dw-draw kẻ nét
+   (phần tử có pathLength="1"); độ trễ --d. */
+.reveal.kieu-moi section.present .dw-in { animation:kmSlideIn .7s ease-out var(--d,.3s) both; }
+@keyframes kmSlideIn { from { opacity:0; transform:translateX(var(--dx,-30px)); } to { opacity:1; transform:none; } }
+.reveal.kieu-moi section.present .dw-fade { animation:seqIn .5s ease-out var(--d,.3s) both; }
+.reveal.kieu-moi .dw-press { transform-box:fill-box; transform-origin:50% 50%; }
+.reveal.kieu-moi section.present .dw-press { animation:kmPress .5s ease-out var(--d,.6s) both; }
+@keyframes kmPress { 0% { transform:none; } 40% { transform:scale(.86); } 100% { transform:none; } }
+.reveal.kieu-moi .dw-glow { opacity:0; }
+.reveal.kieu-moi section.present .dw-glow { animation:kmGlow .5s ease-out var(--d,.6s) both; }
+@keyframes kmGlow { from { opacity:0; } to { opacity:1; } }
+.reveal.kieu-moi .dw-draw { stroke-dasharray:1 2; }
+.reveal.kieu-moi section.present .dw-draw { animation:kmDraw .8s ease-out var(--d,.3s) both; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal.kieu-moi section.present .qz-d, .reveal.kieu-moi section.present .qz-sel, .reveal.kieu-moi section.present .qz-m,
+  .reveal.kieu-moi section.present .dw-in, .reveal.kieu-moi section.present .dw-fade, .reveal.kieu-moi section.present .dw-press,
+  .reveal.kieu-moi section.present .dw-glow, .reveal.kieu-moi section.present .dw-draw { animation:none; }
+  .reveal.kieu-moi .qz-d { fill:#6D4AA8; stroke:#6D4AA8; } .reveal.kieu-moi .dw-glow { opacity:1; }
+}
+
+/* ==========================================================================
+   Tô sáng ý cần nhấn (17/12/2026), học theo Buổi 12: <span class="hl">cụm từ</span>. Vệt bút dạ quang vàng, mép sần,
+   hai đầu đậm hơn, quét từ trái sang phải một lần khi slide hiện; trong fragment thì quét khi fragment hiện.
+   Đặt thẳng trong chuỗi body của nguồn (Buổi 1-3) hoặc trong chuỗi HTML của slide (Buổi 4-15, khi bật kieu_moi).
+   Mỗi slide tối đa hai cụm ngắn (hai cụm khi so sánh hai vế); không tô cả câu, không tô ở slide đã có câu hỏi hay sơ đồ làm điểm nhấn.
+   ========================================================================== */
+.reveal.kieu-moi span.hl {
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='2 0 196 40' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='r' x='-5%25' y='-20%25' width='110%25' height='140%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.035 0.6' numOctaves='2' seed='4'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='5'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url%28%23r%29'%3E%3Cpath d='M4 13 C 30 8 70 11 104 9 C 140 7 176 9 196 11 C 199 17 198 25 197 31 C 160 34 110 31 64 34 C 40 35 18 35 5 32 C 2 26 2 19 4 13 Z' fill='%23ffd43b' fill-opacity='.62'/%3E%3Cpath d='M6 16 C 50 13 120 14 194 14 L 194 19 C 130 19 60 18 6 21 Z' fill='%23ffc61a' fill-opacity='.28'/%3E%3Cpath d='M5 26 C 60 25 140 27 195 25 L 195 29 C 140 30 60 29 5 30 Z' fill='%23ffc61a' fill-opacity='.22'/%3E%3Cpath d='M4 13 C 3 19 2 26 5 32 C 9 30 11 20 9 12 Z' fill='%23f5b800' fill-opacity='.35'/%3E%3Cpath d='M196 11 C 199 17 198 25 197 31 C 193 28 192 18 193 11 Z' fill='%23f5b800' fill-opacity='.3'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat:no-repeat; background-size:100% 100%; background-position:0 72%;
+  padding:.02em .2em; margin:0 -.2em; border-radius:0;
+  -webkit-box-decoration-break:slice; box-decoration-break:slice;
+}
+/* Lề âm bằng đúng phần đệm ngang: vệt bút trùm ra hai bên chữ .12em mà chữ không xê dịch, cũng không để hở trước dấu câu
+   (sửa 17/12/2026; bản trước đệm .24em mà lề chỉ -.08em, chữ thụt vào đầu dòng). Cụm bị xuống dòng thì vệt bút chạy liền
+   sang dòng sau (slice), không thêm lề ở chỗ ngắt dòng. Chỉ áp cho span.hl: Buổi 8 có div.lens.hl và tr.hl mang nghĩa khác.
+   Sửa 18/12/2026: hình vệt bút bắt đầu cách mép trái 2-6 trên 200 đơn vị, với cụm dài khoảng hụt ấy rộng hơn phần đệm
+   nên vệt hụt nửa chữ đầu; viewBox cắt bớt 2 đơn vị mỗi bên và đệm, lề âm tăng lên .2em. */
+.reveal.kieu-moi section.present span.hl { animation:kmHlSwipe .9s cubic-bezier(.6,0,.3,1) .5s both; }
+.reveal.kieu-moi section.present .fragment:not(.visible) span.hl { animation:none; background-size:0% 100%; }
+.reveal.kieu-moi section.present .fragment.visible span.hl { animation:kmHlSwipe .9s cubic-bezier(.6,0,.3,1) .15s both; }
+@keyframes kmHlSwipe { from { background-size:0% 100%; } to { background-size:100% 100%; } }
+@media (prefers-reduced-motion: reduce) { .reveal.kieu-moi section.present span.hl { animation:none; } }

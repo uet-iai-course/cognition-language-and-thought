@@ -5,3 +5,54 @@
 .reveal.lecture-10 .fg .lb.ab, .reveal.lecture-10 .fg .lb.at { text-align:center; }
 .reveal.lecture-10 .fg .lb.at { transform:translate(-50%,0); }
 .reveal.lecture-10 .fg.r5 .lb.rm-l { width:26%; }
+.reveal.lecture-10.kieu-moi .disc { margin-top:.3em; }
+.reveal.lecture-10.kieu-moi .disc .ask { font-size:.7em; margin:.2em 0 0; }
+.reveal.lecture-10.kieu-moi .disc .ask .ask-line { height:.55em; margin-bottom:.3em; }
+.reveal.lecture-10.kieu-moi .k10-ans { margin:.3em 0 0 1.45em; font-size:.8em; color:#553582; }
+.reveal.lecture-10.kieu-moi .k10-def { font-size:.9em; line-height:1.4; margin:.6em 0; }
+.reveal.lecture-10.kieu-moi .k10-pa h4 { text-transform:none; letter-spacing:0; font-size:.78em; color:#6D4AA8; margin:.4em 0 .1em; }
+.reveal.lecture-10.kieu-moi .k10-pa h4 small { font-size:.75em; font-weight:400; color:#6b6880; vertical-align:baseline; margin-left:.4em; }
+.reveal.lecture-10.kieu-moi .k10-pa p { margin:0 0 .3em; font-size:.72em; }
+.reveal.lecture-10.kieu-moi .k10-units { font-size:.62em; margin-top:.4em; }
+.reveal.lecture-10.kieu-moi .k10-units h4 { font-size:1.05em; }
+.reveal.lecture-10.kieu-moi .k10-units p { margin:0 0 .55em; line-height:1.3; color:#4a4760; }
+.reveal.lecture-10.kieu-moi .k10-units p b { display:block; color:#221D3D; }
+.reveal.lecture-10.kieu-moi .k10-dok { font-size:.62em; margin-top:.6em; }
+.reveal.lecture-10.kieu-moi .k10-dok td:first-child { white-space:nowrap; font-weight:700; color:#553582; }
+.reveal.lecture-10.kieu-moi .bb-chip { background:none; border:0; border-radius:0; padding:2px 8px; }
+.reveal.lecture-10.kieu-moi .vy2 .bub { background:#fff !important; color:#2A7291 !important; border:1.5px solid #2A7291 !important; box-shadow:none !important; }
+.reveal.lecture-10.kieu-moi .vy2 .bub.think { color:#553582 !important; border:1.5px dashed #6D4AA8 !important; }
+.reveal.lecture-10.kieu-moi .lot .tk2 { border:0; background:none; padding:0 2px; border-radius:0; }
+.reveal.lecture-10.kieu-moi .lot-e .idea { background:none; color:#221D3D; padding:0; border-radius:0; font-weight:700; }
+.reveal.lecture-10.kieu-moi .ps-wm, .reveal.lecture-10.kieu-moi .ps-rules { background:none; border:0; border-top:2px solid #2A7291; border-radius:0; padding:8px 4px 4px; }
+.reveal.lecture-10.kieu-moi .ps-rules { border-top-color:#6D4AA8; }
+.reveal.lecture-10.kieu-moi .ps-f, .reveal.lecture-10.kieu-moi .ps-r { background:none !important; border:0 !important; border-bottom:1px solid #e3deee !important; border-radius:0; box-shadow:none !important; padding:5px 4px; }
+.reveal.lecture-10.kieu-moi .ps-f.new { color:#2A7291; }
+.reveal.lecture-10.kieu-moi .netf { background:none; border:0; border-radius:0; }
+.reveal.lecture-10.kieu-moi .twoc .tc { background:none !important; border:0 !important; border-top:2px solid #2A7291 !important; border-radius:0; }
+.reveal.lecture-10.kieu-moi .twoc .tc.c { border-top-color:#6D4AA8 !important; }
+.reveal.lecture-10.kieu-moi .as-pic { background:none; border-bottom:1px solid #e3deee; border-radius:0; }
+.reveal.lecture-10.kieu-moi .trolley2 .t2 { background:none; border:0; border-top:2px solid #e3deee; border-radius:0; padding:8px 4px 6px; }
+.reveal.lecture-10.kieu-moi .sys3 { margin-top:8px; }
+.reveal.lecture-10.kieu-moi .sys3 .tb { background:none !important; border:0 !important; padding:0 !important; color:#221D3D !important; font-style:italic; }
+.reveal.lecture-10.kieu-moi .sys3 .tb::before, .reveal.lecture-10.kieu-moi .sys3 .tb::after { display:none !important; }
+.reveal.lecture-10.kieu-moi .lad.lv3 .lad-b { background:none !important; border:0 !important; border-bottom:2px solid #2A7291 !important; border-radius:0; color:#221D3D; }
+.reveal.lecture-10.kieu-moi .lad.lv3 .lad-b:nth-of-type(2) { border-bottom-color:#6D4AA8 !important; color:#553582; }
+.reveal.lecture-10.kieu-moi .qr-ans { border-left:0; padding-left:0; }
+.reveal.lecture-10.kieu-moi .ask.k10-top { margin:.2em 0 0; font-size:.78em; }
+.reveal.lecture-10.kieu-moi .k10-wax { fill:#f3e6c4; }
+.reveal.lecture-10.kieu-moi .k10-wood { fill:#c89b6a; }
+.reveal.lecture-10.kieu-moi .k10-grain { fill:none; stroke:#8a5f36; stroke-width:1.2; stroke-linecap:round; }
+.reveal.lecture-10.kieu-moi .k10-dash { fill:none; stroke:#8f7cc0; stroke-width:1.6; stroke-dasharray:5 5; }
+.reveal.lecture-10.kieu-moi .k10-three { font-size:.74em; margin-top:.3em; }
+.reveal.lecture-10.kieu-moi .k10-three p { margin:0 0 .4em; }
+.reveal.lecture-10.kieu-moi .rd-q { font-size:.74em; }
+.reveal.lecture-10.kieu-moi .ask.k10-top .ask-line { display:none; }
+.reveal.lecture-10.kieu-moi .k10-triad { max-width:290px; margin:0 auto; }
+.reveal.lecture-10.kieu-moi .ask.k10-top + .fg.rmap { margin-top:22px; }
+.reveal.lecture-10.kieu-moi .rd-s:has(.k10-triad) { grid-template-columns:1.6fr 1fr; }
+.reveal.lecture-10.kieu-moi .qrows.seven .qr-ans b { color:#553582; }
+.reveal.lecture-10.kieu-moi .pipeline.k10-pipe { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); flex-direction:initial; gap:0 var(--pg,2.2em); align-items:start; margin:1.1em 0 .9em; font-size:.8em; }
+.reveal.lecture-10.kieu-moi .pipeline.k10-pipe + .hs-note { margin-top:20px; }
+.reveal.lecture-10.kieu-moi .vy2 .bub.say::after { display:none; }
+.reveal.lecture-10.kieu-moi span.hl { padding:.02em .3em; margin:0 -.3em; }

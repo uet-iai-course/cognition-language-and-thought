@@ -3663,10 +3663,10 @@
 .reveal:is(.lecture-11,.lecture-12,.lecture-13,.lecture-14,.lecture-15) svg.ws-ram { width:300px; height:76px; }
 .reveal:is(.lecture-11,.lecture-12,.lecture-13,.lecture-14,.lecture-15) .ws-bub::before { left:-13px; bottom:14px; width:0; height:0; background:none; border:none; transform:none; border-top:9px solid transparent; border-bottom:9px solid transparent; border-right:13px solid #2A7291; border-radius:0; }
 .reveal:is(.lecture-11,.lecture-12,.lecture-13,.lecture-14,.lecture-15) .ws-bub::after { content:""; position:absolute; left:-9px; bottom:17px; border-top:6px solid transparent; border-bottom:6px solid transparent; border-right:9px solid #f5fafc; }
+.reveal:is(.lecture-09,.lecture-10,.lecture-11,.lecture-12,.lecture-13,.lecture-14,.lecture-15) .fg > svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
 .reveal:is(.lecture-11,.lecture-12,.lecture-13,.lecture-14,.lecture-15) .ws-bub.b::before { border-right-color:#8a85a0; border-top-color:transparent; border-bottom-color:transparent; background:none; }
 .reveal:is(.lecture-11,.lecture-12,.lecture-13,.lecture-14,.lecture-15) .ws-bub.b::after { border-right-color:#f8f7fb; }
 .reveal:is(.lecture-11,.lecture-12,.lecture-13,.lecture-14,.lecture-15) p.ws-c { box-sizing:border-box; width:100%; padding-left:80px; margin-top:16px !important; }
-.reveal:is(.lecture-09,.lecture-10,.lecture-11,.lecture-12,.lecture-13,.lecture-14,.lecture-15) .fg > svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
 .reveal:is(.lecture-11,.lecture-12,.lecture-13,.lecture-14,.lecture-15) p.ws-g2 { margin-top:60px !important; }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .vy-lead { font-size:.64em; margin:4px 0 10px; }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) p.actq { font-size:.74em; margin-bottom:10px !important; }
@@ -4111,7 +4111,6 @@
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .ll p.ll-ex.sm { font-size:.46em; }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .qrows.metq .qr { padding:3px 0; }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .qrows.metq { font-size:.62em; margin-top:2px; }
-.reveal:is(.lecture-09,.lecture-10,.lecture-11,.lecture-12,.lecture-13,.lecture-14,.lecture-15) .fg.rmap { margin-top:6px; }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .ll p.ll-ex.sm { font-size:.42em; }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .cfz { width:50%; }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .fg .lb.cf-n, .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .fg .lb.cf-y, .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .fg .lb.cf-dip-l, .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .fg .lb.bn-side, .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .fg .lb.bn-dir,
@@ -4235,6 +4234,7 @@
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .st p { font-size:.6em; margin:0 0 10px; line-height:1.38; }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .st p.st-v { color:#c0700a; font-style:italic; }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .question-box:not(.discussion-box) { border:0; border-radius:0; background:none; box-shadow:none; padding:0; margin:18px 0 8px; font-size:1em; }
+.reveal:is(.lecture-09,.lecture-10,.lecture-11,.lecture-12,.lecture-13,.lecture-14,.lecture-15) .fg.rmap { margin-top:6px; }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .question-box:not(.discussion-box) .question-content p { font-size:.7em; font-weight:600; color:#221D3D; line-height:1.35; margin:0; }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .key-box, .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) p.key-box { border:0; border-radius:0; background:none; padding:0; margin:12px 0 0; font-size:.62em; font-weight:400; color:#553582; line-height:1.4; }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .question-box.kmq.big + .key-box { font-size:.62em; }
@@ -5956,7 +5956,7 @@
 @keyframes qzDot { to { fill:#6D4AA8; stroke:#6D4AA8; } }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) section.present .qz-sel { animation:qzSel .45s cubic-bezier(.3,1.6,.5,1) .3s both; }
 @keyframes qzSel { from { transform:scale(0); } to { transform:scale(1); } }
-.reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .rd-l li { margin-bottom:10px; }
+.reveal:is(.lecture-12,.lecture-13,.lecture-14) .rd-l li { margin-bottom:10px; }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) section.present .tb-bar.l { animation:klDraw 1.6s cubic-bezier(.4,0,.3,1) .4s forwards; }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) section.present .tb-bar.s { animation:klDraw .6s cubic-bezier(.4,0,.3,1) .6s forwards; }
 .reveal:is(.lecture-12,.lecture-13,.lecture-14,.lecture-15) .fg .lb.tb-l b { color:#553582; }
@@ -5968,15 +5968,17 @@
 .reveal:is(.lecture-13,.lecture-14,.lecture-15) p.z-ans b { color:#553582; }
 .reveal:is(.lecture-13,.lecture-14,.lecture-15) .fg .lb i[lang], .reveal:is(.lecture-13,.lecture-14,.lecture-15) .fg .lb span[lang] { display:inline; font-size:1em; color:inherit; }
 .reveal:is(.lecture-13,.lecture-14,.lecture-15) .fg .lb.zo-cap b { color:#553582; }
-.reveal:is(.lecture-13,.lecture-14,.lecture-15) .zo-c:last-child { border-bottom:none; }
-.reveal:is(.lecture-13,.lecture-14,.lecture-15) .zo-c svg { width:56px; height:56px; }
-.reveal:is(.lecture-13,.lecture-14,.lecture-15) .zo-c b { font-size:.8em; color:#6D4AA8; }
-.reveal:is(.lecture-13,.lecture-14,.lecture-15) .zo-c p { margin:0; font-size:.78em; line-height:1.3; }
+.reveal:is(.lecture-13,.lecture-14) .zo-c:last-child { border-bottom:none; }
+.reveal:is(.lecture-13,.lecture-14) .zo-c svg { width:56px; height:56px; }
+.reveal:is(.lecture-13,.lecture-14) .zo-c b { font-size:.8em; color:#6D4AA8; }
+.reveal:is(.lecture-13,.lecture-14) .zo-c p { margin:0; font-size:.78em; line-height:1.3; }
 .reveal:is(.lecture-13,.lecture-14,.lecture-15) .fg .lb.zo-q em { display:block; font-style:normal; font-weight:700; color:#6D4AA8; font-size:1.2em; }
 .reveal:is(.lecture-13,.lecture-14,.lecture-15) .fg .lb.zc-ft b { color:#553582; }
 .reveal:is(.lecture-13,.lecture-14,.lecture-15) .fg .lb.zc-lgd i { display:inline-block; width:0; height:1em; border-left:3px dashed #8a85a0; margin-right:.5em; vertical-align:-.15em; }
 .reveal:is(.lecture-13,.lecture-14,.lecture-15) .fg .lb.zc-bl.p b { color:#553582; }
 .reveal:is(.lecture-13,.lecture-14,.lecture-15) .fg .lb.zc-bl i { font-style:normal; color:#5d5a72; margin-left:.3em; font-size:.9em; }
+.reveal:is(.lecture-12,.lecture-13,.lecture-15).kieu-moi .disc .ask .ask-line { height:.45em; margin-bottom:.25em; }
+.reveal:is(.lecture-12,.lecture-13).kieu-moi section:has(.self-study-badge) .vy-lead { padding-right:40px; }
 .reveal:is(.lecture-13,.lecture-14,.lecture-15) .fg .lb.zc-tr b { color:#221D3D; font-size:1.1em; }
 .reveal:is(.lecture-13,.lecture-14,.lecture-15) .fg .lb.zc-tr.k b { color:#B86A05; }
 .reveal:is(.lecture-13,.lecture-14,.lecture-15) .fg .lb.zc-lg i { display:inline-block; width:.8em; height:.8em; border-radius:2px; margin:0 .3em 0 .8em; vertical-align:-.08em; }
@@ -6070,7 +6072,6 @@
 .reveal:is(.lecture-13,.lecture-14,.lecture-15) .zv6 circle.zv6-mk.s1 { fill:#B86A05; }
 .reveal:is(.lecture-13,.lecture-14,.lecture-15) .zv6 circle.zv6-mk.s2 { fill:#1f6e43; }
 .reveal:is(.lecture-13,.lecture-14,.lecture-15) .zv6 circle.zv6-mk { stroke:#fff; stroke-width:2; }
-.reveal:is(.lecture-14,.lecture-15) .y-hook .zo-c p i { font-style:italic; font-weight:600; color:#553582; }
 .reveal:is(.lecture-14,.lecture-15) .fg .lb.tw em { font-style:normal; font-weight:700; color:#B86A05; }
 .reveal:is(.lecture-14,.lecture-15) .fg .lb.hubw span { font-style:italic; }
 .reveal:is(.lecture-14,.lecture-15) .y-gw b { font-weight:600; white-space:nowrap; }
@@ -6083,6 +6084,7 @@
 .reveal:is(.lecture-14,.lecture-15) .y-lb .y-gw small { font-weight:700; }
 .reveal:is(.lecture-14,.lecture-15) .y-seg1 .y-gw.grp b { padding:0 3px 4px; border-bottom:3px solid #6D4AA8; }
 .reveal:is(.lecture-14,.lecture-15) .y-seg1 .y-gt { top:.2em; font-size:.6em; letter-spacing:0; text-transform:none; color:#553582; }
+.reveal:is(.lecture-12,.lecture-13,.lecture-15).kieu-moi .ask { margin:.3em 0 .15em; font-size:.76em; }
 .reveal:is(.lecture-14,.lecture-15) section.present .fragment.visible .y-tn { animation:yDraw .5s ease-out var(--d) both; }
 .reveal:is(.lecture-14,.lecture-15) section.present .fragment.visible .y-tstop { animation:yShow .2s ease-out var(--d) both; }
 @keyframes yDraw { from { stroke-dashoffset:1; } to { stroke-dashoffset:0; } }

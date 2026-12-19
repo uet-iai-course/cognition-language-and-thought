@@ -14,3 +14,30 @@
 .reveal.lecture-11 .rans.rm5 .lb.rm-l span.rm-in { font-size:.86em; }
 .reveal.lecture-11 .rans.rm5 .lb.rm-l span.rm-in > span { font-size:1em; }
 .reveal.lecture-11 .slides section .discussion-box ol > li { padding: .3em 0; }
+.reveal.lecture-11.kieu-moi .disc { margin-top:.25em; }
+.reveal.lecture-11.kieu-moi .disc .ask { font-size:.7em; margin:.15em 0 0; }
+.reveal.lecture-11.kieu-moi .disc .ask .ask-line { height:.45em; margin-bottom:.3em; }
+.reveal.lecture-11.kieu-moi .fig-label + .ask { font-size:.78em; }
+.reveal.lecture-11.kieu-moi .fig-label + .ask .ask-line { height:.5em; margin-bottom:.35em; }
+.reveal.lecture-11.kieu-moi .vy-lead + .fig-label { margin-top:.3em; }
+.reveal.lecture-11.kieu-moi .vy-lead + .fig-label + .ask:has(+ .pmi2) { font-size:.66em; margin-bottom:0; }
+.reveal.lecture-11.kieu-moi .ask:has(+ .pmi2) .ask-line { height:.3em; margin-bottom:.15em; }
+.reveal.lecture-11.kieu-moi .pmi2 .pb-r { height:24px; }
+.reveal.lecture-11.kieu-moi .ask.pb-q { font-size:.6em; margin:.3em 0 0; }
+.reveal.lecture-11.kieu-moi .ask.pb-q .ask-line { height:.3em; margin-bottom:0; }
+.reveal.lecture-11.kieu-moi p.hat-key { font-size:.66em; line-height:1.45; margin:.7em 0 0; color:#221D3D; }
+.reveal.lecture-11.kieu-moi .ask.cv-q { font-size:.8em; margin-bottom:.2em; }
+.reveal.lecture-11.kieu-moi .km-c { fill:none; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; }
+.reveal.lecture-11.kieu-moi .km-c.g { stroke:#2E8B57; }
+.reveal.lecture-11.kieu-moi .km-c.b { stroke:#2f62b4; }
+.reveal.lecture-11.kieu-moi .km-mid { fill:none; stroke:#221D3D; stroke-width:1.4; stroke-dasharray:4 4; }
+.reveal.lecture-11.kieu-moi .km-dot { fill:#fff; stroke:#221D3D; stroke-width:2.2; }
+.reveal.lecture-11.kieu-moi .fg .lb.dw-l.km-g { color:#2E8B57; font-weight:600; font-size:.56em; }
+.reveal.lecture-11.kieu-moi .fg .lb.dw-l.km-b { color:#2f62b4; font-weight:600; font-size:.56em; }
+.reveal.lecture-11.kieu-moi .ask:has(+ .dq5) { margin-bottom:0; }
+.reveal.lecture-11.kieu-moi .ask:has(+ .dq5) .ask-line { height:.15em; margin-bottom:0; }
+.reveal.lecture-11.kieu-moi .w5 { border:0; border-bottom:1.5px solid #c9d9e2; border-radius:0; background:none; }
+.reveal.lecture-11.kieu-moi .w5.root { border-bottom:2px solid #E8890C; }
+.reveal.lecture-11.kieu-moi .bbl.dist .bb-t { background:#fff; box-shadow:none; }
+.reveal.lecture-11.kieu-moi .bbl.dist .bb-dot { background:#fff; }
+.reveal.lecture-11.kieu-moi .bbl.dist .bb-o, .reveal.lecture-11.kieu-moi .bbl.dist .bb-p { fill:#fff; }

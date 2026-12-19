@@ -58,11 +58,6 @@
 .reveal.lecture-08 .visual-split.wide-right { grid-template-columns:1fr 1.35fr; gap:22px; }
 
 /* Boxes */
-.reveal.lecture-08 .question-box { font-size:.78em; margin:14px auto 0; padding:12px 20px; line-height:1.35; }
-.reveal.lecture-08 .question-box .question-title { margin-bottom:6px; }
-.reveal.lecture-08 .question-box p { margin:0; }
-.reveal.lecture-08 .discussion-box { font-size:.74em; }
-.reveal.lecture-08 .discussion-box li { margin-bottom:4px; }
 .reveal.lecture-08 .key-box { font-size:.8em; }
 .reveal.lecture-08 .warn-box { font-size:.76em; }
 .reveal.lecture-08 .term-note { font-size:.64em; color:#555; margin:10px 0 0; line-height:1.35; }
@@ -179,7 +174,6 @@
 .reveal.lecture-08 .meaning-list li { margin:3px 0; }
 .reveal.lecture-08 .side-figure.tall img { height:420px; max-height:420px; }
 .reveal.lecture-08 .big-line { font-size:1.4em; text-align:center; margin:30px 0 10px; font-weight:600; color:#553582; }
-.reveal.lecture-08 .discussion-box { font-size:.7em; }
 .reveal.lecture-08 .short-figure img { width:100%; height:330px; max-height:330px; }
 .reveal.lecture-08 .cue-list.wide-answer td.answer { width:60%; }
 .reveal.lecture-08 pre.code-block { font-size:.56em; }
@@ -484,7 +478,7 @@
 .reveal.lecture-08 .tiles.one { grid-template-columns:1fr; font-size:.74em; gap:8px; margin:0; }
 .reveal.lecture-08 .tiles.one .tile-card { padding:6px 10px; }
 /* Pipeline xử lý ngôn ngữ (3.18): bước nối bước bằng mũi tên xuống, kết quả trên cùng một câu */
-.reveal.lecture-08 .pipeline { display:flex; flex-direction:column; gap:14px; font-size:.62em; margin:6px 0 10px; }
+.reveal.lecture-08 .nlp-pipe { display:flex; flex-direction:column; gap:14px; font-size:.62em; margin:6px 0 10px; }
 .reveal.lecture-08 .pl-step { display:grid; grid-template-columns:30px 225px 1fr; align-items:center; gap:10px; position:relative; }
 .reveal.lecture-08 .pl-step strong { background:#f2f7f9; border:2px solid #2A7291; border-radius:6px; padding:3px 8px; text-align:center; color:#245d76; }
 .reveal.lecture-08 .pl-step:not(:last-child) strong::after { content:"↓"; position:absolute; left:calc(30px + 10px + 112px); bottom:-17px; transform:translateX(-50%); color:#2A7291; font-weight:700; line-height:1; }
@@ -496,7 +490,7 @@
 .reveal.lecture-08 .pl-ent { border:2px solid #6D4AA8; background:#f5f1fa; border-radius:5px; padding:1px 8px; font-weight:700; }
 .reveal.lecture-08 .pl-ent.loc { border-color:#E8890C; background:#FDF3E3; }
 .reveal.lecture-08 .pl-rel { border:2px solid #553582; border-radius:5px; padding:1px 10px; font-weight:700; color:#553582; background:#fff; }
-.reveal.lecture-08 .pipeline.news { font-size:.56em; gap:12px; }
+.reveal.lecture-08 .nlp-pipe.news { font-size:.56em; gap:12px; }
 .reveal.lecture-08 .pl-more { color:#777; }
 .reveal.lecture-08 .pl-ent.ev { border-color:#2E8B57; background:#eef7f1; }
 /* Tam giác nghĩa (4.2) */
@@ -547,48 +541,72 @@
 .reveal.lecture-08 .my-arrow { color:#6D4AA8; font-weight:700; text-align:center; }
 .reveal.lecture-08 .brain-split img { max-height:225px; }
 
-/* 15/12: lộ trình buổi học và tổng kết vẽ theo chuẩn Buổi 12-14: con đường tự vẽ, trạm tròn có icon */
-.reveal.lecture-08 .fg { position:relative; width:100%; margin:4px auto 0; font-size:1.25em; }
-.reveal.lecture-08 .fg > svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
-.reveal.lecture-08 .fg .lb { position:absolute; white-space:nowrap; line-height:1.15; font-size:.52em; color:#221D3D; transform:translate(-50%,-50%); }
-.reveal.lecture-08 .fg .lb.al { transform:translate(0,-50%); text-align:left; }
-.reveal.lecture-08 .fg .lb.ar { transform:translate(-100%,-50%); text-align:right; }
-.reveal.lecture-08 .fg .lb span { display:block; font-size:.86em; color:#5d5a72; }
-.reveal.lecture-08 .fg .lb.at { transform:translate(-50%,0); text-align:center; }
-.reveal.lecture-08 .fg.rmap { margin-top:6px; }
-.reveal.lecture-08 .rm-end { fill:none; stroke:#8f7cc0; stroke-width:3.5; stroke-linecap:round; stroke-linejoin:round; }
-.reveal.lecture-08 .rm-c0 { fill:#6D4AA8; stroke:#fff; stroke-width:4; }
-.reveal.lecture-08 .rm-c1 { fill:#2A7291; stroke:#fff; stroke-width:4; }
-.reveal.lecture-08 .fg .lb.ab { transform:translate(-50%,-100%); text-align:center; }
-.reveal.lecture-08 .fg .lb.rm-l { white-space:normal; width:28.4%; text-align:center; font-size:.5em; line-height:1.3; }
-.reveal.lecture-08 .fg .lb.rm-l b { display:block; font-size:1.12em; line-height:1.2; color:#221D3D; margin-bottom:4px; text-wrap:balance; }
-.reveal.lecture-08 .fg .lb.rm-l em { font-style:normal; color:#6D4AA8; margin-right:.35em; }
-.reveal.lecture-08 .fg .lb.rm-l.dn em { color:#2A7291; }
-.reveal.lecture-08 .fg .lb.rm-l span { display:block; color:#5a5670; text-wrap:balance; }
-.reveal.lecture-08 .ri.thin { stroke-width:1.8; } .reveal.lecture-08 .ri.thick { stroke-width:3.2; }
-.reveal.lecture-08 .rif { fill:#fff; stroke:none; } .reveal.lecture-08 .rif.soft { fill-opacity:.45; }
-/* 26/11: lộ trình chuyển động kiểu 3Blue1Brown. Trạng thái tĩnh là hình đầy đủ (overview, bản in);
-   khi slide là slide hiện tại thì con đường tự vẽ, vạch giữa, trạm và nhãn hiện theo nhịp --d tính sẵn trong builder. */
-.reveal.lecture-08 .rm-road { fill:none; stroke:#ece6f6; stroke-width:22; stroke-linecap:round; stroke-dasharray:1 2; stroke-dashoffset:0; }
-.reveal.lecture-08 .rm-dash { fill:none; stroke:#a996d6; stroke-width:2.6; stroke-linecap:round; }
-.reveal.lecture-08 .rm-st { transform-box:fill-box; transform-origin:50% 50%; }
-.reveal.lecture-08 .rm-in { display:block; }
-.reveal.lecture-08 section.present .rm-road { animation:rmDraw 2.6s linear .25s both; }
-.reveal.lecture-08 section.present .rm-dash, .reveal.lecture-08 section.present .rm-end { animation:rmFade .25s ease-out var(--d) both; }
-.reveal.lecture-08 section.present .rm-st { animation:rmPop .55s cubic-bezier(.3,1.55,.5,1) var(--d) both; }
-.reveal.lecture-08 section.present .rm-l.up .rm-in { animation:rmUp .6s ease-out var(--d) both; }
-.reveal.lecture-08 section.present .rm-l.dn .rm-in { animation:rmDn .6s ease-out var(--d) both; }
-@keyframes rmDraw { from { stroke-dashoffset:1.02; } to { stroke-dashoffset:0; } }
-@keyframes rmFade { from { opacity:0; } to { opacity:1; } }
-@keyframes rmPop { 0% { opacity:0; transform:scale(.2); } 60% { opacity:1; } 100% { opacity:1; transform:scale(1); } }
-@keyframes rmUp { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
-@keyframes rmDn { from { opacity:0; transform:translateY(-14px); } to { opacity:1; transform:none; } }
-@media (prefers-reduced-motion: reduce) {
-  .reveal.lecture-08 section.present .rm-road, .reveal.lecture-08 section.present .rm-dash, .reveal.lecture-08 section.present .rm-end,
-  .reveal.lecture-08 section.present .rm-st, .reveal.lecture-08 section.present .rm-in { animation:none; }
-}
-.reveal.lecture-08 .rans .lb.rm-l span { color:#553582; font-weight:600; font-size:1.06em; }
-.reveal.lecture-08 .ri { fill:none; stroke:#fff; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
+/* 17/12: lộ trình và tổng kết dùng chung khuôn trong lecture-kieu-moi.css (deckkit/ket.py); ở đây chỉ giữ chỉnh cho bốn trạm. */
 /* bốn trạm: nhãn rộng hơn để câu trả lời gọn trong ba dòng */
 .reveal.lecture-08 .fg.r4 .lb.rm-l { width:34%; }
 .reveal.lecture-08 .fg.r4.rans { margin-top:26px; }
+
+/* 17/12: kiểu mới (lớp kieu-moi). Bỏ nền nhạt, viền trái, viên thuốc; thẻ thành cột chữ có dòng kẻ mảnh phía trên.
+   Giữ khối màu có nghĩa: hình vị (mt2), trật tự S-V-O, token, bong bóng lời. */
+.reveal.lecture-08.kieu-moi .tile-card, .reveal.lecture-08.kieu-moi .tile-card.alt, .reveal.lecture-08.kieu-moi .tiles.channels .tile-card,
+.reveal.lecture-08.kieu-moi .lens, .reveal.lecture-08.kieu-moi .lens.hl, .reveal.lecture-08.kieu-moi .pc-panel, .reveal.lecture-08.kieu-moi .pc-panel.vi,
+.reveal.lecture-08.kieu-moi .duo-card, .reveal.lecture-08.kieu-moi .duo-card.vi, .reveal.lecture-08.kieu-moi .c3, .reveal.lecture-08.kieu-moi .c3.vi,
+.reveal.lecture-08.kieu-moi .mt-col, .reveal.lecture-08.kieu-moi .regex-cases > div, .reveal.lecture-08.kieu-moi .regex-cases > div:last-child {
+  background:none; box-shadow:none; border-radius:0; border-top:1.5px solid #cdbfe6; }
+.reveal.lecture-08.kieu-moi .tile-card.alt, .reveal.lecture-08.kieu-moi .lens.hl, .reveal.lecture-08.kieu-moi .pc-panel.vi,
+.reveal.lecture-08.kieu-moi .duo-card.vi, .reveal.lecture-08.kieu-moi .c3.vi { border-top-color:#6D4AA8; }
+.reveal.lecture-08.kieu-moi .regex-cases > div:last-child { border-top-color:#E62727; }
+.reveal.lecture-08.kieu-moi .lens { padding:14px 6px 8px; }
+.reveal.lecture-08.kieu-moi .vt { background:none; border:0; border-radius:0; }
+.reveal.lecture-08.kieu-moi .step-list li { background:none; border-radius:0; border-bottom:1px solid #e7e2f0; }
+.reveal.lecture-08.kieu-moi .diff3 > div { background:none; border-left:0; border-radius:0; border-bottom:1px solid #e7e2f0; padding:4px 0; }
+.reveal.lecture-08.kieu-moi .qr-ans { border-left:0; padding-left:0; color:#553582; }
+/* thang sáu tầng: giữ bậc lệch dần, bỏ nền và viền trái, mỗi bậc là một dòng kẻ mảnh */
+.reveal.lecture-08.kieu-moi .ladder .step, .reveal.lecture-08.kieu-moi .ladder .step:nth-child(n),
+.reveal.lecture-08.kieu-moi .ladder.sign .step:nth-child(n), .reveal.lecture-08.kieu-moi .ladder.recap .step:nth-child(n) {
+  background:none; border-left:0; border-radius:0; border-bottom:1.5px solid #cdbfe6; }
+/* sơ đồ: giữ khung mảnh, nền trắng */
+.reveal.lecture-08.kieu-moi .as-box, .reveal.lecture-08.kieu-moi .flow3 .f-in, .reveal.lecture-08.kieu-moi .flow3 .f-out,
+.reveal.lecture-08.kieu-moi .dt-a.one, .reveal.lecture-08.kieu-moi .dt-a.two { background:#fff; border-width:1.5px; }
+/* bỏ viên thuốc: nhãn và từ khóa thành chữ có gạch chân */
+.reveal.lecture-08.kieu-moi .chip, .reveal.lecture-08.kieu-moi .who .chip.me, .reveal.lecture-08.kieu-moi .who .chip.he, .reveal.lecture-08.kieu-moi .who .chip.hill {
+  background:none; border:0; border-bottom:2px solid #2A7291; border-radius:0; padding:0 2px; }
+.reveal.lecture-08.kieu-moi .who .chip.me { border-bottom-color:#6D4AA8; } .reveal.lecture-08.kieu-moi .who .chip.hill { border-bottom-color:#E8890C; }
+.reveal.lecture-08.kieu-moi .tiles.amb .two span { background:none; border:0; border-bottom:1.5px solid #6D4AA8; border-radius:0; padding:0 2px; }
+.reveal.lecture-08.kieu-moi .st-chips b { background:none; border:0; border-bottom:2px solid #E8890C; border-radius:0; padding:0 2px; }
+.reveal.lecture-08.kieu-moi .msg-notes span { background:none; border-radius:0; padding:0; color:#5b5670; }
+.reveal.lecture-08.kieu-moi .dt-pill, .reveal.lecture-08.kieu-moi .dt-pill.no { background:#fff; color:#2E8B57; border-radius:0; padding:0 6px; }
+.reveal.lecture-08.kieu-moi .dt-pill.no { color:#E62727; }
+/* thảo luận: tám câu đánh số, cỡ chữ nhỏ hơn câu hỏi thường */
+.reveal.lecture-08.kieu-moi .disc { margin-top:.3em; }
+.reveal.lecture-08.kieu-moi .disc .ask { font-size:.74em; margin:.2em 0 0; }
+.reveal.lecture-08.kieu-moi .disc .ask .ask-line { height:.7em; margin-bottom:.45em; }
+/* hình bài đọc: bữa sáng có ba cốc nước cam, một cốc nước táo */
+.reveal.lecture-08.kieu-moi .aj-tao { fill:#9CBF3B; stroke:#fff; stroke-width:2; }
+.reveal.lecture-08.kieu-moi .aj-ring { fill:none; stroke:#6D4AA8; stroke-width:2.4; }
+.reveal.lecture-08.kieu-moi .fg .lb.aj-q { font-size:.5em; color:#221D3D; font-style:italic; }
+.reveal.lecture-08.kieu-moi .diagram.h420 { height:360px; }
+.reveal.lecture-08.kieu-moi .ug3 { font-size:.66em; margin-top:.3em; }
+.reveal.lecture-08.kieu-moi .ug3 > div > h4 { font-size:1.1em; }
+.reveal.lecture-08.kieu-moi .big-number { margin:.2em 0 .1em; }
+/* câu quảng cáo: chữ lớn trong ngoặc kép, không hộp cam; nút demo thành liên kết chữ */
+.reveal.lecture-08.kieu-moi .bub.ad { background:none; border:0; border-radius:0; padding:4px 0; font-weight:600; color:#221D3D; }
+.reveal.lecture-08.kieu-moi .demo-link a { border:0; border-radius:0; padding:0; text-decoration:underline; text-underline-offset:4px; }
+.reveal.lecture-08.kieu-moi .qrows.puns { margin-top:0; font-size:.63em; }
+/* 3.18: nhãn bước là chữ đậm trơn kèm số, các bước nối bằng một đường mảnh dọc qua các số */
+.reveal.lecture-08.kieu-moi .pl-step { align-items:start; }
+.reveal.lecture-08.kieu-moi .pl-step strong { background:none; border:0; border-radius:0; padding:2px 0 0; text-align:left; color:#221D3D; }
+.reveal.lecture-08.kieu-moi .pl-step:not(:last-child) strong::after { content:none; }
+.reveal.lecture-08.kieu-moi .pl-n { position:relative; z-index:1; }
+.reveal.lecture-08.kieu-moi .pl-step:not(:last-child)::before { content:""; position:absolute; left:14px; top:13px; bottom:-25px; border-left:1.5px solid #cdbfe6; }
+/* bảng kiểu sách: IPA (2.4), đầu vào và kết quả (3.9, 3.16) */
+.reveal.lecture-08.kieu-moi .ipa-table { width:72%; font-size:.78em; margin:8px 0 6px; }
+.reveal.lecture-08.kieu-moi .ipa-table td:last-child { font-family:"Noto Sans","DejaVu Sans","Lucida Grande","Segoe UI",Arial,sans-serif; font-size:1.1em; color:#553582; }
+.reveal.lecture-08.kieu-moi .io-table { font-size:.72em; margin:6px 0 4px; }
+.reveal.lecture-08.kieu-moi .io-table td:nth-child(2) { color:#6D4AA8; font-size:.9em; }
+/* 1.7: ô chữ trong thang dùng viền mảnh, nền trắng */
+.reveal.lecture-08.kieu-moi .ladder .tile, .reveal.lecture-08.kieu-moi .ladder .tile.s1, .reveal.lecture-08.kieu-moi .ladder .tile.s2, .reveal.lecture-08.kieu-moi .ladder .tile.s3 { border-width:1px; border-radius:3px; }
+/* khe footer (17/12): câu hỏi trong Buổi 8 gọn lề hơn một chút */
+.reveal.lecture-08.kieu-moi .ask { margin:.35em 0 .2em; }
+.reveal.lecture-08.kieu-moi .ask .ask-line { margin-bottom:.35em; }
+.reveal.lecture-08.kieu-moi .disc .ask .ask-line { height:.55em; margin-bottom:.3em; }

@@ -695,7 +695,6 @@
 .reveal.lecture-15 .qz-base { fill:#d9d5e2; stroke:#bdb7cc; stroke-width:1; }
 .reveal.lecture-15 .qz-notch { fill:#c3bdd2; }
 .reveal.lecture-15 .rd-s { align-items:center; grid-template-columns:1fr 1.05fr; }
-.reveal.lecture-15 .rd-l { font-size:.76em; }
 .reveal.lecture-15 .tbf { width:100%; }
 .reveal.lecture-15 .tb-ax { stroke:#8a85a0; stroke-width:2; }
 .reveal.lecture-15 .tb-tk { stroke:#a9a4b9; stroke-width:1.4; }
@@ -731,8 +730,6 @@
 .reveal.lecture-15 .fragment.visible .zo-fit { animation:zDraw .9s ease .8s forwards; }
 .reveal.lecture-15 .fg .lb.zo-ay, .reveal.lecture-15 .fg .lb.zo-ax-l { font-size:.4em; color:#5d5a72; }
 .reveal.lecture-15 .fg .lb.zo-cap { font-size:.48em; color:#221D3D; }
-.reveal.lecture-15 .zo-cl { display:flex; flex-direction:column; margin:6px 0 0; }
-.reveal.lecture-15 .zo-c { display:grid; grid-template-columns:62px 30px 1fr; align-items:center; gap:12px; padding:14px 0; border-bottom:1px solid #e3e0ec; text-align:left; }
 .reveal.lecture-15 .zo-fl { fill:none; stroke:#5aa7d8; stroke-width:2.4; stroke-linecap:round; }
 .reveal.lecture-15 .zo-dt { fill:#6D4AA8; }
 .reveal.lecture-15 .zo-gd { stroke:#8a85a0; stroke-width:2.5; stroke-linecap:round; }
@@ -1186,7 +1183,6 @@
 .reveal.lecture-15 .x-yes { fill:none; stroke:#2E8B57; stroke-width:4.5; stroke-linecap:round; stroke-linejoin:round; }
 .reveal.lecture-15 .x-no { fill:none; stroke:#b9b1cc; stroke-width:4.5; stroke-linecap:round; }
 .reveal.lecture-15 .fg .lb.x-ch { text-align:center; line-height:1.25; }
-.reveal.lecture-15 .x-box { fill:rgba(109,74,168,.07); stroke:#6D4AA8; stroke-width:2.5; }
 .reveal.lecture-15 .fg .lb.x-wd { font-size:.6em; color:#3d3957; }
 .reveal.lecture-15 .fg .lb.x-tl { font-size:.48em; text-align:center; line-height:1.25; }
 .reveal.lecture-15 .fg .lb.x-tl b { display:block; font-size:1.28em; }
@@ -1219,12 +1215,6 @@
 .reveal.lecture-15 .x-q { fill:#fff; stroke:#6D4AA8; stroke-width:2.2; }
 .reveal.lecture-15 .x-q.x-q-m { stroke:#E8890C; }
 .reveal.lecture-15 .fg .lb.x-qn { font-size:.42em; font-weight:700; }
-.reveal.lecture-15 .x-mock .zo-c { grid-template-columns:62px 46px 1fr; }
-.reveal.lecture-15 .x-keep .zo-c { padding:12px 0; }
-.reveal.lecture-15 .x-keep .zo-c p { font-size:.72em; }
-.reveal.lecture-15 ul.x-todo { margin-top:16px; }
-.reveal.lecture-15 ul.x-todo li { margin-bottom:18px; }
-.reveal.lecture-15 .x-keep .zo-c p { padding-right:26px; }
 .reveal.lecture-15 [data-sv-only] { display:none; }
 .reveal.lecture-15 .fg .lb.x-py { font-style: italic; color:#6b6585; }
 .reveal.lecture-15 .x-card { stroke:none; }
@@ -1237,11 +1227,6 @@
 .reveal.lecture-15 .fg .lb.x-cbig { font-size:1.15em; font-weight:700; color:#221D3D; letter-spacing:.02em; }
 .reveal.lecture-15 .fg .lb.x-cword { font-size:.7em; font-weight:700; color:#553582; }
 .reveal.lecture-15 .x-blur { fill:#E8890C; opacity:.14; }
-.reveal.lecture-15 .x-gc { fill:#F0EAF8; }
-.reveal.lecture-15 .x-gt { fill:#553582; font-size:28px; font-family:"Hiragino Sans","PingFang SC","Thonburi","Khmer Sangam MN","Leelawadee UI","Khmer UI","Microsoft YaHei","Noto Sans Thai","Noto Sans Khmer","Noto Sans CJK SC",sans-serif; font-weight:600; text-anchor:middle; dominant-baseline:central; }
-.reveal.lecture-15 .x-gq { fill:#6D4AA8; font-size:14px; font-weight:700; text-anchor:middle; dominant-baseline:central; }
-.reveal.lecture-15 .x-ic { fill:none; stroke:#6D4AA8; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; }
-.reveal.lecture-15 .x-ic.k { stroke:#2A7291; }
 .reveal.lecture-15 .x-tax { fill:none; stroke:#B9B1CC; stroke-width:2; stroke-linecap:round; }
 .reveal.lecture-15 .x-tmin { stroke:#D6D1E3; stroke-width:1.5; }
 .reveal.lecture-15 .x-tmaj { stroke:#8a85a0; stroke-width:2; stroke-linecap:round; }
@@ -1256,10 +1241,6 @@
 .reveal.lecture-15 .x-sttab-a { fill:#6D4AA8; }
 .reveal.lecture-15 .x-sttab-b { fill:#2A7291; }
 .reveal.lecture-15 .x-sttab-c { fill:#B9B1CC; }
-.reveal.lecture-15 .x-pill { stroke:none; }
-.reveal.lecture-15 .x-pill-a { fill:#F0EAF8; }
-.reveal.lecture-15 .x-pill-b { fill:#F3F2F6; }
-.reveal.lecture-15 .x-pill-c { fill:#FDF0E1; }
 .reveal.lecture-15 .x-flow { fill:none; stroke:#B9B1CC; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
 .reveal.lecture-15 .fg .lb.x-pev { font-size:.46em; line-height:1.3; }
 .reveal.lecture-15 .x-sline { fill:none; stroke:#D6D1E3; stroke-width:2; }
@@ -1267,7 +1248,6 @@
 .reveal.lecture-15 .fg .lb.x-sn { font-size:.5em; font-weight:700; color:#fff; }
 .reveal.lecture-15 .x-sbox { fill:#F7F5FB; }
 .reveal.lecture-15 .fg .lb.x-stag { background:#fff; padding:0 8px; }
-.reveal.lecture-15 .x-gly { display:flex; align-items:center; justify-content:center; width:56px; height:56px; border-radius:50%; background:#F0EAF8; color:#553582; font-size:.95em; font-weight:600; line-height:1; font-family:"Hiragino Sans","PingFang SC","Thonburi","Khmer Sangam MN","Leelawadee UI","Khmer UI","Microsoft YaHei","Noto Sans Thai","Noto Sans Khmer","Noto Sans CJK SC",sans-serif; }
 .reveal.lecture-15 .x-sl { stroke:none; }
 .reveal.lecture-15 .x-sl.x-sl-a { fill:#E4DAF3; }
 .reveal.lecture-15 .x-sl.x-sl-b { fill:#DCEBF1; }
@@ -1282,3 +1262,16 @@
 .reveal.lecture-15 .fg .lb.x-stl-a { color:#553582; }
 .reveal.lecture-15 .fg .lb.x-stl-b { color:#1f5f78; }
 .reveal.lecture-15 .fg .lb.x-stl-c { color:#6b6585; }
+.reveal.lecture-15.kieu-moi .ask .ask-line { height:.8em; margin-bottom:.3em; }
+.reveal.lecture-15.kieu-moi .disc .ask { margin:.15em 0 0; font-size:.68em; }
+.reveal.lecture-15.kieu-moi p.z-ans { font-size:.7em; }
+.reveal.lecture-15.kieu-moi .x-card { fill:none; stroke:none; }
+.reveal.lecture-15.kieu-moi .x-cand, .reveal.lecture-15.kieu-moi .x-keep { margin-top:.6em; font-size:.7em; line-height:1.4; text-align:left; }
+.reveal.lecture-15.kieu-moi .x-cand i { font-style:italic; color:#553582; }
+.reveal.lecture-15.kieu-moi .x-span { fill:none; stroke:#6D4AA8; stroke-width:2.5; stroke-linecap:round; }
+.reveal.lecture-15.kieu-moi table.x-todo { margin-top:.6em; font-size:.62em; }
+.reveal.lecture-15.kieu-moi table.x-todo td:last-child { white-space:nowrap; }
+.reveal.lecture-15.kieu-moi table.x-todo + .vy-lead { margin-top:1.4em; }
+.reveal.lecture-15.kieu-moi .fg .lb.x-src em, .reveal.lecture-15.kieu-moi .fg .lb.x-k i { font-family:"Charis SIL","Doulos SIL","Gentium Plus","Noto Sans","DejaVu Sans","Lucida Grande","Arial Unicode MS",sans-serif; font-weight:500; }
+.reveal.lecture-15.kieu-moi p.x-gd { margin:2px 0 0; font-size:.46em; color:#7a7192; text-align:right; }
+.reveal.lecture-15.kieu-moi table.x-todo td:first-child { white-space:nowrap; }

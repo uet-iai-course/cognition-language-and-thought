@@ -1097,3 +1097,9 @@
 .reveal.lecture-13 .zo-side { fill:none; stroke:#c4b8e0; stroke-width:1.5; }
 .reveal.lecture-13 .fg .lb.zo-grd { font-size:.42em; font-weight:600; color:#6b6880; }
 .reveal.lecture-13 .zv6 circle.zv6-mk.g, .reveal.lecture-13 .zv6 circle.zv6-mk.s0, .reveal.lecture-13 .zv6 circle.zv6-mk.s1, .reveal.lecture-13 .zv6 circle.zv6-mk.s2 { stroke:#fff; }
+.reveal.lecture-13.kieu-moi .ask .ask-line { height:.8em; margin-bottom:.3em; }
+.reveal.lecture-13.kieu-moi .disc .ask { margin:.15em 0 0; font-size:.68em; }
+.reveal.lecture-13.kieu-moi .rd-q .ask { font-size:1em; }
+.reveal.lecture-13.kieu-moi .zt-base { fill:none; stroke:#cfc8de; stroke-width:1.5; }
+.reveal.lecture-13.kieu-moi .zt-tick { fill:none; stroke:#cfc8de; stroke-width:1.5; }
+.reveal.lecture-13.kieu-moi p.z-ans { font-size:.66em; }

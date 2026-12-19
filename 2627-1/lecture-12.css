@@ -790,3 +790,9 @@
 .reveal.lecture-12 .hv-vd p b { color:inherit; font-weight:800; }
 .reveal.lecture-12 .vz-s p.fragment.visible:not(.current-fragment) { filter:none; }
 .reveal.lecture-12 .vz { margin-top:8px; }
+.reveal.lecture-12.kieu-moi .ask .ask-line { height:.8em; margin-bottom:.3em; }
+.reveal.lecture-12.kieu-moi .disc .ask { margin:.15em 0 0; font-size:.68em; }
+.reveal.lecture-12.kieu-moi p.ans { margin:.4em 0 .1em; font-size:.66em; line-height:1.4; color:#221D3D; text-align:left; }
+.reveal.lecture-12.kieu-moi p.ans b { color:#553582; }
+.reveal.lecture-12.kieu-moi .rd-q .ask { font-size:1em; }
+.reveal.lecture-12.kieu-moi .fg .lb.qa-q.qa3 { width:280px; }
