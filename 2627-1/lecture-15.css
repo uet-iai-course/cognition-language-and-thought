@@ -1267,7 +1267,12 @@
 .reveal.lecture-15.kieu-moi p.z-ans { font-size:.7em; }
 .reveal.lecture-15.kieu-moi .x-card { fill:none; stroke:none; }
 .reveal.lecture-15.kieu-moi .x-cand, .reveal.lecture-15.kieu-moi .x-keep { margin-top:.6em; font-size:.7em; line-height:1.4; text-align:left; }
-.reveal.lecture-15.kieu-moi .x-cand i { font-style:italic; color:#553582; }
+.reveal.lecture-15.kieu-moi .x-cand { margin-bottom:1.5em; }
+.reveal.lecture-15.kieu-moi .x-cand i { font-style:italic; color:#553582; font-size:1.15em; }
+.reveal.lecture-15.kieu-moi .x-cand .loa { cursor:pointer; white-space:nowrap; }
+.reveal.lecture-15.kieu-moi .x-cand .loa .tts-i { display:inline-block; width:1.15em; height:1.15em; margin-left:.3em; vertical-align:-.2em; }
+.reveal.lecture-15.kieu-moi .x-cand .loa .tts-s { fill:#2A7291; }
+.reveal.lecture-15.kieu-moi .x-cand .loa .tts-w { fill:none; stroke:#2A7291; stroke-width:2.2; stroke-linecap:round; }
 .reveal.lecture-15.kieu-moi .x-span { fill:none; stroke:#6D4AA8; stroke-width:2.5; stroke-linecap:round; }
 .reveal.lecture-15.kieu-moi table.x-todo { margin-top:.6em; font-size:.62em; }
 .reveal.lecture-15.kieu-moi table.x-todo td:last-child { white-space:nowrap; }
